@@ -1,0 +1,2258 @@
+## Saluer
+bonjour | goedendag / hallo
+salut | hoi
+bonsoir | goedenavond
+bonne nuit | welterusten / goedenacht
+au revoir | tot ziens
+oui | ja
+non | nee
+merci | dank je / bedankt / dank je wel
+bienvenue | welkom
+à demain | tot morgen
+Salut, Ana. | Hoi, Ana.
+Merci, bonne nuit. | Dank je, welterusten. / Bedankt, welterusten.
+Comment vas-tu ? | Hoe gaat het met je? / Hoe gaat het?
+Je vais bien, merci. | Het gaat goed, dank je. / Het gaat goed, bedankt.
+Et toi ? | En met jou? / En jij?
+Au revoir, à demain. | Tot ziens, tot morgen.
+
+## Se présenter
+je | ik
+nom | naam
+ami | vriend
+homme | man
+femme | vrouw
+enfant | kind
+pays | land
+langue | taal
+ici | hier
+aussi | ook
+Je m'appelle Léa. | Ik heet Léa. / Mijn naam is Léa.
+Comment t'appelles-tu ? | Hoe heet je? / Hoe heet jij?
+Je viens du Canada. | Ik kom uit Canada.
+J'habite ici. | Ik woon hier.
+Je parle français. | Ik spreek Frans.
+Elle est mon amie. | Ze is mijn vriendin. / Zij is mijn vriendin.
+
+## La politesse
+s'il te plaît | alsjeblieft
+pardon | sorry / pardon
+de rien | graag gedaan
+monsieur | meneer
+madame | mevrouw
+bien sûr | natuurlijk
+peut-être | misschien
+aide | hulp
+question | vraag
+réponse | antwoord
+Excuse-moi, je suis en retard. | Sorry, ik ben te laat.
+Je ne comprends pas. | Ik begrijp het niet. / Ik snap het niet.
+Peux-tu répéter ? | Kun je dat herhalen? / Kan je dat herhalen?
+Parles-tu français ? | Spreek je Frans? / Spreek jij Frans?
+J'ai une question. | Ik heb een vraag.
+Merci pour ton aide. | Bedankt voor je hulp. / Dank je voor je hulp.
+
+## Au café
+eau | water
+café | koffie
+thé | thee
+lait | melk
+pain | brood
+sucre | suiker
+jus | sap
+gâteau | taart
+tasse | kopje
+verre | glas
+Je veux un café. | Ik wil een koffie. / Ik wil koffie.
+Un thé avec du lait, s'il te plaît. | Een thee met melk, alsjeblieft. / Thee met melk, alsjeblieft.
+L'eau est froide. | Het water is koud.
+Je bois du jus. | Ik drink sap.
+Le gâteau est très bon. | De taart is heel lekker. / De taart is erg lekker.
+Sans sucre, merci. | Zonder suiker, dank je. / Zonder suiker, bedankt.
+
+## La famille
+mère | moeder
+père | vader
+frère | broer
+sœur | zus
+fils | zoon
+fille | dochter
+grand-mère | oma / grootmoeder
+grand-père | opa / grootvader
+oncle | oom
+bébé | baby
+J'ai deux frères. | Ik heb twee broers.
+Ma mère s'appelle Rosa. | Mijn moeder heet Rosa.
+As-tu des enfants ? | Heb je kinderen? / Heb jij kinderen?
+Ma sœur est petite. | Mijn zus is klein.
+Le bébé dort. | De baby slaapt.
+J'aime ma famille. | Ik hou van mijn familie. / Ik houd van mijn familie.
+
+## Les nombres
+un | een / één
+deux | twee
+trois | drie
+quatre | vier
+cinq | vijf
+six | zes
+sept | zeven
+huit | acht
+neuf | negen
+dix | tien
+J'ai trois livres. | Ik heb drie boeken.
+Quel âge as-tu ? | Hoe oud ben je? / Hoe oud ben jij?
+J'ai vingt ans. | Ik ben twintig jaar. / Ik ben twintig.
+Deux et deux font quatre. | Twee en twee is vier.
+Il y a cinq chaises. | Er zijn vijf stoelen.
+Combien de personnes ? | Hoeveel personen? / Hoeveel mensen?
+
+## Au restaurant
+menu | menukaart / menu
+addition | rekening
+viande | vlees
+poisson | vis
+soupe | soep
+riz | rijst
+dessert | toetje / dessert
+assiette | bord
+fourchette | vork
+serveur | ober
+L'addition, s'il te plaît. | De rekening, alsjeblieft.
+Je voudrais du poisson. | Ik wil graag vis. / Ik zou graag vis willen.
+La soupe est chaude. | De soep is heet. / De soep is warm.
+Une table pour deux. | Een tafel voor twee.
+Je ne mange pas de viande. | Ik eet geen vlees.
+C'est délicieux. | Het is heerlijk.
+
+## Dire ce qu'on aime
+aimer | houden van
+manger | eten
+boire | drinken
+lire | lezen
+danser | dansen
+chanter | zingen
+jouer | spelen
+dormir | slapen
+beaucoup | veel
+rien | niets
+J'aime lire. | Ik lees graag.
+Je n'aime pas danser. | Ik dans niet graag.
+Aimes-tu le chocolat ? | Hou je van chocolade? / Houd je van chocolade?
+Nous aimons chanter. | We zingen graag. / Wij zingen graag.
+Je préfère le thé. | Ik heb liever thee. / Ik drink liever thee.
+Il joue avec le chien. | Hij speelt met de hond.
+
+## La maison
+maison | huis
+porte | deur
+fenêtre | raam
+table | tafel
+chaise | stoel
+lit | bed
+cuisine | keuken
+clé | sleutel
+jardin | tuin
+chambre | slaapkamer / kamer
+La maison est grande. | Het huis is groot.
+Ouvre la porte. | Open de deur. / Doe de deur open.
+Ferme la fenêtre. | Sluit het raam. / Doe het raam dicht.
+Le chat est sur le lit. | De kat ligt op het bed. / De kat is op het bed.
+Où sont mes clés ? | Waar zijn mijn sleutels?
+Ma chambre est petite. | Mijn kamer is klein. / Mijn slaapkamer is klein.
+
+## Les couleurs
+rouge | rood
+bleu | blauw
+vert | groen
+jaune | geel
+noir | zwart
+blanc | wit
+gris | grijs
+rose | roze
+brun | bruin
+couleur | kleur
+Le ciel est bleu. | De lucht is blauw. / De hemel is blauw.
+J'ai une voiture rouge. | Ik heb een rode auto.
+Quelle est ta couleur préférée ? | Wat is je lievelingskleur? / Wat is je favoriete kleur?
+La fleur est jaune. | De bloem is geel.
+Le chat noir dort. | De zwarte kat slaapt.
+Je préfère le vert. | Ik heb liever groen.
+
+## Les animaux
+chien | hond
+chat | kat
+oiseau | vogel
+cheval | paard
+vache | koe
+cochon | varken
+souris | muis
+lapin | konijn
+mouton | schaap
+ours | beer
+Mon chien est vieux. | Mijn hond is oud.
+L'oiseau chante. | De vogel zingt.
+Les chevaux courent vite. | De paarden rennen snel. / Paarden rennen snel.
+As-tu un animal ? | Heb je een huisdier? / Heb je een dier?
+Le lapin mange une carotte. | Het konijn eet een wortel.
+J'ai peur des souris. | Ik ben bang voor muizen.
+
+## En ville
+rue | straat
+ville | stad
+magasin | winkel
+banque | bank
+pont | brug
+gauche | links
+droite | rechts
+près | dichtbij
+loin | ver
+place | plein
+Où sont les toilettes ? | Waar is het toilet? / Waar is de wc? / Waar zijn de toiletten?
+Tourne à gauche. | Sla linksaf. / Ga linksaf. / Ga naar links.
+La banque est près d'ici. | De bank is hier dichtbij. / De bank is hier in de buurt. / De bank is vlakbij.
+Je suis perdu. | Ik ben verdwaald.
+C'est loin ? | Is het ver?
+La ville est belle. | De stad is mooi.
+
+## Se déplacer
+train | trein
+autobus | bus
+voiture | auto
+vélo | fiets
+avion | vliegtuig
+bateau | boot
+gare | station
+billet | kaartje
+arrêt | halte
+route | weg
+Je prends le train. | Ik neem de trein.
+Le bus arrive. | De bus komt eraan. / De bus komt.
+Je vais au travail à vélo. | Ik ga met de fiets naar het werk. / Ik ga met de fiets naar mijn werk.
+Où est la gare ? | Waar is het station?
+Deux billets, s'il te plaît. | Twee kaartjes, alsjeblieft.
+La voiture est neuve. | De auto is nieuw.
+
+## Le temps qui passe
+aujourd'hui | vandaag
+demain | morgen
+hier | gisteren
+maintenant | nu
+plus tard | later
+heure | uur
+minute | minuut
+matin | ochtend
+nuit | nacht
+toujours | altijd
+Quelle heure est-il ? | Hoe laat is het?
+Il est tard. | Het is laat.
+Je travaille aujourd'hui. | Ik werk vandaag.
+On se voit demain. | We zien elkaar morgen. / Tot morgen.
+Attends une minute. | Wacht een minuut. / Wacht even.
+Elle est toujours en retard. | Ze is altijd te laat. / Zij is altijd te laat.
+
+## La semaine
+lundi | maandag
+mardi | dinsdag
+mercredi | woensdag
+jeudi | donderdag
+vendredi | vrijdag
+samedi | zaterdag
+dimanche | zondag
+semaine | week
+mois | maand
+année | jaar
+Quel jour sommes-nous ? | Welke dag is het? / Welke dag is het vandaag?
+Je ne travaille pas le dimanche. | Ik werk niet op zondag.
+À lundi ! | Tot maandag!
+La semaine a sept jours. | De week heeft zeven dagen. / Een week heeft zeven dagen.
+Mon anniversaire est samedi. | Mijn verjaardag is op zaterdag. / Mijn verjaardag is zaterdag.
+Cette année, je voyage. | Dit jaar ga ik reizen. / Dit jaar reis ik.
+
+## La météo
+soleil | zon
+pluie | regen
+neige | sneeuw
+vent | wind
+nuage | wolk
+chaud | warm
+froid | koud
+été | zomer
+hiver | winter
+printemps | lente
+Il fait froid. | Het is koud.
+Il pleut aujourd'hui. | Het regent vandaag.
+J'aime l'été. | Ik hou van de zomer. / Ik houd van de zomer.
+Quel temps fait-il ? | Wat voor weer is het? / Hoe is het weer?
+La neige est blanche. | De sneeuw is wit. / Sneeuw is wit.
+Prends ton parapluie. | Neem je paraplu mee. / Neem je paraplu.
+
+## Les vêtements
+chemise | overhemd / hemd
+pantalon | broek
+robe | jurk
+chaussure | schoen
+chapeau | hoed
+manteau | jas
+jupe | rok
+chaussette | sok
+gant | handschoen
+sac | tas
+Cette robe est belle. | Deze jurk is mooi.
+Je porte un manteau. | Ik draag een jas.
+Mes chaussures sont sales. | Mijn schoenen zijn vies. / Mijn schoenen zijn vuil.
+C'est trop grand. | Het is te groot.
+Où est mon chapeau ? | Waar is mijn hoed?
+J'achète une chemise. | Ik koop een overhemd. / Ik koop een hemd.
+
+## Le corps
+tête | hoofd
+main | hand
+pied | voet
+œil | oog
+bouche | mond
+nez | neus
+oreille | oor
+bras | arm
+jambe | been
+cœur | hart
+J'ai mal à la tête. | Ik heb hoofdpijn.
+Elle a les yeux verts. | Ze heeft groene ogen. / Zij heeft groene ogen.
+Donne-moi la main. | Geef me je hand.
+Ouvre la bouche. | Open je mond. / Doe je mond open.
+Mon bras est cassé. | Mijn arm is gebroken.
+Lave-toi les mains. | Was je handen.
+
+## Chez le médecin
+médecin | dokter / arts
+malade | ziek
+fièvre | koorts
+douleur | pijn
+hôpital | ziekenhuis
+médicament | medicijn
+pharmacie | apotheek
+toux | hoest
+santé | gezondheid
+dent | tand
+Je suis malade. | Ik ben ziek.
+J'ai de la fièvre. | Ik heb koorts.
+J'ai besoin d'un médecin. | Ik heb een dokter nodig. / Ik heb een arts nodig.
+Où est la pharmacie ? | Waar is de apotheek?
+Prends ce médicament. | Neem dit medicijn.
+Je me sens mieux. | Ik voel me beter.
+
+## Les émotions
+heureux | gelukkig / blij
+triste | verdrietig
+fatigué | moe
+en colère | boos
+peur | angst
+faim | honger
+soif | dorst
+amour | liefde
+surpris | verrast
+calme | rustig / kalm
+Je suis fatigué. | Ik ben moe.
+J'ai faim. | Ik heb honger.
+Pourquoi es-tu triste ? | Waarom ben je verdrietig?
+N'aie pas peur. | Wees niet bang.
+Je suis très heureux. | Ik ben heel gelukkig. / Ik ben erg gelukkig. / Ik ben heel blij.
+Il est en colère contre moi. | Hij is boos op mij. / Hij is boos op me.
+
+## Ma journée
+se lever | opstaan
+petit-déjeuner | ontbijt
+dîner | middageten / lunch
+souper | avondeten
+douche | douche
+midi | middag / twaalf uur
+marcher | lopen
+travailler | werken
+rentrer | naar huis gaan
+tôt | vroeg
+Je me lève à sept heures. | Ik sta om zeven uur op.
+Je prends une douche. | Ik neem een douche.
+Nous mangeons à midi. | We eten om twaalf uur. / Wij eten om twaalf uur.
+Je rentre à la maison. | Ik ga naar huis.
+Je dors huit heures. | Ik slaap acht uur.
+Que fais-tu ce soir ? | Wat doe je vanavond?
+
+## Le travail
+travail | werk
+bureau | kantoor
+patron | baas
+collègue | collega
+réunion | vergadering
+argent | geld
+ordinateur | computer
+occupé | druk
+métier | beroep
+vacances | vakantie
+Où travailles-tu ? | Waar werk je?
+Je travaille dans un bureau. | Ik werk op een kantoor. / Ik werk op kantoor.
+Mon patron est gentil. | Mijn baas is aardig.
+J'ai une réunion demain. | Ik heb morgen een vergadering.
+Elle est très occupée. | Ze heeft het heel druk. / Zij heeft het heel druk. / Ze heeft het erg druk.
+Je suis en vacances. | Ik heb vakantie. / Ik ben op vakantie.
+
+## À l'école
+école | school
+livre | boek
+stylo | pen
+papier | papier
+professeur | leraar
+élève | leerling
+écrire | schrijven
+apprendre | leren
+mot | woord
+facile | makkelijk / gemakkelijk
+J'apprends l'espagnol. | Ik leer Spaans.
+C'est facile. | Het is makkelijk. / Het is gemakkelijk.
+Le livre est sur la table. | Het boek ligt op de tafel. / Het boek is op de tafel. / Het boek ligt op tafel.
+Que veut dire ce mot ? | Wat betekent dit woord?
+Écris ton nom. | Schrijf je naam op. / Schrijf je naam.
+Les élèves lisent. | De leerlingen lezen.
+
+## Faire des achats
+prix | prijs
+cher | duur
+pas cher | goedkoop
+acheter | kopen
+vendre | verkopen
+payer | betalen
+carte | kaart / pas
+marché | markt
+ouvert | open
+fermé | gesloten / dicht
+Combien ça coûte ? | Hoeveel kost het? / Hoeveel kost dat?
+C'est trop cher. | Het is te duur.
+Puis-je payer par carte ? | Kan ik met kaart betalen? / Kan ik met de kaart betalen? / Kan ik pinnen?
+Le magasin est fermé. | De winkel is gesloten. / De winkel is dicht.
+Je cherche un cadeau. | Ik zoek een cadeau.
+Je prends celui-ci. | Ik neem deze.
+
+## Cuisiner
+sel | zout
+poivre | peper
+œuf | ei
+beurre | boter
+fromage | kaas
+huile | olie
+couteau | mes
+cuillère | lepel
+couper | snijden
+cuisiner | koken
+Il manque du sel. | Er moet zout bij. / Er ontbreekt zout.
+Je cuisine pour mes amis. | Ik kook voor mijn vrienden.
+Coupe le pain. | Snijd het brood. / Snij het brood.
+Le souper est prêt. | Het avondeten is klaar.
+Il y a des œufs dans le frigo. | Er liggen eieren in de koelkast. / Er zijn eieren in de koelkast.
+Le couteau est propre. | Het mes is schoon.
+
+## Fruits et légumes
+pomme | appel
+banane | banaan
+fraise | aardbei
+citron | citroen
+raisin | druif
+tomate | tomaat
+pomme de terre | aardappel
+carotte | wortel
+oignon | ui
+salade | salade / sla
+Je mange une pomme. | Ik eet een appel.
+Les fraises sont rouges. | De aardbeien zijn rood. / Aardbeien zijn rood.
+J'achète des légumes. | Ik koop groenten. / Ik koop groente.
+La salade est fraîche. | De salade is vers.
+Il n'aime pas les oignons. | Hij houdt niet van uien.
+Un kilo de tomates, s'il te plaît. | Een kilo tomaten, alsjeblieft.
+
+## Partir en voyage
+voyage | reis
+valise | koffer
+passeport | paspoort
+carte routière | landkaart / kaart
+plage | strand
+montagne | berg
+île | eiland
+monde | wereld
+étranger | buitenland
+photo | foto
+Je voyage seul. | Ik reis alleen.
+Nous allons à la plage. | We gaan naar het strand. / Wij gaan naar het strand.
+Ma valise est lourde. | Mijn koffer is zwaar.
+J'ai perdu mon passeport. | Ik ben mijn paspoort kwijt. / Ik heb mijn paspoort verloren.
+Peux-tu prendre une photo ? | Kun je een foto maken? / Kan je een foto maken?
+Les montagnes sont hautes. | De bergen zijn hoog.
+
+## À l'hôtel
+hôtel | hotel
+réservation | reservering
+ascenseur | lift
+étage | verdieping
+serviette | handdoek
+oreiller | kussen
+couverture | deken
+bruit | lawaai
+propre | schoon
+sale | vies / vuil
+J'ai une réservation. | Ik heb een reservering. / Ik heb gereserveerd.
+Avez-vous une chambre libre ? | Hebt u een kamer vrij? / Heeft u een kamer vrij? / Hebben jullie een kamer vrij?
+L'ascenseur ne marche pas. | De lift doet het niet. / De lift werkt niet.
+Le petit-déjeuner est inclus. | Het ontbijt is inbegrepen.
+Il y a trop de bruit. | Er is te veel lawaai.
+Je reste trois nuits. | Ik blijf drie nachten.
+
+## À l'aéroport
+aéroport | luchthaven / vliegveld
+vol | vlucht
+porte d'embarquement | gate
+bagage | bagage
+retard | vertraging
+arrivée | aankomst
+départ | vertrek
+siège | stoel / zitplaats
+frontière | grens
+douane | douane
+Mon vol est en retard. | Mijn vlucht heeft vertraging.
+L'avion part à six heures. | Het vliegtuig vertrekt om zes uur.
+Je n'ai rien à déclarer. | Ik heb niets aan te geven.
+Où sont les bagages ? | Waar is de bagage?
+Un siège près de la fenêtre. | Een plaats bij het raam. / Een stoel bij het raam.
+Bon voyage ! | Goede reis!
+
+## La nature
+arbre | boom
+fleur | bloem
+forêt | bos
+rivière | rivier
+mer | zee
+lac | meer
+ciel | lucht / hemel
+étoile | ster
+lune | maan
+terre | aarde
+La mer est calme. | De zee is kalm. / De zee is rustig.
+Je marche dans la forêt. | Ik loop in het bos. / Ik wandel in het bos.
+Regarde les étoiles. | Kijk naar de sterren.
+L'arbre est très haut. | De boom is heel hoog. / De boom is erg hoog.
+Nous nageons dans le lac. | We zwemmen in het meer. / Wij zwemmen in het meer.
+La lune est belle ce soir. | De maan is mooi vanavond.
+
+## Le sport
+sport | sport
+ballon | bal
+équipe | team / ploeg
+match | wedstrijd
+courir | rennen
+nager | zwemmen
+gagner | winnen
+perdre | verliezen
+fort | sterk
+rapide | snel
+Je joue au soccer. | Ik voetbal. / Ik speel voetbal.
+Notre équipe a gagné. | Ons team heeft gewonnen. / Onze ploeg heeft gewonnen.
+Elle court chaque matin. | Ze rent elke ochtend. / Zij rent elke ochtend.
+Sais-tu nager ? | Kun je zwemmen? / Kan je zwemmen?
+Le match commence à huit heures. | De wedstrijd begint om acht uur.
+Tu es très rapide. | Je bent heel snel. / Jij bent heel snel. / Je bent erg snel.
+
+## Musique et cinéma
+musique | muziek
+chanson | lied / liedje
+film | film
+guitare | gitaar
+piano | piano
+acteur | acteur
+histoire | verhaal
+théâtre | theater
+écouter | luisteren
+regarder | kijken
+J'écoute de la musique. | Ik luister naar muziek.
+Le film est ennuyeux. | De film is saai.
+Elle joue du piano. | Ze speelt piano. / Zij speelt piano.
+C'est ma chanson préférée. | Dit is mijn lievelingslied. / Het is mijn lievelingslied.
+Nous regardons un film. | We kijken naar een film. / We kijken een film. / Wij kijken naar een film.
+Raconte-moi une histoire. | Vertel me een verhaal.
+
+## Téléphone et internet
+téléphone | telefoon
+message | bericht
+courriel | e-mail
+appel | telefoontje / oproep
+écran | scherm
+batterie | batterij
+mot de passe | wachtwoord
+site web | website
+appeler | bellen
+envoyer | sturen
+Appelle-moi demain. | Bel me morgen.
+Mon téléphone ne marche pas. | Mijn telefoon doet het niet. / Mijn telefoon werkt niet.
+Quel est ton numéro ? | Wat is je nummer?
+Je t'envoie un message. | Ik stuur je een bericht.
+J'ai oublié mon mot de passe. | Ik ben mijn wachtwoord vergeten.
+As-tu internet ici ? | Heb je hier internet?
+
+## Décrire quelqu'un
+grand | groot
+petit | klein
+jeune | jong
+vieux | oud
+beau | mooi
+gentil | aardig / lief
+drôle | grappig
+intelligent | slim / intelligent
+timide | verlegen
+cheveux | haar
+Mon frère est grand. | Mijn broer is lang. / Mijn broer is groot.
+Elle a les cheveux longs. | Ze heeft lang haar. / Zij heeft lang haar.
+Il est drôle et intelligent. | Hij is grappig en slim. / Hij is grappig en intelligent.
+Comment est-elle ? | Hoe is ze? / Hoe is zij? / Hoe ziet ze eruit?
+Tu es très gentil. | Je bent heel aardig. / Je bent erg aardig. / Jij bent heel aardig.
+Je suis un peu timide. | Ik ben een beetje verlegen.
+
+## Entre amis
+inviter | uitnodigen
+rire | lachen
+parler | praten / spreken
+rencontrer | ontmoeten
+ensemble | samen
+seul | alleen
+secret | geheim
+vérité | waarheid
+voisin | buurman
+confiance | vertrouwen
+Mes amis arrivent bientôt. | Mijn vrienden komen snel. / Mijn vrienden komen binnenkort.
+Veux-tu venir avec moi ? | Wil je met me meekomen? / Wil je met mij meekomen?
+Nous rions beaucoup ensemble. | We lachen veel samen. / Wij lachen veel samen.
+C'est un secret. | Het is een geheim.
+Dis-moi la vérité. | Vertel me de waarheid. / Zeg me de waarheid.
+Tu me manques. | Ik mis je.
+
+## Faire la fête
+fête | feest
+cadeau | cadeau
+anniversaire | verjaardag
+bougie | kaars
+invité | gast
+vin | wijn
+bière | bier
+Noël | Kerstmis / kerst
+mariage | bruiloft
+minuit | middernacht
+Joyeux anniversaire ! | Gefeliciteerd met je verjaardag! / Fijne verjaardag!
+Merci pour le cadeau. | Bedankt voor het cadeau. / Dank je voor het cadeau.
+La fête commence à minuit. | Het feest begint om middernacht.
+Combien d'invités viennent ? | Hoeveel gasten komen er?
+Bonne année ! | Gelukkig nieuwjaar!
+Tout le monde danse. | Iedereen danst.
+
+## Raconter le passé
+avant | voor
+après | na
+déjà | al
+jamais | nooit
+souvent | vaak
+dernier | laatste
+souvenir | herinnering
+enfance | jeugd / kindertijd
+siècle | eeuw
+oublier | vergeten
+J'ai mangé une pizza. | Ik heb een pizza gegeten.
+Hier, il a plu. | Gisteren heeft het geregend. / Het heeft gisteren geregend.
+Elle est déjà partie. | Ze is al weg. / Ze is al vertrokken. / Zij is al weg.
+Je n'ai jamais vu la mer. | Ik heb de zee nog nooit gezien. / Ik heb nog nooit de zee gezien.
+Qu'as-tu fait hier ? | Wat heb je gisteren gedaan?
+Nous étions jeunes. | We waren jong. / Wij waren jong.
+
+## Parler de l'avenir
+bientôt | binnenkort
+rêve | droom
+projet | plan / project
+avenir | toekomst
+espoir | hoop
+chance | geluk
+commencer | beginnen
+finir | eindigen / afmaken
+changer | veranderen
+prochain | volgende
+Je vais voyager demain. | Ik ga morgen op reis. / Morgen ga ik op reis.
+Que veux-tu faire plus tard ? | Wat wil je later doen?
+J'ai un rêve. | Ik heb een droom.
+Bonne chance ! | Veel succes! / Succes!
+Je veux apprendre une langue. | Ik wil een taal leren.
+Elle arrivera bientôt. | Ze komt binnenkort. / Zij komt binnenkort.
+
+## Donner son avis
+penser | denken
+croire | geloven
+savoir | weten
+vrai | waar
+faux | onwaar
+important | belangrijk
+idée | idee
+problème | probleem
+difficile | moeilijk
+meilleur | beter
+Je pense que oui. | Ik denk het wel. / Ik denk van wel.
+Tu as raison. | Je hebt gelijk. / Jij hebt gelijk.
+C'est une bonne idée. | Het is een goed idee. / Dat is een goed idee.
+Je ne suis pas d'accord. | Ik ben het er niet mee eens.
+Qu'en penses-tu ? | Wat vind je ervan? / Wat denk je ervan?
+Ce n'est pas un problème. | Het is geen probleem. / Dat is geen probleem.
+
+## En cas d'urgence
+urgence | noodgeval
+police | politie
+feu | brand / vuur
+danger | gevaar
+voleur | dief
+accident | ongeluk
+pompier | brandweerman
+blessé | gewond
+attention | pas op
+vite | snel / vlug
+Appelle la police ! | Bel de politie!
+On m'a volé mon sac. | Mijn tas is gestolen. / Ze hebben mijn tas gestolen.
+Il y a eu un accident. | Er is een ongeluk gebeurd.
+Peux-tu m'aider ? | Kun je me helpen? / Kan je me helpen?
+C'est dangereux. | Het is gevaarlijk. / Dat is gevaarlijk.
+Tout va bien maintenant. | Alles is nu goed. / Nu is alles goed.
+
+## Parler de soi
+= être au présent | ben, bent, is, zijn
+prénom | voornaam
+nom de famille | achternaam / familienaam
+adresse | adres
+âge | leeftijd
+adulte | volwassene / volwassen
+marié | getrouwd
+célibataire | vrijgezel / single / alleenstaand
+fier | trots
+patient | geduldig
+curieux | nieuwsgierig
+Nous sommes mariés. | We zijn getrouwd. / Wij zijn getrouwd.
+Je suis fier de toi. | Ik ben trots op je. / Ik ben trots op jou.
+Es-tu célibataire ? | Ben je vrijgezel? / Ben je single? / Ben je alleenstaand?
+Ils ne sont pas patients. | Ze zijn niet geduldig. / Zij zijn niet geduldig.
+Quelle est ton adresse ? | Wat is je adres? / Wat is jouw adres?
+C'est un enfant curieux. | Het is een nieuwsgierig kind. / Hij is een nieuwsgierig kind. / Dat is een nieuwsgierig kind.
+
+## Ce qu'on possède
+= avoir au présent | heb, hebt, heeft, hebben
+montre | horloge
+parapluie | paraplu
+lunettes | bril
+bague | ring
+portefeuille | portemonnee / portefeuille
+miroir | spiegel
+lampe | lamp
+boîte | doos
+jouet | speelgoed
+chose | ding
+Nous avons une grande maison. | We hebben een groot huis. / Wij hebben een groot huis.
+Elle a de nouvelles lunettes. | Ze heeft een nieuwe bril. / Zij heeft een nieuwe bril.
+Vous avez beaucoup de choses. | Jullie hebben veel dingen. / Jullie hebben veel spullen. / U hebt veel dingen. / U heeft veel dingen.
+Il n'a pas de montre. | Hij heeft geen horloge.
+As-tu un parapluie ? | Heb je een paraplu? / Heb jij een paraplu?
+Les enfants ont trop de jouets. | De kinderen hebben te veel speelgoed.
+
+## Le ménage
+= faire au présent | doe, doet, doen
+nettoyer | schoonmaken / poetsen
+laver | wassen
+ranger | opruimen
+vaisselle | afwas / vaat
+lessive | was / wasgoed
+poubelle | vuilnisbak / afval / vuilnis
+balai | bezem
+savon | zeep
+sol | vloer
+poussière | stof
+Que fais-tu ? | Wat doe je? / Wat doe jij? / Wat ben je aan het doen?
+Il fait la vaisselle. | Hij doet de afwas. / Hij is aan het afwassen. / Hij wast af.
+Nous faisons le ménage le samedi. | We maken op zaterdag schoon. / Wij maken op zaterdag schoon. / We maken het huis op zaterdag schoon. / Wij maken het huis op zaterdag schoon. / Op zaterdag maken we schoon.
+Sors la poubelle. | Zet de vuilnisbak buiten. / Breng het afval naar buiten. / Breng de vuilnis naar buiten.
+Le sol est propre maintenant. | De vloer is nu schoon.
+Ils font trop de bruit. | Ze maken te veel lawaai. / Zij maken te veel lawaai. / Ze maken te veel herrie. / Zij maken te veel herrie.
+
+## Sortir en ville
+= aller au présent | ga, gaat, gaan
+musée | museum
+parc | park
+église | kerk
+bibliothèque | bibliotheek
+boulangerie | bakkerij / bakker
+piscine | zwembad
+quartier | wijk / buurt
+bâtiment | gebouw
+coin | hoek
+foule | menigte
+Où vas-tu ? | Waar ga je heen? / Waar ga je naartoe? / Waar ga jij heen?
+Je vais à la bibliothèque. | Ik ga naar de bibliotheek.
+Ils vont au parc avec leur chien. | Ze gaan met hun hond naar het park. / Zij gaan met hun hond naar het park. / Ze gaan naar het park met hun hond. / Zij gaan naar het park met hun hond.
+Allez-vous au musée ? | Gaan jullie naar het museum? / Gaat u naar het museum?
+La boulangerie est au coin de la rue. | De bakkerij is op de hoek van de straat. / De bakkerij is op de hoek. / De bakker is op de hoek van de straat.
+Elle va au travail à pied. | Ze gaat te voet naar het werk. / Zij gaat te voet naar het werk. / Ze loopt naar haar werk. / Zij loopt naar haar werk. / Ze gaat lopend naar haar werk. / Zij gaat lopend naar haar werk. / Ze gaat te voet naar haar werk. / Zij gaat te voet naar haar werk.
+
+## Vouloir et choisir
+= vouloir au présent | wil, wilt / wil, wil, willen
+choix | keuze
+choisir | kiezen
+envie | zin
+besoin | behoefte
+différent | verschillend / anders
+même | dezelfde / hetzelfde
+autre | ander / andere
+quelque chose | iets
+assez | genoeg
+seulement | alleen / slechts
+Que voulez-vous boire ? | Wat willen jullie drinken? / Wat wilt u drinken?
+Il veut changer de travail. | Hij wil van baan veranderen. / Hij wil een andere baan. / Hij wil van werk veranderen.
+Nous voulons quelque chose de différent. | We willen iets anders. / Wij willen iets anders.
+Je n'ai pas le choix. | Ik heb geen keuze. / Ik heb geen keus.
+Ils veulent la même chose. | Ze willen hetzelfde. / Zij willen hetzelfde.
+Veux-tu un autre verre d'eau ? | Wil je nog een glas water?
+
+## Être capable
+= pouvoir au présent | kan, kunt / kan, kan, kunnen
+essayer | proberen
+réussir | slagen / lukken
+porter | dragen
+pousser | duwen
+tirer | trekken
+ouvrir | openen / opendoen
+fermer | sluiten / dichtdoen
+réparer | repareren
+possible | mogelijk
+force | kracht
+Peux-tu ouvrir la fenêtre ? | Kun je het raam openen? / Kan je het raam openen? / Kun je het raam opendoen? / Kan je het raam opendoen?
+Je ne peux pas venir ce soir. | Ik kan vanavond niet komen.
+Nous pouvons essayer encore. | We kunnen het nog een keer proberen. / Wij kunnen het nog een keer proberen. / We kunnen het opnieuw proberen. / Wij kunnen het opnieuw proberen. / We kunnen nog een keer proberen. / Wij kunnen nog een keer proberen.
+Il peut réparer mon vélo. | Hij kan mijn fiets repareren. / Hij kan mijn fiets maken.
+C'est encore possible. | Het is nog mogelijk. / Het is nog steeds mogelijk.
+Pouvez-vous fermer la porte ? | Kunnen jullie de deur sluiten? / Kunnen jullie de deur dichtdoen? / Kunt u de deur sluiten? / Kunt u de deur dichtdoen?
+
+## Les obligations
+= devoir au présent | moet, moet, moeten
+règle | regel
+devoirs | huiswerk
+effort | inspanning / moeite
+erreur | fout
+examen | examen / toets
+étudier | studeren
+attendre | wachten
+aider | helpen
+interdit | verboden
+nécessaire | noodzakelijk / nodig
+Je dois partir maintenant. | Ik moet nu gaan. / Ik moet nu weg. / Ik moet nu vertrekken.
+Nous devons étudier ce soir. | We moeten vanavond studeren. / Wij moeten vanavond studeren.
+Il est interdit de fumer ici. | Het is verboden hier te roken. / Het is verboden om hier te roken. / Roken is hier verboden.
+Tu dois faire un effort. | Je moet je best doen. / Je moet moeite doen. / Je moet een inspanning leveren.
+Ce n'est pas nécessaire. | Het is niet nodig. / Dat is niet nodig. / Het is niet noodzakelijk. / Dat is niet noodzakelijk.
+Ils doivent attendre le bus. | Ze moeten op de bus wachten. / Zij moeten op de bus wachten. / Ze moeten wachten op de bus. / Zij moeten wachten op de bus.
+
+## Conversations
+= parler au présent | praat / spreek, praat / spreekt, praten / spreken
+voix | stem
+bavarder | kletsen / babbelen
+expliquer | uitleggen
+répéter | herhalen
+répondre | antwoorden / beantwoorden
+demander | vragen
+comprendre | begrijpen / verstaan
+lentement | langzaam
+silence | stilte
+blague | grap / mop
+Parle plus lentement, s'il te plaît. | Praat langzamer, alsjeblieft. / Spreek langzamer, alsjeblieft. / Praat wat langzamer, alsjeblieft.
+Elle parle trois langues. | Ze spreekt drie talen. / Zij spreekt drie talen.
+De quoi parlez-vous ? | Waar praten jullie over? / Waarover praten jullie? / Waar hebben jullie het over? / Waar praat u over?
+Ils parlent au téléphone. | Ze praten aan de telefoon. / Zij praten aan de telefoon. / Ze zijn aan het bellen. / Zij zijn aan het bellen. / Ze bellen. / Zij bellen.
+Peux-tu m'expliquer cette règle ? | Kun je me deze regel uitleggen? / Kun je deze regel aan me uitleggen? / Kan je me deze regel uitleggen? / Kun je mij deze regel uitleggen?
+Il ne répond jamais à mes messages. | Hij antwoordt nooit op mijn berichten. / Hij beantwoordt mijn berichten nooit. / Hij beantwoordt nooit mijn berichten.
+
+## Bien manger
+= manger au présent | eet, eet, eten
+repas | maaltijd
+poulet | kip
+pâtes | pasta
+légume | groente
+haricots | bonen
+ail | knoflook
+miel | honing
+glace | ijs / ijsje
+goût | smaak
+recette | recept
+Nous mangeons souvent du poulet. | We eten vaak kip. / Wij eten vaak kip.
+Elle ne mange pas assez. | Ze eet niet genoeg. / Zij eet niet genoeg.
+Tu manges trop vite. | Je eet te snel. / Je eet te vlug. / Jij eet te snel.
+Ils mangent une glace au chocolat. | Ze eten een chocolade-ijsje. / Zij eten een chocolade-ijsje. / Ze eten chocolade-ijs. / Zij eten chocolade-ijs. / Ze eten een ijsje met chocolade. / Zij eten een ijsje met chocolade.
+C'est la recette de ma grand-mère. | Het is het recept van mijn grootmoeder. / Het is het recept van mijn oma. / Dit is het recept van mijn oma.
+Mangez-vous des légumes ? | Eten jullie groenten? / Eten jullie groente? / Eet u groenten? / Eet u groente?
+
+## Allées et venues
+= venir au présent | kom, komt, komen
+partir | vertrekken / weggaan
+arriver | aankomen
+entrer | binnenkomen / binnengaan / naar binnen gaan
+sortir | uitgaan / naar buiten gaan
+rester | blijven
+monter | omhooggaan / naar boven gaan
+descendre | naar beneden gaan / afdalen
+tomber | vallen
+visite | bezoek
+sortie | uitgang
+D'où venez-vous ? | Waar komen jullie vandaan? / Waar komt u vandaan?
+Il vient de partir. | Hij is net vertrokken. / Hij is net weg. / Hij is net weggegaan.
+Viens-tu souvent ici ? | Kom je hier vaak? / Kom jij hier vaak?
+Je reste à la maison. | Ik blijf thuis.
+Où est la sortie ? | Waar is de uitgang?
+Nos voisins viennent souper. | Onze buren komen eten. / Onze buren komen avondeten. / Onze buren komen bij ons eten.
+
+## Réfléchir
+= penser au présent | denk, denkt, denken
+esprit | geest / verstand
+raison | reden
+doute | twijfel
+décision | beslissing / besluit
+exemple | voorbeeld
+opinion | mening
+imaginer | zich voorstellen / voorstellen
+décider | beslissen / besluiten
+sûr | zeker
+utile | nuttig / handig
+À quoi penses-tu ? | Waar denk je aan? / Waaraan denk je? / Waar denk jij aan?
+Nous pensons à toi. | We denken aan je. / Wij denken aan je. / We denken aan jou. / Wij denken aan jou.
+Je ne suis pas sûr. | Ik ben niet zeker. / Ik weet het niet zeker. / Ik ben er niet zeker van.
+C'est une décision difficile. | Het is een moeilijke beslissing. / Dat is een moeilijke beslissing. / Het is een moeilijk besluit.
+Donne-moi un exemple. | Geef me een voorbeeld. / Geef mij een voorbeeld.
+Il pense que c'est facile. | Hij denkt dat het makkelijk is. / Hij denkt dat het gemakkelijk is.
+
+## Les relations
+= aimer au présent | hou van / houd van, houdt van, houden van
+couple | koppel / stel / paar
+mari | echtgenoot / man
+épouse | echtgenote / vrouw
+cousin | neef
+parents | ouders
+baiser | kus / zoen
+dispute | ruzie
+pardonner | vergeven
+détester | haten
+jaloux | jaloers
+Ils s'aiment beaucoup. | Ze houden veel van elkaar. / Zij houden veel van elkaar. / Ze houden heel veel van elkaar. / Zij houden heel veel van elkaar.
+Elle aime son mari. | Ze houdt van haar man. / Zij houdt van haar man. / Ze houdt van haar echtgenoot. / Zij houdt van haar echtgenoot.
+Mes parents habitent loin. | Mijn ouders wonen ver weg. / Mijn ouders wonen ver.
+Pourquoi es-tu jaloux ? | Waarom ben je jaloers? / Waarom ben jij jaloers?
+Je te pardonne. | Ik vergeef je. / Ik vergeef jou. / Ik vergeef het je.
+Nous aimons nos enfants. | We houden van onze kinderen. / Wij houden van onze kinderen.
+
+## Lire et s'informer
+= lire au présent | lees, leest, lezen
+journal | krant
+nouvelles | nieuws
+page | pagina / bladzijde
+auteur | schrijver / auteur
+roman | roman
+titre | titel
+lettre | brief
+phrase | zin
+intéressant | interessant
+fin | einde / eind
+Je lis le journal chaque matin. | Ik lees elke ochtend de krant. / Ik lees de krant elke ochtend. / Ik lees iedere ochtend de krant.
+Que lisez-vous ? | Wat lezen jullie? / Wat leest u?
+Ce roman est très intéressant. | Deze roman is heel interessant. / Deze roman is erg interessant. / Deze roman is zeer interessant.
+Il lit une histoire à sa fille. | Hij leest zijn dochter een verhaal voor. / Hij leest een verhaal voor aan zijn dochter. / Hij leest zijn dochter een verhaaltje voor.
+Je n'aime pas la fin du film. | Ik vind het einde van de film niet leuk. / Ik hou niet van het einde van de film. / Ik vind het einde van de film niet goed.
+As-tu lu les nouvelles ? | Heb je het nieuws gelezen? / Heb jij het nieuws gelezen?
+
+## Écrire et créer
+= écrire au présent | schrijf, schrijft, schrijven
+artiste | kunstenaar / artiest
+peinture | schilderij
+dessin | tekening
+dessiner | tekenen
+peindre | schilderen
+poème | gedicht
+crayon | potlood
+cahier | schrift
+créer | creëren / maken
+œuvre | kunstwerk
+Elle écrit un livre. | Ze schrijft een boek. / Zij schrijft een boek. / Ze is een boek aan het schrijven. / Zij is een boek aan het schrijven.
+Nous écrivons à nos amis. | We schrijven naar onze vrienden. / Wij schrijven naar onze vrienden. / We schrijven aan onze vrienden. / Wij schrijven aan onze vrienden. / We schrijven onze vrienden. / Wij schrijven onze vrienden.
+Comment écris-tu ce mot ? | Hoe schrijf je dit woord? / Hoe schrijf je dat woord?
+Mon fils dessine très bien. | Mijn zoon tekent heel goed. / Mijn zoon tekent erg goed. / Mijn zoon kan heel goed tekenen.
+Cette peinture est célèbre. | Dit schilderij is beroemd.
+J'ai besoin d'un crayon et de papier. | Ik heb een potlood en papier nodig.
+
+## Les sciences
+= savoir au présent | weet, weet, weten
+science | wetenschap
+scientifique | wetenschapper
+recherche | onderzoek
+découvrir | ontdekken
+expérience | experiment / proef
+planète | planeet
+espace | ruimte
+énergie | energie
+résultat | resultaat
+preuve | bewijs
+Je ne sais pas. | Ik weet het niet.
+Savez-vous où il est ? | Weten jullie waar hij is? / Weet u waar hij is?
+Elle sait tout. | Ze weet alles. / Zij weet alles.
+La Terre est une planète. | De aarde is een planeet.
+Les scientifiques cherchent une réponse. | Wetenschappers zoeken een antwoord. / De wetenschappers zoeken een antwoord. / Wetenschappers zoeken naar een antwoord. / De wetenschappers zoeken naar een antwoord.
+Nous savons la vérité. | We weten de waarheid. / Wij weten de waarheid. / We kennen de waarheid. / Wij kennen de waarheid.
+
+## La justice
+= dire au présent | zeg, zegt, zeggen
+loi | wet
+juge | rechter
+avocat | advocaat
+prison | gevangenis
+crime | misdaad / misdrijf
+témoin | getuige
+mensonge | leugen
+coupable | schuldig
+innocent | onschuldig
+droit | recht
+Que dis-tu ? | Wat zeg je? / Wat zeg jij?
+Ils disent la vérité. | Ze vertellen de waarheid. / Zij vertellen de waarheid. / Ze zeggen de waarheid. / Zij zeggen de waarheid. / Ze spreken de waarheid. / Zij spreken de waarheid.
+Le témoin dit qu'il est innocent. | De getuige zegt dat hij onschuldig is.
+La loi est la même pour tous. | De wet is hetzelfde voor iedereen. / De wet is voor iedereen hetzelfde. / De wet is voor iedereen gelijk.
+J'ai besoin d'un avocat. | Ik heb een advocaat nodig.
+Tu as le droit de dire non. | Je hebt het recht om nee te zeggen. / Je hebt het recht nee te zeggen. / Je mag nee zeggen.
+
+## Autour du monde
+= connaître au présent | ken, kent, kennen
+peuple | volk
+culture | cultuur
+tradition | traditie
+capitale | hoofdstad
+village | dorp
+désert | woestijn
+côte | kust
+nord | noorden
+sud | zuiden
+célèbre | beroemd / bekend
+Connais-tu cette ville ? | Ken je deze stad? / Ken jij deze stad?
+Nous ne connaissons personne ici. | We kennen hier niemand. / Wij kennen hier niemand.
+Quelle est la capitale de ce pays ? | Wat is de hoofdstad van dit land?
+Il connaît bien la culture italienne. | Hij kent de Italiaanse cultuur goed.
+Le village est au nord. | Het dorp ligt in het noorden. / Het dorp is in het noorden.
+C'est une vieille tradition. | Het is een oude traditie. / Dat is een oude traditie.
+
+## Prendre son temps
+= prendre au présent | neem, neemt, nemen
+temps | tijd
+moment | moment / ogenblik
+pause | pauze
+horloge | klok
+calendrier | kalender
+début | begin
+prêt | klaar
+lent | traag / langzaam
+presque | bijna
+parfois | soms
+Prends ton temps. | Neem je tijd. / Neem de tijd. / Doe rustig aan.
+Nous prenons une pause. | We nemen een pauze. / Wij nemen een pauze. / We nemen pauze. / Wij nemen pauze.
+Es-tu prêt ? | Ben je klaar? / Ben jij klaar?
+Il prend toujours le même chemin. | Hij neemt altijd dezelfde weg. / Hij neemt altijd dezelfde route.
+Il est presque midi. | Het is bijna twaalf uur. / Het is bijna middag.
+Je n'ai pas le temps aujourd'hui. | Ik heb vandaag geen tijd. / Vandaag heb ik geen tijd.
+
+## La mémoire
+= se souvenir au présent | herinner me, herinnert je, herinnert zich, herinneren ons, herinneren je / herinneren jullie, herinneren zich
+passé | verleden
+image | beeld / afbeelding
+détail | detail
+visage | gezicht
+date | datum
+liste | lijst
+parfait | perfect
+mauvais | slecht
+clair | duidelijk / helder
+exactement | precies
+Te souviens-tu de moi ? | Herinner je je mij? / Herinner je je mij nog? / Ken je me nog?
+Je ne me souviens pas de son nom. | Ik herinner me zijn naam niet. / Ik herinner me haar naam niet. / Ik weet zijn naam niet meer.
+J'ai une bonne mémoire. | Ik heb een goed geheugen.
+Il se souvient de chaque détail. | Hij herinnert zich elk detail. / Hij herinnert zich ieder detail.
+Fais une liste. | Maak een lijst. / Maak een lijstje.
+C'est exactement ce que je veux. | Het is precies wat ik wil. / Dat is precies wat ik wil.
+
+## Bien dormir
+= dormir au présent | slaap, slaapt, slapen
+sommeil | slaap
+cauchemar | nachtmerrie
+sieste | dutje / middagdutje
+réveil | wekker
+se réveiller | wakker worden
+se reposer | rusten / uitrusten
+rêver | dromen
+drap | laken
+profond | diep
+sombre | donker
+Dors-tu bien ? | Slaap je goed? / Slaap jij goed?
+Les enfants dorment encore. | De kinderen slapen nog. / De kinderen slapen nog steeds.
+J'ai sommeil. | Ik heb slaap. / Ik ben slaperig.
+Nous dormons dans la même chambre. | We slapen in dezelfde kamer. / Wij slapen in dezelfde kamer. / We slapen in dezelfde slaapkamer. / Wij slapen in dezelfde slaapkamer.
+Il fait sombre dehors. | Het is donker buiten. / Buiten is het donker.
+Elle dort peu en été. | Ze slaapt weinig in de zomer. / Zij slaapt weinig in de zomer. / In de zomer slaapt ze weinig. / Ze slaapt niet veel in de zomer. / Zij slaapt niet veel in de zomer.
+
+## Souvenirs de voyage
+= voyager au passé composé | heb gereisd / reisde, hebt gereisd / reisde, heeft gereisd / reisde, hebben gereisd / reisden
+touriste | toerist
+carte postale | ansichtkaart / kaart
+paysage | landschap
+appareil photo | fototoestel / camera
+guide touristique | gids / reisgids
+aventure | avontuur
+château | kasteel
+sable | zand
+visiter | bezoeken / bezichtigen
+magnifique | prachtig / schitterend
+Nous avons voyagé tout l'été. | We hebben de hele zomer gereisd. / Wij hebben de hele zomer gereisd. / We reisden de hele zomer. / Wij reisden de hele zomer.
+As-tu visité le château ? | Heb je het kasteel bezocht? / Heb je het kasteel bezichtigd? / Bezocht je het kasteel?
+Le paysage était magnifique. | Het landschap was prachtig. / Het landschap was schitterend.
+J'ai envoyé une carte postale. | Ik heb een ansichtkaart gestuurd. / Ik heb een ansichtkaart verstuurd. / Ik heb een kaart gestuurd. / Ik stuurde een ansichtkaart.
+Ils ont voyagé en train. | Ze hebben met de trein gereisd. / Zij hebben met de trein gereisd. / Ze reisden met de trein. / Zij reisden met de trein. / Ze zijn met de trein gereisd. / Zij zijn met de trein gereisd.
+Il y avait beaucoup de touristes. | Er waren veel toeristen.
+
+## Un repas mémorable
+= manger au passé composé | heb gegeten / at, hebt gegeten / at, heeft gegeten / at, hebben gegeten / aten
+nappe | tafelkleed
+bouteille | fles
+crevette | garnaal
+champignon | paddenstoel / champignon
+fruit | fruit / vrucht
+tarte | taart
+piquant | pittig / scherp
+sucré | zoet
+salé | zout / hartig
+cru | rauw
+Qu'avez-vous mangé hier soir ? | Wat hebben jullie gisteravond gegeten? / Wat hebt u gisteravond gegeten? / Wat heeft u gisteravond gegeten? / Wat aten jullie gisteravond?
+Elle a tout mangé. | Ze heeft alles gegeten. / Zij heeft alles gegeten. / Ze heeft alles opgegeten. / Zij heeft alles opgegeten. / Ze at alles op. / Zij at alles op.
+La soupe était trop salée. | De soep was te zout.
+Nous avons bu une bonne bouteille. | We hebben een goede fles gedronken. / Wij hebben een goede fles gedronken. / We hebben een lekkere fles gedronken. / Wij hebben een lekkere fles gedronken. / We dronken een goede fles. / Wij dronken een goede fles.
+Je n'ai jamais mangé de poisson cru. | Ik heb nog nooit rauwe vis gegeten. / Ik heb nooit rauwe vis gegeten.
+Ce plat est trop piquant pour moi. | Dit gerecht is te pittig voor mij. / Dit gerecht is te scherp voor mij. / Dit gerecht is me te pittig.
+
+## La fin de semaine dernière
+= aller au passé composé | ben gegaan / ging, bent gegaan / ging, is gegaan / ging, zijn gegaan / gingen
+fin de semaine | weekend / weekeinde
+cinéma | bioscoop
+concert | concert
+spectacle | voorstelling / show
+pique-nique | picknick
+promenade | wandeling
+campagne | platteland
+ferme | boerderij
+amusant | leuk / grappig
+ennuyeux | saai / vervelend
+Où es-tu allé samedi ? | Waar ben je zaterdag heen gegaan? / Waar ben je zaterdag naartoe gegaan? / Waar ging je zaterdag heen? / Waar ging je zaterdag naartoe?
+Nous sommes allés au cinéma. | We zijn naar de bioscoop gegaan. / Wij zijn naar de bioscoop gegaan. / We gingen naar de bioscoop. / Wij gingen naar de bioscoop. / We zijn naar de film gegaan. / Wij zijn naar de film gegaan.
+Le concert était très long. | Het concert was heel lang. / Het concert was erg lang. / Het concert duurde heel lang.
+Elle est allée chez sa sœur. | Ze is naar haar zus gegaan. / Zij is naar haar zus gegaan. / Ze ging naar haar zus. / Zij ging naar haar zus.
+On s'est bien amusés. | We hebben veel plezier gehad. / Wij hebben veel plezier gehad. / We hadden veel plezier. / Wij hadden veel plezier. / We hebben ons goed geamuseerd. / Wij hebben ons goed geamuseerd. / We hebben het leuk gehad. / Wij hebben het leuk gehad.
+Ils sont allés à la campagne. | Ze zijn naar het platteland gegaan. / Zij zijn naar het platteland gegaan. / Ze gingen naar het platteland. / Zij gingen naar het platteland.
+
+## Faire des courses
+= acheter au passé composé | heb gekocht / kocht, hebt gekocht / kocht, heeft gekocht / kocht, hebben gekocht / kochten
+client | klant
+vendeur | verkoper
+caisse | kassa
+reçu | bon / kassabon
+rabais | korting
+taille | maat
+qualité | kwaliteit
+panier | mand / mandje
+échanger | ruilen / omruilen
+gratuit | gratis
+J'ai acheté un nouveau manteau. | Ik heb een nieuwe jas gekocht. / Ik kocht een nieuwe jas.
+Qu'as-tu acheté ? | Wat heb je gekocht? / Wat kocht je?
+Avez-vous une plus petite taille ? | Hebt u een kleinere maat? / Heeft u een kleinere maat? / Hebben jullie een kleinere maat?
+Nous avons payé en argent comptant. | We hebben contant betaald. / Wij hebben contant betaald. / We betaalden contant. / Wij betaalden contant.
+Elle a perdu le reçu. | Ze is de bon kwijt. / Zij is de bon kwijt. / Ze heeft de bon verloren. / Zij heeft de bon verloren. / Ze is de kassabon kwijt. / Zij is de kassabon kwijt. / Ze is de bon verloren. / Zij is de bon verloren.
+C'était gratuit. | Het was gratis.
+
+## Ce que j'ai vu
+= voir au passé composé | heb gezien / zag, hebt gezien / zag, heeft gezien / zag, hebben gezien / zagen
+voir | zien
+montrer | laten zien / tonen
+chercher | zoeken
+trouver | vinden
+ombre | schaduw
+lumière | licht
+fantôme | spook / geest
+étrange | vreemd / raar
+quelqu'un | iemand
+personne | persoon
+As-tu vu mes clés ? | Heb je mijn sleutels gezien?
+Nous avons vu un ours dans la forêt. | We hebben een beer in het bos gezien. / Wij hebben een beer in het bos gezien. / We zagen een beer in het bos. / Wij zagen een beer in het bos. / We hebben in het bos een beer gezien. / Wij hebben in het bos een beer gezien.
+Je n'ai rien vu. | Ik heb niets gezien. / Ik zag niets.
+Il a trouvé un chat. | Hij heeft een kat gevonden. / Hij vond een kat.
+Quelqu'un est venu ce matin. | Er is vanochtend iemand gekomen. / Iemand is vanochtend gekomen. / Er kwam vanochtend iemand. / Er is vanmorgen iemand gekomen.
+Montre-moi la photo. | Laat me de foto zien. / Laat mij de foto zien.
+
+## Les études
+= apprendre au passé composé | heb geleerd / leerde, hebt geleerd / leerde, heeft geleerd / leerde, hebben geleerd / leerden
+université | universiteit
+cours | les / college
+diplôme | diploma
+note | cijfer / punt
+mathématiques | wiskunde
+géographie | aardrijkskunde / geografie
+enseigner | lesgeven / onderwijzen
+compter | tellen
+dictionnaire | woordenboek
+grammaire | grammatica
+J'ai appris beaucoup de mots. | Ik heb veel woorden geleerd. / Ik leerde veel woorden.
+Où avez-vous appris l'anglais ? | Waar hebt u Engels geleerd? / Waar heeft u Engels geleerd? / Waar hebben jullie Engels geleerd?
+Elle a eu une bonne note. | Ze heeft een goed cijfer gekregen. / Zij heeft een goed cijfer gekregen. / Ze kreeg een goed cijfer. / Zij kreeg een goed cijfer. / Ze heeft een goed cijfer gehaald. / Zij heeft een goed cijfer gehaald.
+Il a étudié la musique. | Hij heeft muziek gestudeerd. / Hij studeerde muziek.
+Nous avons fini nos devoirs. | We hebben ons huiswerk af. / Wij hebben ons huiswerk af. / We hebben ons huiswerk afgemaakt. / Wij hebben ons huiswerk afgemaakt. / We hebben ons huiswerk gemaakt. / Wij hebben ons huiswerk gemaakt.
+La grammaire n'est pas facile. | Grammatica is niet makkelijk. / Grammatica is niet gemakkelijk. / De grammatica is niet makkelijk. / De grammatica is niet gemakkelijk.
+
+## Petits malheurs
+= perdre au passé composé | heb verloren / verloor, hebt verloren / verloor, heeft verloren / verloor, hebben verloren / verloren
+casser | breken
+brûler | branden / verbranden
+pleurer | huilen
+crier | schreeuwen / roepen
+oubli | vergissing / vergetelheid
+sang | bloed
+blessure | wond
+vide | leeg
+plein | vol
+mouillé | nat
+Il a perdu son téléphone. | Hij heeft zijn telefoon verloren. / Hij is zijn telefoon kwijt. / Hij verloor zijn telefoon. / Hij is zijn telefoon verloren.
+J'ai cassé un verre. | Ik heb een glas gebroken. / Ik brak een glas.
+Nous avons manqué le train. | We hebben de trein gemist. / Wij hebben de trein gemist. / We misten de trein. / Wij misten de trein.
+Pourquoi pleures-tu ? | Waarom huil je? / Waarom ben je aan het huilen?
+Le frigo est vide. | De koelkast is leeg.
+Ils ont perdu le match. | Ze hebben de wedstrijd verloren. / Zij hebben de wedstrijd verloren. / Ze verloren de wedstrijd. / Zij verloren de wedstrijd.
+
+## Quand j'étais petit
+= être à l'imparfait | was, waren
+adolescent | tiener / puber
+naissance | geboorte
+grandir | opgroeien
+poupée | pop
+conte | sprookje / verhaal
+roi | koning
+reine | koningin
+sage | braaf / zoet
+paresseux | lui
+bruyant | lawaaierig / luidruchtig
+J'étais un enfant timide. | Ik was een verlegen kind.
+Où étiez-vous hier ? | Waar waren jullie gisteren? / Waar was u gisteren?
+Notre école était très petite. | Onze school was heel klein. / Onze school was erg klein.
+Ils étaient toujours ensemble. | Ze waren altijd samen. / Zij waren altijd samen.
+Il était une fois un roi. | Er was eens een koning.
+Tu étais plus calme avant. | Je was vroeger rustiger. / Vroeger was je rustiger. / Jij was vroeger rustiger.
+
+## Comme avant
+= avoir à l'imparfait | had, hadden
+habitude | gewoonte
+époque | tijdperk / tijd
+guerre | oorlog
+paix | vrede
+usine | fabriek
+radio | radio
+moderne | modern
+ancien | oud / antiek
+pauvre | arm
+riche | rijk
+Nous avions un petit jardin. | We hadden een kleine tuin. / Wij hadden een kleine tuin.
+Il avait les cheveux longs. | Hij had lang haar.
+J'avais peur du noir. | Ik was bang in het donker. / Ik was bang voor het donker.
+Mes grands-parents avaient une ferme. | Mijn grootouders hadden een boerderij.
+La vie était plus simple. | Het leven was eenvoudiger. / Het leven was simpeler.
+Tu avais raison. | Je had gelijk. / Jij had gelijk.
+
+## Jeux d'enfants
+= jouer à l'imparfait | speelde, speelden
+jeu | spel / spelletje
+corde | touw
+sauter | springen
+cacher | verstoppen / verbergen
+attraper | vangen
+lancer | gooien / werpen
+gagnant | winnaar
+tour | beurt
+dehors | buiten
+dedans | binnen
+Nous jouions dehors tous les jours. | We speelden elke dag buiten. / Wij speelden elke dag buiten. / We speelden iedere dag buiten. / Wij speelden iedere dag buiten. / Wij speelden alle dagen buiten.
+C'est ton tour. | Het is jouw beurt. / Het is je beurt. / Jij bent aan de beurt. / Je bent aan de beurt.
+Il jouait avec ses cousins. | Hij speelde met zijn neven. / Hij speelde met zijn neven en nichten.
+Lance-moi le ballon. | Gooi me de bal. / Gooi de bal naar me. / Gooi me de bal toe. / Gooi de bal naar mij.
+Les chats dormaient dedans. | De katten sliepen binnen.
+Qui est le gagnant ? | Wie is de winnaar?
+
+## Prochain voyage
+= voyager au futur | zal reizen, zult reizen / zal reizen, zal reizen, zullen reizen
+réserver | boeken / reserveren
+itinéraire | route / reisroute
+sac à dos | rugzak
+tente | tent
+camping | camping
+randonnée | trektocht / wandeltocht
+vague | golf
+visa | visum
+étape | etappe / stap
+retour | terugkeer / terugreis
+Un jour, je voyagerai en Italie. | Op een dag zal ik naar Italië reizen. / Op een dag reis ik naar Italië. / Op een dag ga ik naar Italië reizen. / Ooit zal ik naar Italië reizen.
+Nous dormirons sous la tente. | We zullen in de tent slapen. / Wij zullen in de tent slapen. / We slapen in de tent. / Wij slapen in de tent. / We gaan in de tent slapen. / Wij gaan in de tent slapen. / We zullen in een tent slapen. / Wij zullen in een tent slapen.
+Quand partiras-tu ? | Wanneer vertrek je? / Wanneer zul je vertrekken? / Wanneer ga je weg?
+Ils voyageront pendant six mois. | Ze zullen zes maanden reizen. / Zij zullen zes maanden reizen. / Ze gaan zes maanden reizen. / Zij gaan zes maanden reizen. / Ze zullen zes maanden lang reizen. / Zij zullen zes maanden lang reizen.
+Il faut réserver l'hôtel. | We moeten het hotel boeken. / Wij moeten het hotel boeken. / We moeten het hotel reserveren. / Wij moeten het hotel reserveren. / Het hotel moet geboekt worden. / Je moet het hotel boeken.
+Mon sac à dos est trop lourd. | Mijn rugzak is te zwaar.
+
+## La carrière
+= travailler au futur | zal werken, zult werken / zal werken, zal werken, zullen werken
+entreprise | bedrijf / onderneming
+employé | werknemer / medewerker
+salaire | salaris / loon
+contrat | contract
+entrevue | sollicitatiegesprek / gesprek
+succès | succes
+ingénieur | ingenieur
+infirmière | verpleegster / verpleegkundige
+retraite | pensioen
+chômage | werkloosheid
+Elle travaillera à l'hôpital. | Ze zal in het ziekenhuis werken. / Zij zal in het ziekenhuis werken. / Ze gaat in het ziekenhuis werken. / Zij gaat in het ziekenhuis werken.
+J'ai une entrevue lundi. | Ik heb maandag een sollicitatiegesprek. / Ik heb een sollicitatiegesprek op maandag. / Maandag heb ik een sollicitatiegesprek.
+Nous travaillerons ensemble. | We zullen samenwerken. / Wij zullen samenwerken. / We zullen samen werken. / Wij zullen samen werken. / We gaan samenwerken. / Wij gaan samenwerken. / We gaan samen werken. / Wij gaan samen werken.
+Le salaire est trop bas. | Het salaris is te laag. / Het loon is te laag.
+Il veut devenir ingénieur. | Hij wil ingenieur worden.
+Cette entreprise a cent employés. | Dit bedrijf heeft honderd werknemers. / Dit bedrijf heeft honderd medewerkers.
+
+## Prévisions
+= être au futur | zal zijn, zult zijn / zal zijn, zal zijn, zullen zijn
+orage | onweer / storm
+éclair | bliksem / bliksemflits
+brouillard | mist
+température | temperatuur
+degré | graad
+automne | herfst / najaar
+saison | seizoen
+humide | vochtig
+sec | droog
+arc-en-ciel | regenboog
+Il fera beau demain. | Het wordt morgen mooi weer. / Morgen wordt het mooi weer. / Het zal morgen mooi weer zijn.
+Je serai là à huit heures. | Ik zal er om acht uur zijn. / Ik ben er om acht uur. / Om acht uur ben ik er.
+L'hiver sera long. | De winter zal lang zijn. / De winter wordt lang.
+Nous serons en vacances en juillet. | We zullen in juli op vakantie zijn. / Wij zullen in juli op vakantie zijn. / We zijn in juli op vakantie. / Wij zijn in juli op vakantie. / In juli zijn we op vakantie.
+Il y aura un orage ce soir. | Er komt vanavond onweer. / Vanavond komt er onweer. / Er zal vanavond onweer zijn. / Het gaat vanavond onweren.
+L'automne est ma saison préférée. | De herfst is mijn favoriete seizoen. / Herfst is mijn favoriete seizoen. / De herfst is mijn lievelingsseizoen.
+
+## La technologie
+= avoir au futur | zal hebben, zult hebben / zal hebben, zal hebben, zullen hebben
+machine | machine
+robot | robot
+clavier | toetsenbord
+fichier | bestand
+logiciel | software
+imprimer | afdrukken / printen
+télécharger | downloaden
+allumer | aanzetten / aandoen
+éteindre | uitzetten / uitdoen
+invention | uitvinding
+Bientôt, nous aurons un robot. | Binnenkort zullen we een robot hebben. / Binnenkort hebben we een robot. / We zullen binnenkort een robot hebben. / Wij zullen binnenkort een robot hebben. / We hebben binnenkort een robot. / Wij hebben binnenkort een robot.
+Éteins ton téléphone. | Zet je telefoon uit. / Doe je telefoon uit. / Schakel je telefoon uit.
+Je n'arrive pas à ouvrir le fichier. | Ik kan het bestand niet openen. / Het lukt me niet het bestand te openen. / Het lukt me niet om het bestand te openen.
+Il aura un nouvel ordinateur. | Hij zal een nieuwe computer hebben. / Hij krijgt een nieuwe computer.
+Peux-tu imprimer cette page ? | Kun je deze pagina afdrukken? / Kun je deze pagina printen? / Kan je deze pagina afdrukken? / Kan je deze pagina printen?
+La machine fait un bruit étrange. | De machine maakt een vreemd geluid. / De machine maakt een raar geluid.
+
+## Les rendez-vous
+= venir au futur | zal komen, zult komen / zal komen, zal komen, zullen komen
+rendez-vous | afspraak
+invitation | uitnodiging
+accepter | accepteren / aannemen
+refuser | weigeren
+annuler | annuleren / afzeggen
+confirmer | bevestigen
+promettre | beloven
+excuse | excuus / smoes
+libre | vrij / beschikbaar
+ponctuel | stipt / punctueel
+Viendras-tu à la fête ? | Kom je naar het feest? / Zul je naar het feest komen? / Zal je naar het feest komen?
+Je viendrai avec plaisir. | Ik kom graag. / Ik zal graag komen. / Ik kom met plezier.
+Nous devons annuler le rendez-vous. | We moeten de afspraak afzeggen. / Wij moeten de afspraak afzeggen. / We moeten de afspraak annuleren. / Wij moeten de afspraak annuleren.
+Es-tu libre vendredi soir ? | Ben je vrijdagavond vrij? / Heb je vrijdagavond tijd?
+Ils viendront plus tard. | Ze komen later. / Zij komen later. / Ze zullen later komen. / Zij zullen later komen.
+Je te le promets. | Ik beloof het je. / Dat beloof ik je. / Ik beloof het.
+
+## Les bonnes résolutions
+= faire au futur | zal doen, zult doen / zal doen, zal doen, zullen doen
+arrêter | stoppen / ophouden
+améliorer | verbeteren
+fumer | roken
+maigrir | afvallen
+économiser | sparen
+exercice | oefening
+objectif | doel
+sain | gezond
+poids | gewicht
+progrès | vooruitgang
+Cette année, je ferai du sport. | Dit jaar ga ik sporten. / Dit jaar zal ik sporten. / Dit jaar zal ik aan sport doen. / Dit jaar ga ik aan sport doen.
+Il a arrêté de fumer. | Hij is gestopt met roken. / Hij is met roken gestopt.
+Nous ferons mieux la prochaine fois. | We zullen het de volgende keer beter doen. / Wij zullen het de volgende keer beter doen. / De volgende keer doen we het beter. / De volgende keer zullen we het beter doen. / We doen het de volgende keer beter. / Wij doen het de volgende keer beter.
+Tu as fait beaucoup de progrès. | Je hebt veel vooruitgang geboekt. / Je hebt veel vorderingen gemaakt. / Je bent erg vooruitgegaan.
+Que feras-tu après l'école ? | Wat ga je na school doen? / Wat doe je na school? / Wat zul je na school doen? / Wat ga je doen na school?
+Je veux économiser de l'argent. | Ik wil geld sparen. / Ik wil geld besparen.
+
+## Trouver un logement
+= vouloir au conditionnel | zou willen, zouden willen
+appartement | appartement / flat
+loyer | huur
+propriétaire | eigenaar / huisbaas
+déménager | verhuizen
+meuble | meubel / meubelstuk
+mur | muur
+toit | dak
+escalier | trap
+salon | woonkamer
+confortable | comfortabel
+Je voudrais un appartement plus grand. | Ik zou graag een groter appartement willen. / Ik wil graag een groter appartement. / Ik zou een groter appartement willen.
+Combien coûte le loyer ? | Hoeveel is de huur? / Hoe hoog is de huur? / Hoeveel kost de huur?
+Nous voudrions déménager bientôt. | We zouden graag binnenkort willen verhuizen. / Wij zouden graag binnenkort willen verhuizen. / We willen graag binnenkort verhuizen. / Wij willen graag binnenkort verhuizen. / We zouden binnenkort willen verhuizen. / Wij zouden binnenkort willen verhuizen.
+Ce fauteuil est très confortable. | Deze fauteuil is heel comfortabel. / Deze fauteuil is erg comfortabel. / Deze stoel is heel comfortabel.
+Voudriez-vous visiter la maison ? | Zou u het huis willen bezichtigen? / Wilt u het huis bezichtigen? / Zou u het huis willen bekijken? / Zouden jullie het huis willen bezichtigen?
+Le salon donne sur le jardin. | De woonkamer kijkt uit op de tuin.
+
+## Donner des conseils
+= devoir au conditionnel | zou moeten, zouden moeten
+conseil | advies / raad
+solution | oplossing
+avantage | voordeel
+risque | risico
+éviter | vermijden
+proposer | voorstellen
+prudent | voorzichtig
+honnête | eerlijk
+inutile | nutteloos
+plutôt | liever / eerder
+Tu devrais dormir plus. | Je zou meer moeten slapen. / Je moet meer slapen.
+Nous devrions partir tôt. | We zouden vroeg moeten vertrekken. / Wij zouden vroeg moeten vertrekken. / We moeten vroeg vertrekken. / Wij moeten vroeg vertrekken.
+Il devrait voir un médecin. | Hij zou naar een dokter moeten gaan. / Hij zou naar de dokter moeten gaan. / Hij moet naar een dokter gaan.
+C'est un bon conseil. | Het is een goed advies. / Dat is een goed advies. / Dat is goed advies. / Het is goed advies.
+Ne prends pas de risques. | Neem geen risico's. / Neem geen risico.
+Il y a toujours une solution. | Er is altijd een oplossing.
+
+## L'argent
+= pouvoir au conditionnel | zou kunnen, zouden kunnen
+dette | schuld
+prêt bancaire | lening
+impôt | belasting
+pièce de monnaie | munt / muntstuk
+prêter | lenen / uitlenen
+rendre | teruggeven
+dépenser | uitgeven
+gaspiller | verspillen
+budget | budget / begroting
+valeur | waarde
+Pourrais-tu me prêter dix dollars ? | Zou je me tien dollar kunnen lenen? / Kun je me tien dollar lenen? / Zou je mij tien dollar kunnen lenen?
+Nous dépensons trop. | We geven te veel uit. / Wij geven te veel uit. / We geven te veel geld uit. / Wij geven te veel geld uit.
+Je te rendrai l'argent demain. | Ik geef je het geld morgen terug. / Ik zal je het geld morgen teruggeven. / Morgen geef ik je het geld terug.
+On pourrait acheter une voiture. | We zouden een auto kunnen kopen. / Wij zouden een auto kunnen kopen. / We kunnen een auto kopen. / Wij kunnen een auto kopen.
+Les impôts sont élevés. | De belastingen zijn hoog. / De belasting is hoog.
+Ne gaspille pas ton argent. | Verspil je geld niet.
+
+## Si seulement
+= être au conditionnel | zou zijn, zouden zijn
+souhait | wens
+liberté | vrijheid
+bonheur | geluk
+courage | moed
+destin | lot / noodlot
+magie | magie
+impossible | onmogelijk
+réel | echt / werkelijk
+si | als / indien
+sans | zonder
+Ce serait parfait. | Het zou perfect zijn. / Dat zou perfect zijn.
+Sans toi, je serais perdu. | Zonder jou zou ik verloren zijn. / Ik zou verloren zijn zonder jou. / Zonder jou zou ik nergens zijn.
+Si j'étais riche, je voyagerais. | Als ik rijk was, zou ik reizen. / Als ik rijk was, dan zou ik reizen. / Als ik rijk zou zijn, zou ik reizen.
+Rien n'est impossible. | Niets is onmogelijk.
+Fais un souhait. | Doe een wens.
+Nous serions plus heureux ici. | We zouden hier gelukkiger zijn. / Wij zouden hier gelukkiger zijn. / We zouden gelukkiger zijn hier. / Wij zouden gelukkiger zijn hier. / Hier zouden we gelukkiger zijn.
+
+## Protéger la planète
+= faire au conditionnel | zou doen, zouden doen
+environnement | milieu / omgeving
+pollution | vervuiling
+climat | klimaat
+déchets | afval
+recycler | recyclen
+protéger | beschermen
+air | lucht
+plante | plant
+sauvage | wild
+survivre | overleven
+Que ferais-tu à ma place ? | Wat zou je in mijn plaats doen? / Wat zou jij in mijn plaats doen? / Wat zou je doen in mijn plaats?
+Il faut protéger la nature. | We moeten de natuur beschermen. / Wij moeten de natuur beschermen. / De natuur moet beschermd worden. / Je moet de natuur beschermen.
+Nous recyclons le papier et le verre. | We recyclen papier en glas. / Wij recyclen papier en glas. / We recyclen het papier en het glas. / Wij recyclen het papier en het glas.
+L'air est plus pur en montagne. | De lucht is zuiverder in de bergen. / De lucht is schoner in de bergen. / In de bergen is de lucht zuiverder. / In de bergen is de lucht schoner.
+Je ferais tout pour elle. | Ik zou alles voor haar doen.
+Les plantes ont besoin de lumière. | Planten hebben licht nodig. / De planten hebben licht nodig.
+
+## Le bricolage
+= mettre au présent | leg, legt, leggen
+outil | gereedschap
+marteau | hamer
+clou | spijker
+vis | schroef
+échelle | ladder
+colle | lijm
+bois | hout
+métal | metaal
+trou | gat
+mesurer | meten / opmeten
+Je mets le marteau sur la table. | Ik leg de hamer op de tafel. / Ik leg de hamer op tafel.
+Il nous faut une échelle plus longue. | We hebben een langere ladder nodig. / Wij hebben een langere ladder nodig.
+Où mets-tu les vis ? | Waar leg je de schroeven? / Waar doe je de schroeven?
+Cette table est en bois. | Deze tafel is van hout. / Die tafel is van hout.
+Mesure le mur avant de couper. | Meet de muur voordat je snijdt. / Meet de muur voordat je zaagt. / Meet de muur op voordat je snijdt. / Meet de muur op voordat je zaagt. / Meet de muur voor je snijdt. / Meet de muur voor je zaagt.
+J'ai fait un trou dans le mur. | Ik heb een gat in de muur gemaakt.
+
+## Les animaux sauvages
+= voir au présent | zie, ziet, zien
+loup | wolf
+renard | vos
+lion | leeuw
+éléphant | olifant
+singe | aap
+serpent | slang
+tortue | schildpad
+abeille | bij
+papillon | vlinder
+araignée | spin
+Vois-tu le renard derrière l'arbre ? | Zie je de vos achter de boom?
+Les lions dorment presque toute la journée. | Leeuwen slapen bijna de hele dag. / De leeuwen slapen bijna de hele dag.
+Ma sœur a peur des araignées. | Mijn zus is bang voor spinnen. / Mijn zusje is bang voor spinnen.
+Un éléphant n'oublie jamais. | Een olifant vergeet nooit.
+Nous voyons des singes dans les arbres. | We zien apen in de bomen. / Wij zien apen in de bomen.
+Les abeilles font du miel. | Bijen maken honing. / De bijen maken honing.
+
+## Les cinq sens
+= entendre au présent | hoor, hoort, horen
+odeur | geur
+son | geluid
+toucher | aanraken
+sentir une odeur | ruiken
+goûter | proeven
+doux | zacht
+dur | hard
+amer | bitter
+lisse | glad
+aveugle | blind
+J'entends un bruit étrange. | Ik hoor een vreemd geluid. / Ik hoor een raar geluid.
+Ces fleurs sentent très bon. | Deze bloemen ruiken heel lekker. / Deze bloemen ruiken erg lekker. / Die bloemen ruiken heel lekker. / Die bloemen ruiken erg lekker.
+Ne touche pas, c'est chaud ! | Raak het niet aan, het is heet! / Niet aanraken, het is heet!
+Entends-tu la musique ? | Hoor je de muziek?
+Ce café est trop amer. | Deze koffie is te bitter. / Die koffie is te bitter.
+Cette couverture est très douce. | Deze deken is heel zacht. / Deze deken is erg zacht. / Die deken is heel zacht. / Die deken is erg zacht.
+
+## Le jardinage
+= donner au présent | geef, geeft, geven
+graine | zaad / zaadje
+herbe | gras
+feuille | blad
+racine | wortel
+pelle | schep / schop
+arroser | water geven / begieten
+planter | planten
+creuser | graven
+mûr | rijp
+récolte | oogst
+Je donne de l'eau aux plantes. | Ik geef de planten water. / Ik geef water aan de planten.
+N'oublie pas d'arroser les fleurs. | Vergeet niet de bloemen water te geven. / Vergeet niet om de bloemen water te geven. / Vergeet de bloemen geen water te geven.
+Les tomates sont enfin mûres. | De tomaten zijn eindelijk rijp.
+Nous avons planté un arbre hier. | We hebben gisteren een boom geplant. / Wij hebben gisteren een boom geplant. / Gisteren hebben we een boom geplant. / Gisteren hebben wij een boom geplant.
+Cet arbre donne beaucoup de fruits. | Deze boom geeft veel fruit. / Deze boom geeft veel vruchten. / Die boom geeft veel fruit. / Die boom geeft veel vruchten.
+Les feuilles tombent en automne. | De bladeren vallen in de herfst. / In de herfst vallen de bladeren.
+
+## Sur la route
+= conduire au présent | rijd, rijdt, rijden
+conducteur | bestuurder / chauffeur
+passager | passagier
+métro | metro
+trottoir | stoep / trottoir
+feu de circulation | stoplicht / verkeerslicht
+embouteillage | file
+essence | benzine
+permis de conduire | rijbewijs
+vitesse | snelheid
+roue | wiel
+Elle conduit trop vite. | Ze rijdt te snel. / Ze rijdt te hard. / Zij rijdt te snel. / Zij rijdt te hard.
+Nous sommes pris dans un embouteillage. | We staan in een file. / Wij staan in een file. / We staan in de file. / Wij staan in de file. / We zitten vast in een file. / Wij zitten vast in een file. / We zitten vast in de file. / Wij zitten vast in de file.
+Le feu est rouge, arrête-toi. | Het stoplicht is rood, stop. / Het licht is rood, stop.
+Conduis-tu pour aller au travail ? | Rijd je naar je werk? / Ga je met de auto naar je werk?
+Il n'y a plus d'essence. | Er is geen benzine meer. / De benzine is op.
+J'ai perdu mon permis de conduire. | Ik heb mijn rijbewijs verloren. / Ik ben mijn rijbewijs kwijt. / Ik ben mijn rijbewijs verloren.
+
+## Le caractère
+= devenir au présent | word, wordt, worden
+généreux | gul / vrijgevig
+égoïste | egoïstisch
+têtu | koppig
+bavard | praatziek / spraakzaam
+sérieux | serieus / ernstig
+modeste | bescheiden
+poli | beleefd
+impoli | onbeleefd
+sensible | gevoelig
+optimiste | optimistisch
+Tu deviens aussi têtu que ton père. | Je wordt net zo koppig als je vader. / Jij wordt net zo koppig als je vader. / Je wordt even koppig als je vader. / Jij wordt even koppig als je vader.
+Mon oncle est très généreux. | Mijn oom is heel gul. / Mijn oom is heel vrijgevig. / Mijn oom is erg gul. / Mijn oom is erg vrijgevig.
+Ne sois pas si égoïste. | Wees niet zo egoïstisch.
+Elle est toujours polie. | Ze is altijd beleefd. / Zij is altijd beleefd.
+Avec l'âge, on devient plus sage. | Met de jaren word je wijzer. / Met de leeftijd word je wijzer. / Je wordt wijzer met de jaren. / Jij wordt wijzer met de jaren. / Je wordt wijzer met de leeftijd. / Jij wordt wijzer met de leeftijd.
+Mon voisin est bavard mais gentil. | Mijn buurman is praatziek maar aardig. / Mijn buurman is praatziek maar lief. / Mijn buurman is spraakzaam maar aardig. / Mijn buurman is spraakzaam maar lief.
+
+## La mode
+= porter un vêtement au présent | draag, draagt, dragen
+ceinture | riem
+cravate | stropdas / das
+botte | laars
+pyjama | pyjama
+poche | zak
+bouton | knoop
+laine | wol
+coton | katoen
+étroit | strak / nauw / smal
+large | wijd / breed
+Il porte une cravate tous les jours. | Hij draagt elke dag een stropdas. / Hij draagt elke dag een das. / Hij draagt iedere dag een stropdas. / Hij draagt iedere dag een das.
+Ce pantalon est trop étroit. | Deze broek is te strak. / Deze broek is te nauw. / Deze broek is te krap. / Die broek is te strak. / Die broek is te nauw. / Die broek is te krap.
+Qu'est-ce que tu portes ce soir ? | Wat draag je vanavond? / Wat trek je vanavond aan?
+Mes clés sont dans ma poche. | Mijn sleutels zitten in mijn zak. / Mijn sleutels zijn in mijn zak.
+J'achète des chaussettes en laine. | Ik koop wollen sokken.
+Nous portons des bottes en hiver. | We dragen laarzen in de winter. / Wij dragen laarzen in de winter. / In de winter dragen we laarzen. / In de winter dragen wij laarzen.
+
+## La salle de bain
+= se laver au présent | was me, wast je, wast zich, wassen ons, wassen je, wassen zich
+brosse à dents | tandenborstel
+dentifrice | tandpasta
+peigne | kam
+shampoing | shampoo
+rasoir | scheermes / scheerapparaat
+robinet | kraan
+baignoire | badkuip / bad
+toilettes | wc / toilet
+parfum | parfum
+se brosser les dents | tandenpoetsen / je tanden poetsen
+Je me brosse les dents deux fois par jour. | Ik poets mijn tanden twee keer per dag. / Ik poets twee keer per dag mijn tanden.
+Le robinet est encore ouvert. | De kraan staat nog open. / De kraan staat nog steeds open.
+Lave-toi les mains avant de manger. | Was je handen voor het eten. / Was je handen voordat je eet. / Was je handen voor je eet.
+Il n'y a plus de shampoing. | Er is geen shampoo meer. / De shampoo is op.
+Excusez-moi, où sont les toilettes ? | Pardon, waar is het toilet? / Pardon, waar is de wc? / Sorry, waar is het toilet? / Sorry, waar is de wc? / Pardon, waar zijn de toiletten? / Sorry, waar zijn de toiletten?
+Elle se lave les cheveux le matin. | Ze wast haar haar 's ochtends. / Ze wast haar haar 's morgens. / Zij wast haar haar 's ochtends. / Zij wast haar haar 's morgens. / Ze wast 's ochtends haar haar. / Ze wast 's morgens haar haar. / Zij wast 's ochtends haar haar. / Zij wast 's morgens haar haar.
+
+## La politique
+= choisir au présent | kies, kiest, kiezen
+président | president
+gouvernement | regering
+élection | verkiezing / verkiezingen
+voter | stemmen
+citoyen | burger
+manifestation | demonstratie / betoging
+grève | staking
+ministre | minister
+débat | debat
+parti politique | politieke partij / partij
+Nous votons dimanche prochain. | We stemmen volgende week zondag. / Wij stemmen volgende week zondag. / We stemmen aanstaande zondag. / Wij stemmen aanstaande zondag. / We stemmen komende zondag. / Wij stemmen komende zondag. / We stemmen volgende zondag. / Wij stemmen volgende zondag.
+Les citoyens choisissent leur président. | De burgers kiezen hun president. / Burgers kiezen hun president.
+Le gouvernement a changé. | De regering is veranderd.
+Les employés sont en grève. | De werknemers staken. / De werknemers zijn in staking. / De medewerkers staken. / De medewerkers zijn in staking.
+Qui va gagner l'élection ? | Wie gaat de verkiezingen winnen? / Wie gaat de verkiezing winnen? / Wie wint de verkiezingen? / Wie wint de verkiezing?
+Le débat commence à vingt heures. | Het debat begint om acht uur 's avonds. / Het debat begint om twintig uur. / Het debat begint om acht uur.
+
+## Le corps en détail
+= se sentir au présent | voel me, voelt je, voelt zich, voelen ons, voelen je, voelen zich
+épaule | schouder
+genou | knie
+doigt | vinger
+dos | rug
+cou | nek / hals
+ventre | buik
+peau | huid
+os | bot
+muscle | spier
+cerveau | hersenen / brein
+Je me sens beaucoup mieux. | Ik voel me veel beter.
+Il s'est cassé le doigt. | Hij heeft zijn vinger gebroken.
+J'ai mal à l'épaule droite. | Mijn rechterschouder doet pijn. / Ik heb pijn aan mijn rechterschouder. / Ik heb pijn in mijn rechterschouder.
+Comment te sens-tu aujourd'hui ? | Hoe voel je je vandaag?
+Le cerveau n'est pas un muscle. | De hersenen zijn geen spier. / Het brein is geen spier.
+Mon genou me fait mal quand je cours. | Mijn knie doet pijn als ik ren. / Mijn knie doet pijn als ik loop. / Mijn knie doet pijn als ik hardloop. / Mijn knie doet pijn wanneer ik ren. / Mijn knie doet pijn wanneer ik loop. / Mijn knie doet pijn wanneer ik hardloop.
+
+## Rois et chevaliers
+= vivre à l'imparfait | leefde / woonde, leefden / woonden
+chevalier | ridder
+épée | zwaard
+soldat | soldaat
+bataille | veldslag / slag
+empire | rijk / keizerrijk
+trésor | schat
+statue | standbeeld / beeld
+ruine | ruïne
+couronne | kroon
+pierre | steen
+Le roi vivait dans ce château. | De koning leefde in dit kasteel. / De koning leefde in dat kasteel. / De koning woonde in dit kasteel. / De koning woonde in dat kasteel.
+Les chevaliers portaient une épée. | De ridders droegen een zwaard. / Ridders droegen een zwaard.
+Nous avons visité des ruines anciennes. | We hebben oude ruïnes bezocht. / Wij hebben oude ruïnes bezocht. / We bezochten oude ruïnes. / Wij bezochten oude ruïnes.
+Cette statue a mille ans. | Dit standbeeld is duizend jaar oud. / Dit beeld is duizend jaar oud. / Dat standbeeld is duizend jaar oud. / Dat beeld is duizend jaar oud.
+Personne n'a trouvé le trésor. | Niemand heeft de schat gevonden.
+Ces soldats vivaient loin de leur famille. | Deze soldaten leefden ver van hun familie. / Deze soldaten leefden ver van hun gezin. / Deze soldaten woonden ver van hun familie. / Deze soldaten woonden ver van hun gezin. / Die soldaten leefden ver van hun familie. / Die soldaten leefden ver van hun gezin. / Die soldaten woonden ver van hun familie. / Die soldaten woonden ver van hun gezin.
+
+## Contes et légendes
+= croire à l'imparfait | geloofde, geloofden
+dragon | draak
+sorcière | heks
+prince | prins
+princesse | prinses
+géant | reus
+fée | fee
+monstre | monster
+légende | legende
+héros | held
+courageux | dapper / moedig
+Enfant, je croyais aux fées. | Als kind geloofde ik in feeën.
+Il était une fois une princesse. | Er was eens een prinses.
+Le dragon garde le trésor. | De draak bewaakt de schat.
+La sorcière habite dans la forêt. | De heks woont in het bos.
+Nous croyions à cette légende. | We geloofden in deze legende. / Wij geloofden in deze legende. / We geloofden in die legende. / Wij geloofden in die legende.
+Le héros n'avait peur de rien. | De held was nergens bang voor. / De held was voor niets bang.
+
+## Une journée ratée
+= oublier au plus-que-parfait | was vergeten / had vergeten, waren vergeten / hadden vergeten
+panne | pech / panne
+pneu | band / autoband
+coincé | vast / klem
+en retard | te laat
+glisser | uitglijden / glijden
+renverser | omgooien / morsen
+déchirer | scheuren
+tache | vlek
+malheureusement | helaas / jammer genoeg
+soudain | plotseling / opeens
+J'avais oublié mon parapluie. | Ik was mijn paraplu vergeten. / Ik had mijn paraplu vergeten.
+La voiture est tombée en panne. | De auto heeft pech gekregen. / De auto kreeg pech. / De auto is kapotgegaan.
+J'ai renversé du café sur ma chemise. | Ik heb koffie op mijn overhemd gemorst. / Ik heb koffie op mijn hemd gemorst. / Ik heb koffie over mijn overhemd gemorst. / Ik heb koffie over mijn hemd gemorst.
+Malheureusement, le train était déjà parti. | Helaas was de trein al vertrokken. / Helaas was de trein al weg. / Jammer genoeg was de trein al vertrokken. / Jammer genoeg was de trein al weg.
+Elle avait oublié son mot de passe. | Ze was haar wachtwoord vergeten. / Ze had haar wachtwoord vergeten. / Zij was haar wachtwoord vergeten. / Zij had haar wachtwoord vergeten.
+Soudain, il a commencé à pleuvoir. | Plotseling begon het te regenen. / Opeens begon het te regenen.
+
+## L'enquête
+= partir au plus-que-parfait | was vertrokken, waren vertrokken
+enquête | onderzoek
+détective | detective
+indice | aanwijzing
+suspect | verdachte
+empreinte | afdruk / vingerafdruk
+mystère | mysterie / raadsel
+disparaître | verdwijnen
+suivre | volgen
+avouer | bekennen / toegeven
+victime | slachtoffer
+Le voleur était déjà parti. | De dief was al vertrokken. / De dief was al weg.
+Le détective cherche des indices. | De detective zoekt aanwijzingen. / De detective zoekt naar aanwijzingen.
+Le suspect n'a rien dit. | De verdachte heeft niets gezegd. / De verdachte heeft niks gezegd. / De verdachte zei niets. / De verdachte zei niks.
+Quelqu'un nous suit. | Iemand volgt ons. / Er volgt ons iemand.
+À minuit, tous les invités étaient partis. | Om middernacht waren alle gasten vertrokken. / Om middernacht waren alle gasten weg.
+Ce mystère reste sans solution. | Dit mysterie blijft onopgelost. / Dit mysterie blijft zonder oplossing. / Dit raadsel blijft onopgelost. / Dit raadsel blijft zonder oplossing. / Dat mysterie blijft onopgelost. / Dat mysterie blijft zonder oplossing. / Dat raadsel blijft onopgelost. / Dat raadsel blijft zonder oplossing.
+
+## L'opération
+= dire au plus-que-parfait | had gezegd, hadden gezegd
+chirurgien | chirurg
+opération | operatie
+ambulance | ambulance / ziekenwagen
+ordonnance | recept / voorschrift
+piqûre | prik / injectie
+pansement | pleister / verband
+grippe | griep
+guérir | genezen / beter worden
+respirer | ademen / ademhalen
+béquille | kruk
+Le médecin avait dit de rester au lit. | De dokter had gezegd dat ik in bed moest blijven. / De arts had gezegd dat ik in bed moest blijven. / De dokter had gezegd in bed te blijven. / De arts had gezegd in bed te blijven.
+L'opération a duré trois heures. | De operatie heeft drie uur geduurd. / De operatie duurde drie uur.
+L'ambulance arrive dans cinq minutes. | De ambulance komt over vijf minuten. / De ambulance is er over vijf minuten. / De ambulance arriveert over vijf minuten.
+Respirez lentement par le nez. | Adem langzaam door uw neus. / Adem langzaam door je neus. / Adem langzaam door de neus. / Adem rustig door uw neus. / Adem rustig door je neus. / Adem rustig door de neus.
+J'ai besoin d'une ordonnance. | Ik heb een recept nodig. / Ik heb een voorschrift nodig.
+Il a la grippe depuis lundi. | Hij heeft sinds maandag griep. / Hij heeft griep sinds maandag. / Hij heeft al sinds maandag griep.
+
+## Les liens familiaux
+= voir au plus-que-parfait | had gezien, hadden gezien
+neveu | neef / neefje
+beau-père | schoonvader / stiefvader
+belle-mère | schoonmoeder / stiefmoeder
+jumeau | tweelingbroer / tweeling
+ancêtre | voorouder
+nièce | nicht / nichtje
+héritage | erfenis
+veuf | weduwnaar
+adopter | adopteren
+ressembler | lijken op / lijken
+Je n'avais jamais vu mon neveu. | Ik had mijn neefje nooit gezien. / Ik had mijn neefje nog nooit gezien. / Ik had mijn neef nooit gezien. / Ik had mijn neef nog nooit gezien.
+Ma nièce ressemble à sa grand-mère. | Mijn nichtje lijkt op haar oma. / Mijn nichtje lijkt op haar grootmoeder. / Mijn nicht lijkt op haar oma. / Mijn nicht lijkt op haar grootmoeder.
+Les jumeaux ont la même voix. | De tweeling heeft dezelfde stem. / De tweelingbroers hebben dezelfde stem. / De tweelingen hebben dezelfde stem.
+Ils ont adopté un petit garçon. | Ze hebben een jongetje geadopteerd. / Ze hebben een kleine jongen geadopteerd. / Zij hebben een jongetje geadopteerd. / Zij hebben een kleine jongen geadopteerd.
+Mon beau-père cuisine très bien. | Mijn schoonvader kookt heel goed. / Mijn schoonvader kookt erg goed. / Mijn stiefvader kookt heel goed. / Mijn stiefvader kookt erg goed.
+Nous avions déjà vu cette photo. | We hadden deze foto al gezien. / Wij hadden deze foto al gezien. / We hadden die foto al gezien. / Wij hadden die foto al gezien.
+
+## Les regrets
+= faire au conditionnel passé | zou hebben gedaan / had gedaan / zou gedaan hebben, zouden hebben gedaan / hadden gedaan / zouden gedaan hebben
+regretter | spijt hebben / betreuren
+échec | mislukking
+échouer | mislukken / falen
+honte | schaamte
+déçu | teleurgesteld
+conséquence | gevolg / consequentie
+occasion | kans / gelegenheid
+promesse | belofte
+corriger | verbeteren / corrigeren
+abandonner | opgeven
+À ta place, j'aurais fait la même chose. | In jouw plaats had ik hetzelfde gedaan. / In jouw plaats zou ik hetzelfde hebben gedaan. / In jouw plaats zou ik hetzelfde gedaan hebben.
+Je regrette ma décision. | Ik heb spijt van mijn beslissing. / Ik heb spijt van mijn besluit. / Ik betreur mijn beslissing. / Ik betreur mijn besluit.
+N'abandonne pas maintenant ! | Geef nu niet op! / Geef niet op nu!
+Elle est déçue du résultat. | Ze is teleurgesteld over het resultaat. / Ze is teleurgesteld in het resultaat. / Zij is teleurgesteld over het resultaat. / Zij is teleurgesteld in het resultaat.
+Qu'auriez-vous fait à notre place ? | Wat zouden jullie in onze plaats hebben gedaan? / Wat hadden jullie in onze plaats gedaan? / Wat had u in onze plaats gedaan? / Wat zouden jullie in onze plaats gedaan hebben? / Wat zou u in onze plaats gedaan hebben? / Wat zou u in onze plaats hebben gedaan?
+Tu as tenu ta promesse. | Je hebt je belofte gehouden. / Jij hebt je belofte gehouden. / Je hebt je aan je belofte gehouden. / Jij hebt je aan je belofte gehouden. / Je bent je belofte nagekomen. / Jij bent je belofte nagekomen.
+
+## Sur scène
+= chanter au conditionnel passé | zou hebben gezongen / had gezongen / zou gezongen hebben, zouden hebben gezongen / hadden gezongen / zouden gezongen hebben
+scène | podium / toneel
+public | publiek
+rôle | rol
+applaudir | applaudisseren / klappen
+danseur | danser
+orchestre | orkest
+rideau | gordijn / doek
+talent | talent
+costume de scène | toneelkostuum / kostuum
+micro | microfoon
+Le public applaudit longtemps. | Het publiek applaudisseert lang. / Het publiek applaudisseert lange tijd. / Het publiek klapt lang. / Het publiek klapt lange tijd.
+Elle joue le rôle principal. | Ze speelt de hoofdrol. / Zij speelt de hoofdrol.
+Le rideau se lève à huit heures. | Het doek gaat om acht uur op. / Het doek gaat om acht uur omhoog. / Het doek gaat om acht uur open. / Het gordijn gaat om acht uur open. / Het gordijn gaat om acht uur omhoog.
+Ce danseur a beaucoup de talent. | Deze danser heeft veel talent. / Die danser heeft veel talent.
+Sans micro, j'aurais chanté plus fort. | Zonder microfoon had ik harder gezongen. / Zonder microfoon had ik luider gezongen. / Zonder microfoon zou ik harder hebben gezongen. / Zonder microfoon zou ik harder gezongen hebben. / Zonder microfoon zou ik luider hebben gezongen. / Zonder microfoon zou ik luider gezongen hebben.
+L'orchestre répète depuis ce matin. | Het orkest repeteert al sinds vanochtend. / Het orkest repeteert al sinds vanmorgen. / Het orkest repeteert sinds vanochtend. / Het orkest repeteert sinds vanmorgen.
+
+## Le commerce
+= acheter au conditionnel passé | zou hebben gekocht / had gekocht / zou gekocht hebben, zouden hebben gekocht / hadden gekocht / zouden gekocht hebben
+commande | bestelling
+livraison | levering / bezorging
+facture | factuur / rekening
+fournisseur | leverancier
+entrepôt | magazijn / pakhuis
+marque | merk
+bénéfice | winst
+concurrent | concurrent
+investir | investeren
+négocier | onderhandelen
+J'aurais acheté une autre marque. | Ik zou een ander merk hebben gekocht. / Ik had een ander merk gekocht. / Ik zou een ander merk gekocht hebben.
+La livraison est gratuite. | De levering is gratis. / De bezorging is gratis.
+Nous avons reçu votre commande. | We hebben uw bestelling ontvangen. / Wij hebben uw bestelling ontvangen. / We hebben jullie bestelling ontvangen. / Wij hebben jullie bestelling ontvangen.
+Le fournisseur a envoyé la facture. | De leverancier heeft de factuur gestuurd. / De leverancier heeft de factuur verstuurd. / De leverancier heeft de factuur opgestuurd. / De leverancier heeft de rekening gestuurd. / De leverancier heeft de rekening verstuurd. / De leverancier heeft de rekening opgestuurd.
+Aurais-tu acheté cette voiture ? | Zou je deze auto hebben gekocht? / Zou je die auto hebben gekocht? / Had je deze auto gekocht? / Had je die auto gekocht? / Zou je deze auto gekocht hebben? / Zou je die auto gekocht hebben?
+Il faut toujours négocier le prix. | Je moet altijd over de prijs onderhandelen. / Jij moet altijd over de prijs onderhandelen. / We moeten altijd over de prijs onderhandelen. / Wij moeten altijd over de prijs onderhandelen.
+
+## Les grandes questions
+= être au conditionnel passé | zou zijn geweest / was geweest / zou geweest zijn, zouden zijn geweest / waren geweest / zouden geweest zijn
+vie | leven
+mort | dood
+âme | ziel
+réalité | werkelijkheid / realiteit
+hasard | toeval
+sagesse | wijsheid
+égalité | gelijkheid
+justice | gerechtigheid / rechtvaardigheid
+philosophie | filosofie
+exister | bestaan
+Sans musique, la vie aurait été triste. | Zonder muziek zou het leven triest zijn geweest. / Zonder muziek zou het leven droevig zijn geweest. / Zonder muziek was het leven triest geweest. / Zonder muziek was het leven droevig geweest. / Zonder muziek zou het leven triest geweest zijn. / Zonder muziek zou het leven droevig geweest zijn.
+Je ne crois pas au hasard. | Ik geloof niet in toeval. / Ik geloof niet in het toeval.
+Tout le monde cherche le bonheur. | Iedereen zoekt geluk. / Iedereen zoekt het geluk. / Iedereen zoekt naar geluk.
+La justice devrait être la même pour tous. | Gerechtigheid zou voor iedereen hetzelfde moeten zijn. / Gerechtigheid zou voor iedereen gelijk moeten zijn. / Rechtvaardigheid zou voor iedereen hetzelfde moeten zijn. / Rechtvaardigheid zou voor iedereen gelijk moeten zijn. / Het recht zou voor iedereen hetzelfde moeten zijn. / Het recht zou voor iedereen gelijk moeten zijn.
+Cela aurait été plus simple. | Dat zou eenvoudiger zijn geweest. / Dat zou makkelijker zijn geweest. / Dat zou simpeler zijn geweest. / Het zou eenvoudiger zijn geweest. / Het zou makkelijker zijn geweest. / Het zou simpeler zijn geweest. / Dat was eenvoudiger geweest. / Dat was makkelijker geweest. / Dat was simpeler geweest. / Het was eenvoudiger geweest. / Het was makkelijker geweest. / Het was simpeler geweest. / Dat zou eenvoudiger geweest zijn. / Dat zou makkelijker geweest zijn.
+La vie est pleine de surprises. | Het leven zit vol verrassingen. / Het leven is vol verrassingen.
+
+## Dans la cuisine
+= boire au présent | drink, drinkt, drinken
+casserole | pan / kookpan
+poêle à frire | koekenpan
+four | oven
+réfrigérateur | koelkast
+farine | bloem / meel
+bol | kom / schaal
+glaçon | ijsblokje
+mélanger | mengen / mixen
+bouillir | koken
+éplucher | schillen
+Je bois un verre d'eau avant le souper. | Ik drink een glas water voor het avondeten. / Ik drink voor het avondeten een glas water.
+Le gâteau est encore au four. | De taart staat nog in de oven. / De taart zit nog in de oven. / De taart is nog in de oven. / De cake staat nog in de oven. / De cake zit nog in de oven. / De cake is nog in de oven.
+Mélange la farine et les œufs. | Meng de bloem en de eieren. / Meng de bloem met de eieren. / Meng het meel en de eieren. / Meng het meel met de eieren.
+L'eau bout déjà. | Het water kookt al.
+Il n'y a rien dans le réfrigérateur. | Er is niets in de koelkast. / Er zit niets in de koelkast. / Er ligt niets in de koelkast. / Er staat niets in de koelkast.
+Tu bois trop de café. | Je drinkt te veel koffie. / Jij drinkt te veel koffie.
+
+## À la poste
+= attendre au présent | wacht, wachten
+timbre | postzegel
+enveloppe | envelop / enveloppe
+colis | pakje / pakket
+facteur | postbode
+boîte aux lettres | brievenbus
+code postal | postcode
+file d'attente | rij
+guichet | loket
+signature | handtekening
+peser | wegen
+J'attends un colis important. | Ik wacht op een belangrijk pakje. / Ik wacht op een belangrijk pakket.
+Le facteur passe tous les matins. | De postbode komt elke ochtend. / De postbode komt elke morgen. / De postbode komt elke ochtend langs. / De postbode komt elke morgen langs. / De postbode komt iedere ochtend. / De postbode komt iedere morgen. / De postbode komt iedere ochtend langs. / De postbode komt iedere morgen langs.
+Combien pèse ce colis ? | Hoeveel weegt dit pakje? / Hoeveel weegt dit pakket? / Hoe zwaar is dit pakje? / Hoe zwaar is dit pakket?
+Écrivez votre adresse sur l'enveloppe. | Schrijf uw adres op de envelop. / Schrijf je adres op de envelop. / Schrijf jullie adres op de envelop.
+Nous attendons depuis une heure. | We wachten al een uur. / Wij wachten al een uur.
+J'ai besoin de deux timbres pour le Canada. | Ik heb twee postzegels nodig voor Canada. / Ik heb twee postzegels voor Canada nodig.
+
+## Au verger et au potager
+= acheter au présent | koop, koopt, kopen
+poire | peer
+pêche | perzik
+cerise | kers
+ananas | ananas
+pastèque | watermeloen
+noix | walnoot / noot
+concombre | komkommer
+poivron | paprika
+chou | kool
+citrouille | pompoen
+J'achète des légumes frais chaque samedi. | Ik koop elke zaterdag verse groenten. / Ik koop elke zaterdag verse groente. / Ik koop iedere zaterdag verse groenten. / Ik koop iedere zaterdag verse groente.
+Les cerises sont chères cette année. | De kersen zijn dit jaar duur. / De kersen zijn duur dit jaar. / Kersen zijn dit jaar duur. / Kersen zijn duur dit jaar.
+Cette pastèque pèse cinq kilos. | Deze watermeloen weegt vijf kilo. / Die watermeloen weegt vijf kilo.
+Achètes-tu parfois de l'ananas ? | Koop je soms ananas? / Koop je weleens ananas?
+Ma grand-mère fait une soupe à la citrouille. | Mijn oma maakt pompoensoep. / Mijn oma maakt een pompoensoep. / Mijn grootmoeder maakt pompoensoep. / Mijn grootmoeder maakt een pompoensoep.
+Coupe le concombre en petits morceaux. | Snijd de komkommer in kleine stukjes. / Snij de komkommer in kleine stukjes.
+
+## Les pièces de la maison
+= ouvrir au présent | open, opent, openen
+couloir | gang
+grenier | zolder
+sous-sol | kelder
+plafond | plafond
+tapis | tapijt / vloerkleed
+étagère | plank / rek
+tiroir | la / lade
+canapé | bank
+chauffage | verwarming
+serrure | slot
+J'ouvre la fenêtre quand il fait chaud. | Ik open het raam als het warm is. / Ik doe het raam open als het warm is. / Als het warm is, open ik het raam.
+Le chat dort sur le canapé. | De kat slaapt op de bank. / De kat ligt op de bank te slapen.
+Le chauffage ne fonctionne plus. | De verwarming doet het niet meer. / De verwarming werkt niet meer.
+Les vieux jouets sont au grenier. | Het oude speelgoed ligt op zolder. / Het oude speelgoed staat op zolder. / Het oude speelgoed is op zolder.
+Pourquoi ouvres-tu ce tiroir ? | Waarom open je deze la? / Waarom doe je deze la open? / Waarom open je die la?
+La lampe est accrochée au plafond. | De lamp hangt aan het plafond.
+
+## Les pays du monde
+= aller à l'imparfait | ging, gingen
+France | Frankrijk
+Espagne | Spanje
+Allemagne | Duitsland
+Italie | Italië
+Angleterre | Engeland
+Brésil | Brazilië
+États-Unis | Verenigde Staten / de Verenigde Staten
+Mexique | Mexico
+Chine | China
+Japon | Japan
+Nous allions en Italie chaque été. | We gingen elke zomer naar Italië. / Wij gingen elke zomer naar Italië. / We gingen iedere zomer naar Italië. / Wij gingen iedere zomer naar Italië. / Elke zomer gingen we naar Italië. / Iedere zomer gingen we naar Italië.
+Le Japon est un pays magnifique. | Japan is een prachtig land. / Japan is een schitterend land. / Japan is een mooi land.
+Il allait à l'école à pied. | Hij ging te voet naar school. / Hij ging lopend naar school. / Hij liep naar school.
+Mon cousin vit en Allemagne. | Mijn neef woont in Duitsland.
+Le Brésil est plus grand que le Mexique. | Brazilië is groter dan Mexico.
+As-tu déjà visité la Chine ? | Ben je al eens in China geweest? / Ben je ooit in China geweest? / Heb je China al bezocht? / Heb je China ooit bezocht?
+
+## Les métiers
+= travailler à l'imparfait | werkte, werkten
+boulanger | bakker
+boucher | slager
+coiffeur | kapper
+plombier | loodgieter
+électricien | elektricien
+menuisier | timmerman
+agriculteur | boer / landbouwer
+pilote | piloot
+cuisinier | kok
+journaliste | journalist
+Mon grand-père travaillait à la ferme. | Mijn opa werkte op de boerderij. / Mijn opa werkte op een boerderij. / Mijn grootvader werkte op de boerderij. / Mijn grootvader werkte op een boerderij.
+Le boulanger se lève très tôt. | De bakker staat heel vroeg op. / De bakker staat erg vroeg op. / De bakker staat zeer vroeg op.
+Il faut appeler un plombier. | We moeten een loodgieter bellen. / Wij moeten een loodgieter bellen. / Je moet een loodgieter bellen. / Jij moet een loodgieter bellen.
+Elle rêve de devenir pilote. | Ze droomt ervan piloot te worden. / Ze droomt ervan om piloot te worden. / Zij droomt ervan piloot te worden. / Zij droomt ervan om piloot te worden.
+Nous travaillions dans le même bureau. | We werkten in hetzelfde kantoor. / Wij werkten in hetzelfde kantoor. / We werkten op hetzelfde kantoor. / Wij werkten op hetzelfde kantoor.
+Mon coiffeur parle sans arrêt. | Mijn kapper praat de hele tijd. / Mijn kapper praat aan één stuk door. / Mijn kapper praat onophoudelijk. / Mijn kapper praat non-stop.
+
+## Les animaux marins
+= nager à l'imparfait | zwom, zwommen
+requin | haai
+baleine | walvis
+dauphin | dolfijn
+pieuvre | octopus / inktvis
+crabe | krab
+méduse | kwal
+homard | kreeft
+phoque | zeehond
+coquillage | schelp
+océan | oceaan
+Les dauphins nageaient près du bateau. | De dolfijnen zwommen vlak bij de boot. / De dolfijnen zwommen dicht bij de boot. / De dolfijnen zwommen bij de boot. / De dolfijnen zwommen naast de boot. / De dolfijnen zwommen in de buurt van de boot.
+La baleine est le plus gros animal du monde. | De walvis is het grootste dier ter wereld. / De walvis is het grootste dier van de wereld.
+Une pieuvre a trois cœurs. | Een octopus heeft drie harten. / Een inktvis heeft drie harten.
+Les enfants ramassent des coquillages. | De kinderen rapen schelpen. / De kinderen rapen schelpen op. / De kinderen verzamelen schelpen. / De kinderen zoeken schelpen.
+As-tu déjà vu un requin ? | Heb je ooit een haai gezien? / Heb je weleens een haai gezien? / Heb je al eens een haai gezien?
+Je nageais mieux quand j'étais jeune. | Ik zwom beter toen ik jong was. / Toen ik jong was, zwom ik beter.
+
+## Au stade
+= jouer au présent | speel, speelt, spelen
+tennis | tennis
+basketball | basketbal
+ski | skiën
+patinage | schaatsen
+natation | zwemmen
+boxe | boksen
+médaille | medaille
+arbitre | scheidsrechter
+entraîneur | trainer / coach
+athlète | atleet
+Je joue au tennis deux fois par semaine. | Ik speel twee keer per week tennis. / Ik speel tennis twee keer per week. / Ik tennis twee keer per week.
+L'arbitre a fait une erreur. | De scheidsrechter heeft een fout gemaakt. / De scheidsrechter maakte een fout.
+Elle a gagné une médaille d'or. | Ze heeft een gouden medaille gewonnen. / Ze won een gouden medaille. / Zij heeft een gouden medaille gewonnen. / Zij won een gouden medaille.
+Notre équipe a changé d'entraîneur. | Ons team is van trainer veranderd. / Ons team heeft een nieuwe trainer. / Ons team heeft een andere trainer. / Onze ploeg is van trainer veranderd. / Onze ploeg heeft een nieuwe trainer. / Onze ploeg heeft een andere trainer.
+À quoi jouez-vous le dimanche ? | Wat spelen jullie op zondag? / Wat speelt u op zondag?
+Le ski est un sport cher. | Skiën is een dure sport.
+
+## Le barbecue
+= être en train de cuisiner | ben aan het koken, bent aan het koken, is aan het koken, zijn aan het koken
+saucisse | worst / worstje
+hamburger | hamburger
+moutarde | mosterd
+sauce | saus
+épice | specerij / kruid
+maïs | maïs
+fumée | rook
+charbon | houtskool / kolen
+allumette | lucifer
+grillé | gegrild / geroosterd
+Mon père est en train de cuisiner dehors. | Mijn vader is buiten aan het koken. / Mijn vader staat buiten te koken. / Mijn vader kookt buiten. / Mijn papa is buiten aan het koken. / Mijn papa staat buiten te koken. / Mijn papa kookt buiten.
+Veux-tu de la moutarde sur ta saucisse ? | Wil je mosterd op je worst? / Wil je mosterd op je worstje? / Wil je mosterd bij je worst? / Wil je mosterd bij je worstje?
+Il y a trop de fumée ici. | Er is hier te veel rook. / Er is te veel rook hier. / Hier is te veel rook.
+Cette sauce est vraiment piquante. | Deze saus is echt pittig. / Deze saus is echt scherp. / Deze saus is echt heet. / Deze saus is heel pittig. / Deze saus is heel scherp. / Deze saus is heel heet. / Die saus is echt pittig. / Die saus is echt scherp. / Die saus is echt heet. / Die saus is heel pittig. / Die saus is heel scherp. / Die saus is heel heet.
+Nous préférons le poisson grillé. | We eten liever gegrilde vis. / Wij eten liever gegrilde vis. / We hebben liever gegrilde vis. / Wij hebben liever gegrilde vis. / We geven de voorkeur aan gegrilde vis. / Wij geven de voorkeur aan gegrilde vis.
+Qui a mangé le dernier hamburger ? | Wie heeft de laatste hamburger opgegeten? / Wie heeft de laatste hamburger gegeten?
+
+## L'arrivée du bébé
+= être en train de dormir | ben aan het slapen / lig te slapen, bent aan het slapen / ligt te slapen, is aan het slapen / ligt te slapen, zijn aan het slapen / liggen te slapen
+enceinte | zwanger
+biberon | zuigfles / fles / flesje
+couche | luier
+poussette | kinderwagen / wandelwagen
+berceau | wieg
+garderie | crèche / kinderdagverblijf / kinderopvang
+sourire | glimlach
+nourrir | voeden / eten geven
+bercer | wiegen
+petit-fils | kleinzoon
+Chut, le bébé est en train de dormir. | Sst, de baby slaapt. / Sst, de baby is aan het slapen. / Sst, de baby ligt te slapen. / Stil, de baby slaapt. / Stil, de baby is aan het slapen. / Stil, de baby ligt te slapen.
+Ma cousine est enceinte de six mois. | Mijn nicht is zes maanden zwanger. / Mijn nichtje is zes maanden zwanger.
+Il faut changer sa couche. | We moeten zijn luier verschonen. / Wij moeten zijn luier verschonen. / We moeten zijn luier verwisselen. / Wij moeten zijn luier verwisselen. / We moeten haar luier verschonen. / Wij moeten haar luier verschonen. / We moeten haar luier verwisselen. / Wij moeten haar luier verwisselen. / Je moet zijn luier verschonen. / Jij moet zijn luier verschonen. / Je moet zijn luier verwisselen. / Jij moet zijn luier verwisselen. / Je moet haar luier verschonen. / Jij moet haar luier verschonen. / Je moet haar luier verwisselen. / Jij moet haar luier verwisselen.
+Son premier sourire était pour moi. | Zijn eerste glimlach was voor mij. / Haar eerste glimlach was voor mij.
+La garderie ouvre à sept heures. | De crèche gaat om zeven uur open. / De crèche opent om zeven uur. / Het kinderdagverblijf gaat om zeven uur open. / Het kinderdagverblijf opent om zeven uur. / De kinderopvang gaat om zeven uur open. / De kinderopvang opent om zeven uur.
+Elle a les yeux de sa mère. | Ze heeft de ogen van haar moeder. / Ze heeft de ogen van haar mama. / Zij heeft de ogen van haar moeder. / Zij heeft de ogen van haar mama.
+
+## La vie en ligne
+= être en train d'écrire | ben aan het schrijven / zit te schrijven, bent aan het schrijven / zit te schrijven, is aan het schrijven / zit te schrijven, zijn aan het schrijven / zitten te schrijven
+réseau social | sociaal netwerk / sociale media
+application | app / applicatie
+compte | account
+lien | link
+vidéo | video / filmpje
+commentaire | reactie / opmerking / commentaar
+partager | delen
+effacer | wissen / verwijderen
+sauvegarder | opslaan / bewaren
+virus | virus
+Elle est en train d'écrire un commentaire. | Ze is een reactie aan het schrijven. / Ze is een opmerking aan het schrijven. / Ze schrijft een reactie. / Zij is een reactie aan het schrijven. / Zij is een opmerking aan het schrijven. / Zij schrijft een reactie.
+N'ouvre pas ce lien ! | Open die link niet! / Open deze link niet! / Klik niet op die link!
+J'ai effacé la photo par erreur. | Ik heb de foto per ongeluk gewist. / Ik heb de foto per ongeluk verwijderd. / Ik heb per ongeluk de foto gewist. / Ik heb per ongeluk de foto verwijderd.
+As-tu sauvegardé ton travail ? | Heb je je werk opgeslagen? / Heb je je werk bewaard?
+Cette application est gratuite. | Deze app is gratis. / Die app is gratis.
+Tout le monde a partagé cette vidéo. | Iedereen heeft deze video gedeeld. / Iedereen heeft die video gedeeld. / Iedereen heeft dit filmpje gedeeld. / Iedereen heeft dat filmpje gedeeld.
+
+## Quand la nature se fâche
+= courir au passé composé | heb gerend / ben gerend / rende, hebt gerend / bent gerend / rende, heeft gerend / is gerend / rende, hebben gerend / zijn gerend / renden
+tremblement de terre | aardbeving
+inondation | overstroming
+incendie | brand
+ouragan | orkaan
+volcan | vulkaan
+sécheresse | droogte
+secours | hulpdiensten / hulp
+abri | schuilplaats
+détruire | vernietigen / verwoesten
+sauver | redden
+Nous avons couru vers la sortie. | We zijn naar de uitgang gerend. / Wij zijn naar de uitgang gerend. / We renden naar de uitgang. / Wij renden naar de uitgang.
+L'ouragan a détruit le toit. | De orkaan heeft het dak vernietigd. / De orkaan heeft het dak verwoest. / De orkaan vernietigde het dak. / De orkaan verwoestte het dak.
+Les pompiers ont sauvé tout le monde. | De brandweermannen hebben iedereen gered. / De brandweer heeft iedereen gered.
+Ce volcan est encore actif. | Deze vulkaan is nog steeds actief. / Deze vulkaan is nog actief. / Die vulkaan is nog steeds actief. / Die vulkaan is nog actief.
+Il n'a pas plu depuis trois mois. | Het heeft al drie maanden niet geregend. / Het heeft drie maanden niet geregend.
+As-tu senti le tremblement de terre ? | Heb je de aardbeving gevoeld?
+
+## Donner un coup de main
+= aider au passé composé | heb geholpen / hielp, hebt geholpen / hielp, heeft geholpen / hielp, hebben geholpen / hielpen
+bénévole | vrijwilliger
+association | vereniging
+don | gift / donatie
+sans-abri | dakloze
+communauté | gemeenschap
+réfugié | vluchteling
+soutenir | steunen / ondersteunen
+organiser | organiseren
+distribuer | uitdelen / verdelen
+vêtements usagés | tweedehands kleren / gebruikte kleren / tweedehandskleding
+J'ai aidé ma voisine à déménager. | Ik heb mijn buurvrouw helpen verhuizen. / Ik heb mijn buurvrouw geholpen met verhuizen. / Ik heb mijn buurvrouw geholpen bij het verhuizen.
+Les bénévoles distribuent des repas chauds. | De vrijwilligers delen warme maaltijden uit. / Vrijwilligers delen warme maaltijden uit.
+Cette association a besoin de dons. | Deze vereniging heeft giften nodig. / Deze vereniging heeft donaties nodig. / Die vereniging heeft giften nodig. / Die vereniging heeft donaties nodig.
+Nous donnons nos vieux vêtements. | We geven onze oude kleren weg. / Wij geven onze oude kleren weg. / We schenken onze oude kleren. / Wij schenken onze oude kleren. / We doneren onze oude kleren. / Wij doneren onze oude kleren.
+Merci, tu m'as beaucoup aidé. | Bedankt, je hebt me veel geholpen. / Bedankt, je hebt me heel erg geholpen. / Bedankt, je hebt me enorm geholpen. / Bedankt, je hebt me goed geholpen. / Dank je, je hebt me veel geholpen. / Dank je, je hebt me heel erg geholpen. / Dank je, je hebt me enorm geholpen. / Dank je, je hebt me goed geholpen.
+Qui organise la fête du quartier ? | Wie organiseert het buurtfeest? / Wie organiseert het wijkfeest?
+
+## Les grandes émotions
+= comprendre au présent | begrijp / snap, begrijpt / snapt, begrijpen / snappen
+joie | vreugde / blijdschap
+tristesse | verdriet / droefheid
+colère | woede / boosheid
+fierté | trots
+solitude | eenzaamheid
+nostalgie | nostalgie / heimwee
+soulagé | opgelucht
+gêné | verlegen / beschaamd / ongemakkelijk
+stressé | gestrest
+ému | ontroerd / geroerd
+Je comprends ta colère. | Ik begrijp je woede. / Ik begrijp je boosheid. / Ik snap je woede. / Ik snap je boosheid.
+Elle a pleuré de joie. | Ze huilde van vreugde. / Ze heeft van vreugde gehuild. / Ze huilde van blijdschap. / Ze huilde van geluk. / Zij huilde van vreugde. / Zij heeft van vreugde gehuild. / Zij huilde van blijdschap. / Zij huilde van geluk.
+Je suis soulagé, l'examen est fini. | Ik ben opgelucht, het examen is voorbij. / Ik ben opgelucht, het examen is afgelopen. / Ik ben opgelucht, het examen is klaar.
+Ils ne comprennent pas ma blague. | Ze begrijpen mijn grap niet. / Ze snappen mijn grap niet. / Zij begrijpen mijn grap niet. / Zij snappen mijn grap niet.
+Pourquoi es-tu si stressé ? | Waarom ben je zo gestrest?
+Sa lettre m'a beaucoup ému. | Zijn brief heeft me erg ontroerd. / Zijn brief heeft me erg geroerd. / Zijn brief heeft me diep ontroerd. / Zijn brief heeft me diep geroerd. / Zijn brief heeft me heel erg ontroerd. / Zijn brief heeft me heel erg geroerd. / Haar brief heeft me erg ontroerd. / Haar brief heeft me erg geroerd. / Haar brief heeft me diep ontroerd. / Haar brief heeft me diep geroerd. / Haar brief heeft me heel erg ontroerd. / Haar brief heeft me heel erg geroerd.
+
+## L'art de discuter
+= répondre au présent | antwoord, antwoordt, antwoorden
+conversation | gesprek / conversatie
+désaccord | meningsverschil / onenigheid
+argument | argument
+point de vue | standpunt / gezichtspunt
+malentendu | misverstand
+respect | respect
+convaincre | overtuigen
+interrompre | onderbreken
+critiquer | bekritiseren / kritiek geven
+s'excuser | zich verontschuldigen / zijn excuses aanbieden
+Tu ne réponds jamais à mes questions. | Je antwoordt nooit op mijn vragen. / Jij antwoordt nooit op mijn vragen. / Je beantwoordt nooit mijn vragen. / Jij beantwoordt nooit mijn vragen.
+Ne m'interromps pas, s'il te plaît. | Onderbreek me niet, alsjeblieft. / Onderbreek me niet, alstublieft. / Onderbreek mij niet, alsjeblieft. / Onderbreek mij niet, alstublieft.
+C'était seulement un malentendu. | Het was maar een misverstand. / Het was slechts een misverstand. / Het was alleen maar een misverstand. / Het was gewoon een misverstand.
+Je respecte ton point de vue. | Ik respecteer je standpunt. / Ik respecteer je mening.
+Il a réussi à me convaincre. | Het is hem gelukt me te overtuigen. / Het is hem gelukt om me te overtuigen. / Hij is erin geslaagd me te overtuigen. / Hij is erin geslaagd om me te overtuigen.
+Elle s'est excusée après la dispute. | Ze heeft na de ruzie haar excuses aangeboden. / Ze heeft haar excuses aangeboden na de ruzie. / Ze bood haar excuses aan na de ruzie. / Ze heeft zich verontschuldigd na de ruzie. / Ze heeft zich na de ruzie verontschuldigd. / Zij heeft na de ruzie haar excuses aangeboden. / Zij heeft haar excuses aangeboden na de ruzie. / Zij bood haar excuses aan na de ruzie. / Zij heeft zich verontschuldigd na de ruzie. / Zij heeft zich na de ruzie verontschuldigd.
+
+## Se faire beau
+= dire au conditionnel | zou zeggen, zouden zeggen
+barbe | baard
+moustache | snor
+frange | pony
+maquillage | make-up
+ongle | nagel
+boucle d'oreille | oorbel
+collier | ketting / halsketting
+bracelet | armband
+élégant | elegant
+se raser | zich scheren
+Je dirais que cette robe te va bien. | Ik zou zeggen dat deze jurk je goed staat. / Ik zou zeggen dat deze jurk je mooi staat. / Ik zou zeggen dat die jurk je goed staat. / Ik zou zeggen dat die jurk je mooi staat.
+Que dirais-tu d'une nouvelle coiffure ? | Wat zou je zeggen van een nieuw kapsel? / Wat denk je van een nieuw kapsel?
+Il se rase tous les deux jours. | Hij scheert zich om de dag. / Hij scheert zich om de twee dagen. / Hij scheert zich elke twee dagen.
+Tu as une feuille dans la barbe. | Je hebt een blad in je baard. / Jij hebt een blad in je baard.
+Ce collier appartenait à ma grand-mère. | Deze ketting was van mijn oma. / Deze ketting was van mijn grootmoeder. / Die ketting was van mijn oma. / Die ketting was van mijn grootmoeder.
+Vous êtes très élégante ce soir. | U bent vanavond heel elegant. / U bent heel elegant vanavond. / U bent erg elegant vanavond. / U bent vanavond erg elegant. / U ziet er vanavond heel elegant uit. / U ziet er vanavond erg elegant uit.
+
+## Les étoiles
+= aller au conditionnel | zou gaan, zouden gaan
+univers | universum / heelal
+galaxie | sterrenstelsel
+fusée | raket
+astronaute | astronaut
+télescope | telescoop
+satellite | satelliet
+extraterrestre | buitenaards wezen / alien
+gravité | zwaartekracht
+infini | oneindig
+observer | observeren / waarnemen
+Irais-tu sur la Lune ? | Zou je naar de maan gaan?
+La fusée part dans dix secondes. | De raket vertrekt over tien seconden.
+Nous observons les étoiles avec un télescope. | We observeren de sterren met een telescoop. / Wij observeren de sterren met een telescoop. / We bekijken de sterren met een telescoop. / Wij bekijken de sterren met een telescoop. / We kijken naar de sterren met een telescoop. / Wij kijken naar de sterren met een telescoop.
+Les extraterrestres existent-ils ? | Bestaan buitenaardse wezens? / Bestaan aliens?
+Sans gravité, tout flotterait. | Zonder zwaartekracht zou alles zweven. / Zonder zwaartekracht zou alles drijven.
+J'irais plus loin si je pouvais. | Ik zou verder gaan als ik kon. / Ik zou verder gaan als ik het kon. / Als ik kon, zou ik verder gaan.
+
+## En mer
+= arriver au futur antérieur | zal aangekomen zijn / zal zijn aangekomen, zult aangekomen zijn / zult zijn aangekomen / zal aangekomen zijn / zal zijn aangekomen, zal aangekomen zijn / zal zijn aangekomen, zullen aangekomen zijn / zullen zijn aangekomen
+capitaine | kapitein
+équipage | bemanning
+port | haven
+ancre | anker
+voile | zeil
+phare | vuurtoren
+tempête | storm
+marée | getij / tij
+naviguer | varen / navigeren
+gilet de sauvetage | reddingsvest
+Demain à midi, nous serons arrivés. | Morgen om twaalf uur zullen we aangekomen zijn. / Morgen om twaalf uur zullen we zijn aangekomen. / Morgen rond het middaguur zullen we aangekomen zijn. / Morgen rond het middaguur zullen we zijn aangekomen.
+La tempête a duré toute la nuit. | De storm duurde de hele nacht. / De storm heeft de hele nacht geduurd.
+Le capitaine connaît bien ce port. | De kapitein kent deze haven goed. / De kapitein kent die haven goed.
+On voit le phare de très loin. | Je ziet de vuurtoren van heel ver. / Jij ziet de vuurtoren van heel ver. / Je ziet de vuurtoren van heel ver weg. / Jij ziet de vuurtoren van heel ver weg. / We zien de vuurtoren van heel ver. / Wij zien de vuurtoren van heel ver. / We zien de vuurtoren van heel ver weg. / Wij zien de vuurtoren van heel ver weg. / De vuurtoren is van heel ver te zien.
+Mettez vos gilets de sauvetage ! | Doe jullie reddingsvesten aan! / Trek jullie reddingsvesten aan! / Doe uw reddingsvest aan! / Trek uw reddingsvest aan!
+La marée monte vite. | Het tij komt snel op. / Het getij komt snel op. / Het water stijgt snel. / Het water komt snel op.
+
+## Le chantier
+= finir au futur antérieur | zal afgemaakt hebben / zal hebben afgemaakt / zal klaar zijn, zult afgemaakt hebben / zult hebben afgemaakt / zult klaar zijn / zal afgemaakt hebben, zal afgemaakt hebben / zal hebben afgemaakt / zal klaar zijn, zullen afgemaakt hebben / zullen hebben afgemaakt / zullen klaar zijn
+construire | bouwen
+démolir | slopen / afbreken
+brique | baksteen
+ciment | cement
+grue | hijskraan / kraan
+casque | helm
+architecte | architect
+ouvrier | arbeider / bouwvakker
+tunnel | tunnel
+solide | stevig / solide
+Ils auront fini le pont en juin. | In juni zullen ze de brug afgemaakt hebben. / In juni zullen ze de brug hebben afgemaakt. / In juni zullen ze de brug af hebben. / Ze zullen de brug in juni afgemaakt hebben. / Ze zullen de brug in juni hebben afgemaakt. / Ze zullen de brug in juni af hebben. / Zij zullen de brug in juni afgemaakt hebben. / Zij zullen de brug in juni hebben afgemaakt. / Zij zullen de brug in juni af hebben.
+Le casque est obligatoire ici. | Een helm is hier verplicht. / Hier is een helm verplicht. / De helm is hier verplicht.
+L'architecte a dessiné une maison ronde. | De architect heeft een rond huis getekend. / De architect heeft een rond huis ontworpen.
+On construit une école près de chez nous. | Ze bouwen een school bij ons in de buurt. / Ze bouwen een school vlak bij ons huis. / Ze bouwen een school dicht bij ons huis. / Er wordt bij ons in de buurt een school gebouwd. / Er wordt een school gebouwd bij ons in de buurt.
+Ce mur n'est pas assez solide. | Deze muur is niet stevig genoeg. / Deze muur is niet solide genoeg. / Deze muur is niet sterk genoeg. / Die muur is niet stevig genoeg. / Die muur is niet solide genoeg. / Die muur is niet sterk genoeg.
+Quand auras-tu fini les travaux ? | Wanneer zul je de werkzaamheden afgemaakt hebben? / Wanneer zul je het werk afgemaakt hebben? / Wanneer zul je klaar zijn met het werk? / Wanneer zul je klaar zijn met de werkzaamheden?
+
+## Les mots de liaison
+= faire à l'imparfait | deed, deden
+parce que | omdat / want
+donc | dus
+cependant | echter / toch
+malgré | ondanks
+pendant | tijdens / gedurende
+d'abord | eerst / ten eerste
+ensuite | daarna / vervolgens / dan
+enfin | eindelijk / ten slotte / tenslotte
+sinon | anders
+surtout | vooral
+Je reste ici parce qu'il pleut. | Ik blijf hier omdat het regent. / Ik blijf hier, want het regent.
+Que faisiez-vous pendant l'orage ? | Wat deden jullie tijdens het onweer? / Wat deden jullie tijdens de storm? / Wat deed u tijdens het onweer? / Wat deed u tijdens de storm? / Wat waren jullie aan het doen tijdens het onweer? / Wat waren jullie aan het doen tijdens de storm?
+Nous sommes sortis malgré le froid. | We zijn ondanks de kou naar buiten gegaan. / Wij zijn ondanks de kou naar buiten gegaan. / We gingen ondanks de kou naar buiten. / Wij gingen ondanks de kou naar buiten. / We zijn naar buiten gegaan ondanks de kou. / Wij zijn naar buiten gegaan ondanks de kou.
+D'abord on mange, ensuite on discute. | Eerst eten we, daarna praten we. / Eerst eten we, dan praten we.
+Dépêche-toi, sinon nous serons en retard. | Schiet op, anders komen we te laat. / Schiet op, anders zijn we te laat. / Haast je, anders komen we te laat. / Haast je, anders zijn we te laat.
+J'aime les langues, surtout celle-ci. | Ik hou van talen, vooral van deze. / Ik hou van talen, vooral deze.

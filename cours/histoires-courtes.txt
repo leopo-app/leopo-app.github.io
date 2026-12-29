@@ -1,0 +1,508 @@
+fr | nl | sv | pl | ro | ca
+
+## Le café de Tom
+Serveur : Bonjour, monsieur ! | Goedemorgen, meneer! | God morgon! | Dzień dobry panu! | Bună ziua, domnule! | Bon dia, senyor!
+Tom : Bonjour. Un café, s'il vous plaît. | Goedemorgen. Een koffie, alstublieft. | God morgon. En kaffe, tack. | Dzień dobry. Poproszę kawę. | Bună ziua. O cafea, vă rog. | Bon dia. Un cafè, si us plau.
+Serveur : Avec du lait ? | Met melk? | Med mjölk? | Z mlekiem? | Cu lapte? | Amb llet?
+Tom : Non, merci. Avec du sucre. | Nee, dank u. Met suiker. | Nej tack. Med socker. | Nie, dziękuję. Z cukrem. | Nu, mulțumesc. Cu zahăr. | No, gràcies. Amb sucre.
+Serveur : Voici votre café. | Hier is uw koffie. | Här är ditt kaffe. | Oto pana kawa. | Poftiți cafeaua. | Aquí té el seu cafè.
+Tom : Mais c'est du thé ! | Maar dit is thee! | Men det här är te! | Ale to jest herbata! | Dar acesta este ceai! | Però això és te!
+Serveur : Oh, pardon ! Je suis très fatigué. | O, sorry! Ik ben heel moe. | Åh, förlåt! Jag är mycket trött. | Och, przepraszam! Jestem bardzo zmęczony. | Oh, scuze! Sunt foarte obosit. | Oh, perdó! Estic molt cansat.
+Tom : Alors, deux cafés : un pour moi et un pour vous ! | Dan twee koffie: een voor mij en een voor u! | Då tar vi två kaffe: en till mig och en till dig! | W takim razie dwie kawy: jedna dla mnie i jedna dla pana! | Atunci, două cafele: una pentru mine și una pentru dumneavoastră! | Doncs dos cafès: un per a mi i un per a vostè!
+
+## Le nouveau voisin
+Nina : Salut ! Tu habites ici ? | Hoi! Woon jij hier? | Hej! Bor du här? | Cześć! Mieszkasz tutaj? | Salut! Locuiești aici? | Hola! Vius aquí?
+Hugo : Oui, dans la maison bleue. | Ja, in het blauwe huis. | Ja, i det blå huset. | Tak, w niebieskim domu. | Da, în casa albastră. | Sí, a la casa blava.
+Nina : Je m'appelle Nina. Et toi ? | Ik heet Nina. En jij? | Jag heter Nina. Och du? | Mam na imię Nina. A ty? | Mă numesc Nina. Și tu? | Em dic Nina. I tu?
+Hugo : Je m'appelle Hugo. J'ai dix ans. | Ik heet Hugo. Ik ben tien jaar oud. | Jag heter Hugo. Jag är tio år gammal. | Mam na imię Hugo. Mam dziesięć lat. | Mă numesc Hugo. Am zece ani. | Em dic Hugo. Tinc deu anys.
+Nina : Moi aussi ! Tu as un animal ? | Ik ook! Heb je een huisdier? | Jag också! Har du ett husdjur? | Ja też! Masz jakieś zwierzę? | Și eu! Ai un animal? | Jo també! Tens cap animal?
+Hugo : Oui, un grand chien noir. | Ja, een grote zwarte hond. | Ja, en stor svart hund. | Tak, dużego czarnego psa. | Da, un câine mare și negru. | Sí, un gos gran i negre.
+Nina : Oh ! Alors, c'est ton chien... | O! Dan is het jouw hond... | Åh! Då är det din hund... | Och! Więc to twój pies... | Oh! Atunci este câinele tău... | Oh! Doncs és el teu gos...
+Hugo : Pourquoi ? Où est-il ? | Waarom? Waar is hij? | Varför? Var är han? | Dlaczego? Gdzie on jest? | De ce? Unde este? | Per què? On és?
+Nina : Dans ma cuisine. Il mange mon gâteau ! | In mijn keuken. Hij eet mijn taart op! | I mitt kök. Han äter min tårta! | W mojej kuchni. Je moje ciasto! | În bucătăria mea. Îmi mănâncă tortul! | A la meva cuina. Es menja el meu pastís!
+
+## Où sont mes clés ?
+Léa : Tom, où sont mes clés ? | Tom, waar zijn mijn sleutels? | Tom, var är mina nycklar? | Tom, gdzie są moje klucze? | Tom, unde sunt cheile mele? | Tom, on són les meves claus?
+Tom : Sur la table ? | Op de tafel? | På bordet? | Na stole? | Pe masă? | A la taula?
+Léa : Non. Il y a un livre et une tasse. | Nee. Er liggen een boek en een kopje. | Nej. Där finns en bok och en kopp. | Nie. Tam jest książka i filiżanka. | Nu. Sunt o carte și o ceașcă. | No. Hi ha un llibre i una tassa.
+Tom : Dans ton sac ? | In je tas? | I din väska? | W twojej torbie? | În geanta ta? | A la teva bossa?
+Léa : Non, mon sac est vide. | Nee, mijn tas is leeg. | Nej, min väska är tom. | Nie, moja torba jest pusta. | Nu, geanta mea este goală. | No, la meva bossa és buida.
+Tom : Léa, regarde ta main gauche. | Léa, kijk naar je linkerhand. | Léa, titta på din vänstra hand. | Léa, spójrz na swoją lewą rękę. | Léa, uită-te la mâna ta stângă. | Léa, mira la teva mà esquerra.
+Léa : Oh... Elles sont ici. | O... Ze zijn hier. | Åh... De är här. | Och... Są tutaj. | Oh... Sunt aici. | Oh... Són aquí.
+Tom : Tu as besoin d'un café ! | Jij hebt koffie nodig! | Du behöver en kaffe! | Potrzebujesz kawy! | Ai nevoie de o cafea! | Necessites un cafè!
+
+## Chez Mamie
+Mamie : Entre, Hugo ! Tu as faim ? | Kom binnen, Hugo! Heb je honger? | Kom in, Hugo! Är du hungrig? | Wejdź, Hugo! Jesteś głodny? | Intră, Hugo! Ți-e foame? | Entra, Hugo! Tens gana?
+Hugo : Un peu, Mamie. | Een beetje, oma. | Lite, mormor. | Trochę, babciu. | Puțin, bunico. | Una mica, àvia.
+Mamie : Voici de la soupe, du poulet et du riz. | Hier is soep, kip en rijst. | Här är soppa, kyckling och ris. | Proszę, oto zupa, kurczak i ryż. | Iată supă, pui și orez. | Aquí tens sopa, pollastre i arròs.
+Hugo : C'est beaucoup ! | Dat is veel! | Det är mycket! | To dużo! | E mult! | Això és molt!
+Mamie : Mange, mange ! Tu es trop petit. | Eet, eet! Je bent te klein. | Ät, ät! Du är för liten. | Jedz, jedz! Jesteś za mały. | Mănâncă, mănâncă! Ești prea mic. | Menja, menja! Ets massa petit.
+Hugo : C'est très bon, mais je n'ai plus faim. | Het is heel lekker, maar ik heb geen honger meer. | Det är jättegott, men jag är inte hungrig längre. | To jest bardzo dobre, ale nie jestem już głodny. | E foarte bun, dar nu-mi mai este foame. | És molt bo, però ja no tinc gana.
+Mamie : D'accord. J'ai aussi un gâteau au chocolat. | Goed. Ik heb ook een chocoladetaart. | Okej. Jag har också en chokladtårta. | Dobrze. Mam też ciasto czekoladowe. | Bine. Am și un tort de ciocolată. | D'acord. També tinc un pastís de xocolata.
+Hugo : Mamie... maintenant, j'ai faim ! | Oma... nu heb ik honger! | Mormor... nu är jag hungrig! | Babciu... teraz jestem głodny! | Bunico... acum mi-e foame! | Àvia... ara tinc gana!
+
+## Perdu en ville
+Tom : Pardon, où est la gare ? | Pardon, waar is het station? | Ursäkta, var ligger stationen? | Przepraszam, gdzie jest dworzec? | Scuzați-mă, unde este gara? | Perdoni, on és l'estació?
+Policier : Allez tout droit, puis tournez à droite. | Ga rechtdoor en dan rechtsaf. | Gå rakt fram och sväng sedan till höger. | Proszę iść prosto, a potem skręcić w prawo. | Mergeți drept înainte, apoi faceți la dreapta. | Vagi tot recte i després giri a la dreta.
+Tom : C'est loin ? | Is het ver? | Är det långt? | Czy to daleko? | Este departe? | És lluny?
+Policier : Non, cinq minutes à pied. | Nee, vijf minuten lopen. | Nej, fem minuter till fots. | Nie, pięć minut pieszo. | Nu, cinci minute pe jos. | No, cinc minuts a peu.
+Tom : Merci ! Mon train part à midi. | Bedankt! Mijn trein vertrekt om twaalf uur. | Tack! Mitt tåg går klockan tolv. | Dziękuję! Mój pociąg odjeżdża o dwunastej. | Mulțumesc! Trenul meu pleacă la ora douăsprezece. | Gràcies! El meu tren surt a les dotze.
+Policier : À midi ? Mais il est une heure ! | Om twaalf uur? Maar het is één uur! | Klockan tolv? Men klockan är ett! | O dwunastej? Ale jest pierwsza! | La douăsprezece? Dar este ora unu! | A les dotze? Però si és la una!
+Tom : Oh non ! Ma montre ne marche pas. | O nee! Mijn horloge doet het niet. | Åh nej! Min klocka fungerar inte. | O nie! Mój zegarek nie działa. | O, nu! Ceasul meu nu merge. | Oh, no! El meu rellotge no funciona.
+Policier : Alors, il y a un bon restaurant ici. | Nou, er is hier een goed restaurant. | Då finns det en bra restaurang här. | No to jest tu dobra restauracja. | Atunci, este un restaurant bun aici. | Doncs aquí hi ha un bon restaurant.
+
+## L'anniversaire de Nina
+Hugo : Bon anniversaire, Nina ! | Gefeliciteerd met je verjaardag, Nina! | Grattis på födelsedagen, Nina! | Wszystkiego najlepszego, Nina! | La mulți ani, Nina! | Per molts anys, Nina!
+Nina : Merci, Hugo ! Entre, s'il te plaît. | Dank je, Hugo! Kom binnen, alsjeblieft. | Tack, Hugo! Kom in, är du snäll. | Dziękuję, Hugo! Wejdź, proszę. | Mulțumesc, Hugo! Intră, te rog. | Gràcies, Hugo! Entra, si us plau.
+Hugo : Quel âge as-tu maintenant ? | Hoe oud ben je nu? | Hur gammal är du nu? | Ile masz teraz lat? | Câți ani ai acum? | Quants anys tens ara?
+Nina : J'ai onze ans. Je suis grande ! | Ik ben elf jaar. Ik ben groot! | Jag är elva år. Jag är stor! | Mam jedenaście lat. Jestem duża! | Am unsprezece ani. Sunt mare! | Tinc onze anys. Soc gran!
+Hugo : Voici ton cadeau. Il est petit. | Hier is je cadeau. Het is klein. | Här är din present. Den är liten. | Oto twój prezent. Jest mały. | Iată cadoul tău. Este mic. | Aquí tens el teu regal. És petit.
+Nina : La boîte bouge ! Qu'est-ce que c'est ? | De doos beweegt! Wat is het? | Lådan rör sig! Vad är det? | Pudełko się rusza! Co to jest? | Cutia se mișcă! Ce este? | La caixa es mou! Què és?
+Hugo : Ouvre la boîte lentement. | Doe de doos langzaam open. | Öppna lådan långsamt. | Otwórz pudełko powoli. | Deschide cutia încet. | Obre la caixa a poc a poc.
+Nina : Un petit chat blanc ! Il est très beau ! | Een klein wit katje! Het is heel mooi! | En liten vit katt! Den är jättefin! | Mały biały kot! Jest bardzo ładny! | O pisică mică și albă! Este foarte frumoasă! | Un gat petit i blanc! És molt bonic!
+Hugo : Il a faim. Tu as du lait ? | Het heeft honger. Heb je melk? | Den är hungrig. Har du mjölk? | Jest głodny. Masz mleko? | Îi este foame. Ai lapte? | Té gana. Tens llet?
+Nina : Oui, sur la table, à côté du gâteau. | Ja, op de tafel, naast de taart. | Ja, på bordet, bredvid tårtan. | Tak, na stole, obok tortu. | Da, pe masă, lângă tort. | Sí, a la taula, al costat del pastís.
+Hugo : Nina, regarde ! Le chat est déjà sur la table ! | Nina, kijk! De kat staat al op de tafel! | Nina, titta! Katten är redan på bordet! | Nina, patrz! Kot jest już na stole! | Nina, uite! Pisica este deja pe masă! | Nina, mira! El gat ja és damunt la taula!
+Nina : Oh non ! Il aime beaucoup mon gâteau ! | O nee! Hij vindt mijn taart heel lekker! | Åh nej! Den tycker mycket om min tårta! | O nie! Bardzo mu smakuje mój tort! | O, nu! Îi place mult tortul meu! | Oh, no! Li agrada molt el meu pastís!
+
+## Le chat sur le toit
+Mamie : Monsieur ! J'ai un problème ! | Meneer! Ik heb een probleem! | Ursäkta! Jag har ett problem! | Proszę pana! Mam problem! | Domnule! Am o problemă! | Senyor! Tinc un problema!
+Policier : Bonjour, madame. Que se passe-t-il ? | Goedemorgen, mevrouw. Wat is er aan de hand? | God morgon! Vad är det som händer? | Dzień dobry pani. Co się stało? | Bună ziua, doamnă. Ce s-a întâmplat? | Bon dia, senyora. Què passa?
+Mamie : Mon chat est sur le toit ! | Mijn kat zit op het dak! | Min katt är på taket! | Mój kot jest na dachu! | Pisica mea este pe acoperiș! | El meu gat és a la teulada!
+Policier : De quelle couleur est-il ? | Welke kleur heeft hij? | Vilken färg har den? | Jakiego jest koloru? | Ce culoare are? | De quin color és?
+Mamie : Il est noir, avec une oreille blanche. | Hij is zwart, met één wit oor. | Den är svart, med ett vitt öra. | Jest czarny, z jednym białym uchem. | Este neagră, cu o ureche albă. | És negre, amb una orella blanca.
+Policier : Je le vois. Il est très haut ! | Ik zie hem. Hij zit heel hoog! | Jag ser den. Den är mycket högt upp! | Widzę go. Jest bardzo wysoko! | O văd. Este foarte sus! | Ja el veig. És molt amunt!
+Mamie : Vous avez peur, monsieur ? | Bent u bang, meneer? | Är du rädd? | Boi się pan? | Vă este frică, domnule? | Té por, senyor?
+Policier : Un peu. Avez-vous du poisson ? | Een beetje. Hebt u vis? | Lite. Har du fisk? | Trochę. Ma pani rybę? | Puțin. Aveți pește? | Una mica. Té peix?
+Mamie : Oui, dans la cuisine. Un moment ! | Ja, in de keuken. Een momentje! | Ja, i köket. Ett ögonblick! | Tak, w kuchni. Chwileczkę! | Da, în bucătărie. Un moment! | Sí, a la cuina. Un moment!
+Policier : Regardez, le chat descend ! | Kijk, de kat komt naar beneden! | Titta, katten kommer ner! | Proszę patrzeć, kot schodzi! | Uitați-vă, pisica coboară! | Miri, el gat baixa!
+Mamie : Très bien ! Mais où est le poisson ? | Heel goed! Maar waar is de vis? | Mycket bra! Men var är fisken? | Bardzo dobrze! Ale gdzie jest ryba? | Foarte bine! Dar unde este peștele? | Molt bé! Però on és el peix?
+Policier : Pardon, madame. J'ai toujours faim le matin. | Sorry, mevrouw. Ik heb 's ochtends altijd honger. | Förlåt. Jag är alltid hungrig på morgonen. | Przepraszam panią. Rano zawsze jestem głodny. | Scuze, doamnă. Dimineața îmi este mereu foame. | Perdoni, senyora. Al matí sempre tinc gana.
+
+## Au marché
+Vendeuse : Bonjour ! Que voulez-vous ? | Goedemorgen! Wat wilt u? | God morgon! Vad vill du ha? | Dzień dobry! Co panu podać? | Bună ziua! Ce doriți? | Bon dia! Què vol?
+Tom : Je veux six pommes, s'il vous plaît. | Ik wil graag zes appels, alstublieft. | Jag vill ha sex äpplen, tack. | Poproszę sześć jabłek. | Vreau șase mere, vă rog. | Vull sis pomes, si us plau.
+Vendeuse : Rouges ou vertes ? | Rode of groene? | Röda eller gröna? | Czerwone czy zielone? | Roșii sau verzi? | Vermelles o verdes?
+Tom : Rouges. Et aussi un kilo de tomates. | Rode. En ook een kilo tomaten. | Röda. Och ett kilo tomater också. | Czerwone. I jeszcze kilogram pomidorów. | Roșii. Și un kilogram de roșii. | Vermelles. I també un quilo de tomàquets.
+Vendeuse : Les tomates sont très bonnes aujourd'hui. | De tomaten zijn heel lekker vandaag. | Tomaterna är mycket goda i dag. | Pomidory są dziś bardzo dobre. | Roșiile sunt foarte bune astăzi. | Els tomàquets són molt bons avui.
+Tom : Parfait. Combien ça coûte ? | Perfect. Hoeveel kost het? | Perfekt. Hur mycket kostar det? | Świetnie. Ile to kosztuje? | Perfect. Cât costă? | Perfecte. Quant costa?
+Vendeuse : Neuf dollars, s'il vous plaît. | Negen dollar, alstublieft. | Nio dollar, tack. | Dziewięć dolarów, proszę. | Nouă dolari, vă rog. | Nou dòlars, si us plau.
+Tom : Voici dix dollars. | Hier is tien dollar. | Här är tio dollar. | Oto dziesięć dolarów. | Poftiți zece dolari. | Aquí té deu dòlars.
+Vendeuse : Merci. Vous avez un sac ? | Dank u. Hebt u een tas? | Tack. Har du en väska? | Dziękuję. Ma pan torbę? | Mulțumesc. Aveți o geantă? | Gràcies. Té una bossa?
+Tom : Non, mais j'ai un grand chapeau. | Nee, maar ik heb een grote hoed. | Nej, men jag har en stor hatt. | Nie, ale mam duży kapelusz. | Nu, dar am o pălărie mare. | No, però tinc un barret gran.
+Vendeuse : Un chapeau ? Pour les pommes ? | Een hoed? Voor de appels? | En hatt? Till äpplena? | Kapelusz? Na jabłka? | O pălărie? Pentru mere? | Un barret? Per a les pomes?
+Tom : Oui ! Et les tomates vont dans mes poches. | Ja! En de tomaten gaan in mijn zakken. | Ja! Och tomaterna får ligga i mina fickor. | Tak! A pomidory idą do moich kieszeni. | Da! Iar roșiile merg în buzunarele mele. | Sí! I els tomàquets van a les meves butxaques.
+
+## Le mauvais numéro
+Léa : Allô, bonjour ! Je voudrais une pizza. | Hallo, goedemorgen! Ik wil graag een pizza. | Hallå, god dag! Jag skulle vilja ha en pizza. | Halo, dzień dobry! Chciałabym pizzę. | Alo, bună ziua! Aș dori o pizza. | Hola, bon dia! Voldria una pizza.
+Mamie : Une pizza ? Quelle bonne idée ! | Een pizza? Wat een goed idee! | En pizza? Vilken bra idé! | Pizzę? Co za dobry pomysł! | O pizza? Ce idee bună! | Una pizza? Quina bona idea!
+Léa : Avec du fromage et des tomates, s'il vous plaît. | Met kaas en tomaten, alstublieft. | Med ost och tomater, tack. | Z serem i pomidorami, proszę. | Cu brânză și roșii, vă rog. | Amb formatge i tomàquet, si us plau.
+Mamie : Moi, je préfère avec des légumes. | Ik heb hem liever met groente. | Jag föredrar den med grönsaker. | Ja wolę z warzywami. | Eu o prefer cu legume. | Jo la prefereixo amb verdures.
+Léa : Euh... d'accord. Combien ça coûte ? | Eh... goed. Hoeveel kost het? | Öh... okej. Hur mycket kostar det? | Yyy... dobrze. Ile to kosztuje? | Ăă... bine. Cât costă? | Eh... d'acord. Quant costa?
+Mamie : Je ne sais pas. Je ne vends pas de pizzas ! | Ik weet het niet. Ik verkoop geen pizza's! | Jag vet inte. Jag säljer inte pizzor! | Nie wiem. Nie sprzedaję pizzy! | Nu știu. Eu nu vând pizza! | No ho sé. Jo no venc pizzes!
+Léa : Ce n'est pas le restaurant ? | Is dit niet het restaurant? | Är det inte restaurangen? | To nie restauracja? | Nu este restaurantul? | No és el restaurant?
+Mamie : Non, c'est ma maison. Je suis une grand-mère. | Nee, dit is mijn huis. Ik ben een oma. | Nej, det är mitt hus. Jag är en mormor. | Nie, to mój dom. Jestem babcią. | Nu, este casa mea. Sunt o bunică. | No, és casa meva. Soc una àvia.
+Léa : Oh, pardon, madame ! Bonne journée ! | O, sorry, mevrouw! Een fijne dag nog! | Åh, förlåt! Ha en bra dag! | Och, przepraszam panią! Miłego dnia! | Oh, scuze, doamnă! O zi bună! | Oh, perdoni, senyora! Que tingui un bon dia!
+Mamie : Attendez ! Vous avez faim ? | Wacht! Hebt u honger? | Vänta! Är du hungrig? | Proszę poczekać! Jest pani głodna? | Așteptați! Vă este foame? | Esperi! Té gana?
+Léa : Oui, très faim. | Ja, veel honger. | Ja, mycket hungrig. | Tak, bardzo głodna. | Da, foarte foame. | Sí, molta gana.
+Mamie : J'ai de la soupe chaude. Venez chez moi ! | Ik heb warme soep. Kom naar mijn huis! | Jag har varm soppa. Kom hem till mig! | Mam ciepłą zupę. Proszę przyjść do mnie! | Am supă caldă. Veniți la mine! | Tinc sopa calenta. Vingui a casa meva!
+
+## Il fait froid
+Mamie : Hugo, il fait froid dehors ! | Hugo, het is koud buiten! | Hugo, det är kallt ute! | Hugo, na dworze jest zimno! | Hugo, e frig afară! | Hugo, fa fred a fora!
+Hugo : Je sais, Mamie. J'ai un manteau. | Ik weet het, oma. Ik heb een jas. | Jag vet, mormor. Jag har en jacka. | Wiem, babciu. Mam płaszcz. | Știu, bunico. Am un palton. | Ja ho sé, àvia. Tinc un abric.
+Mamie : Et un chapeau ? Et des gants ? | En een hoed? En handschoenen? | Och en hatt? Och handskar? | A kapelusz? A rękawiczki? | Și o pălărie? Și mănuși? | I un barret? I guants?
+Hugo : Mamie, l'école est à deux minutes ! | Oma, de school is twee minuten hiervandaan! | Mormor, skolan ligger två minuter härifrån! | Babciu, szkoła jest dwie minuty stąd! | Bunico, școala e la două minute de aici! | Àvia, l'escola és a dos minuts!
+Mamie : Il neige, mon petit. Voici un pull. | Het sneeuwt, mijn jongen. Hier is een trui. | Det snöar, min lille vän. Här är en tröja. | Pada śnieg, mój mały. Masz tu sweter. | Ninge, micuțule. Iată un pulover. | Neva, petit meu. Aquí tens un jersei.
+Hugo : Mais j'ai déjà deux pulls ! | Maar ik heb al twee truien aan! | Men jag har redan två tröjor! | Ale mam już dwa swetry! | Dar am deja două pulovere! | Però ja porto dos jerseis!
+Mamie : Trois, c'est mieux que deux. | Drie is beter dan twee. | Tre är bättre än två. | Trzy to lepiej niż dwa. | Trei e mai bine decât două. | Tres és millor que dos.
+Hugo : Mamie, je ne peux pas marcher ! | Oma, ik kan niet lopen! | Mormor, jag kan inte gå! | Babciu, nie mogę chodzić! | Bunico, nu pot să merg! | Àvia, no puc caminar!
+Mamie : Tu es très beau. Bonne journée ! | Je ziet er heel mooi uit. Een fijne dag! | Du är jättefin. Ha en bra dag! | Wyglądasz bardzo ładnie. Miłego dnia! | Ești foarte frumos. O zi bună! | Estàs molt maco. Que tinguis un bon dia!
+Nina : Salut, Hugo ! Où vas-tu ? | Hoi, Hugo! Waar ga je heen? | Hej, Hugo! Vart går du? | Cześć, Hugo! Dokąd idziesz? | Salut, Hugo! Unde mergi? | Hola, Hugo! On vas?
+Hugo : À l'école. Tu ne viens pas ? | Naar school. Ga je niet mee? | Till skolan. Kommer du inte? | Do szkoły. Nie idziesz? | La școală. Tu nu vii? | A l'escola. Tu no vens?
+Nina : Hugo, aujourd'hui, c'est dimanche ! | Hugo, het is vandaag zondag! | Hugo, i dag är det söndag! | Hugo, dzisiaj jest niedziela! | Hugo, astăzi este duminică! | Hugo, avui és diumenge!
+
+## Le rhume de Léa
+Médecin : Bonjour, Léa. Qu'est-ce qui ne va pas ? | Goedemorgen, Léa. Wat is er aan de hand? | God morgon, Léa. Vad är det för fel? | Dzień dobry pani. Co pani dolega? | Bună ziua, Léa. Ce vă supără? | Bon dia, Léa. Què li passa?
+Léa : J'ai mal à la tête et je tousse. | Ik heb hoofdpijn en ik hoest. | Jag har ont i huvudet och jag hostar. | Boli mnie głowa i mam kaszel. | Mă doare capul și tușesc. | Tinc mal de cap i tusso.
+Médecin : Avez-vous de la fièvre ? | Hebt u koorts? | Har du feber? | Czy ma pani gorączkę? | Aveți febră? | Té febre?
+Léa : Non, mais je dors très mal. | Nee, maar ik slaap heel slecht. | Nej, men jag sover mycket dåligt. | Nie, ale bardzo źle śpię. | Nu, dar dorm foarte prost. | No, però dormo molt malament.
+Médecin : Vous devez rester à la maison trois jours. | U moet drie dagen thuisblijven. | Du måste stanna hemma i tre dagar. | Musi pani zostać w domu przez trzy dni. | Trebuie să stați acasă trei zile. | S'ha de quedar a casa tres dies.
+Léa : Je ne peux pas aller au travail ? | Kan ik niet naar mijn werk gaan? | Kan jag inte gå till jobbet? | Nie mogę iść do pracy? | Nu pot să merg la serviciu? | No puc anar a la feina?
+Médecin : Non. C'est impossible. | Nee. Dat is onmogelijk. | Nej. Det är omöjligt. | Nie. To niemożliwe. | Nu. Este imposibil. | No. És impossible.
+Léa : Merci, docteur ! Je me sens déjà mieux. | Dank u, dokter! Ik voel me al beter. | Tack, doktorn! Jag mår redan bättre. | Dziękuję, panie doktorze! Już czuję się lepiej. | Mulțumesc, domnule doctor! Mă simt deja mai bine. | Gràcies, doctor! Ja em trobo millor.
+
+## La robe rouge
+Vendeuse : Bonjour ! Je peux vous aider ? | Goedemorgen! Kan ik u helpen? | God dag! Kan jag hjälpa dig? | Dzień dobry! Czy mogę pani pomóc? | Bună ziua! Vă pot ajuta? | Bon dia! La puc ajudar?
+Léa : Oui, je cherche une robe pour un mariage. | Ja, ik zoek een jurk voor een bruiloft. | Ja, jag letar efter en klänning till ett bröllop. | Tak, szukam sukienki na wesele. | Da, caut o rochie pentru o nuntă. | Sí, busco un vestit per a un casament.
+Vendeuse : Cette robe rouge est magnifique. | Deze rode jurk is prachtig. | Den här röda klänningen är underbar. | Ta czerwona sukienka jest wspaniała. | Această rochie roșie este minunată. | Aquest vestit vermell és magnífic.
+Léa : C'est vrai. Combien coûte-t-elle ? | Dat is waar. Hoeveel kost hij? | Det är sant. Hur mycket kostar den? | To prawda. Ile kosztuje? | Este adevărat. Cât costă? | És veritat. Quant costa?
+Vendeuse : Deux cents dollars. | Tweehonderd dollar. | Tvåhundra dollar. | Dwieście dolarów. | Două sute de dolari. | Dos-cents dòlars.
+Léa : C'est trop cher pour moi. | Dat is te duur voor mij. | Det är för dyrt för mig. | To dla mnie za drogo. | Este prea scump pentru mine. | És massa car per a mi.
+Vendeuse : La même robe existe en vert, à cinquante dollars. | Dezelfde jurk is er ook in het groen, voor vijftig dollar. | Samma klänning finns i grönt, för femtio dollar. | Ta sama sukienka jest też zielona, za pięćdziesiąt dolarów. | Aceeași rochie există pe verde, la cincizeci de dolari. | El mateix vestit existeix en verd, per cinquanta dòlars.
+Léa : Parfait ! Le vert est ma couleur préférée. | Perfect! Groen is mijn lievelingskleur. | Perfekt! Grönt är min favoritfärg. | Świetnie! Zielony to mój ulubiony kolor. | Perfect! Verdele este culoarea mea preferată. | Perfecte! El verd és el meu color preferit.
+
+## Le grand secret
+Nina : Hugo, tu sais garder un secret ? | Hugo, kun je een geheim bewaren? | Hugo, kan du hålla en hemlighet? | Hugo, umiesz dochować tajemnicy? | Hugo, știi să păstrezi un secret? | Hugo, saps guardar un secret?
+Hugo : Bien sûr ! Je ne dis jamais rien. | Natuurlijk! Ik zeg nooit iets. | Självklart! Jag säger aldrig något. | Oczywiście! Nigdy nic nie mówię. | Bineînțeles! Nu spun niciodată nimic. | És clar! No dic mai res.
+Nina : Samedi, nous faisons une fête pour Mamie. | Zaterdag geven we een feest voor oma. | På lördag har vi en fest för mormor. | W sobotę robimy przyjęcie dla babci. | Sâmbătă facem o petrecere pentru bunica. | Dissabte fem una festa per a l'àvia.
+Hugo : Super ! Elle le sait ? | Super! Weet ze het? | Toppen! Vet hon om det? | Super! Ona o tym wie? | Super! Ea știe? | Genial! Ella ho sap?
+Nina : Non, c'est une surprise. | Nee, het is een verrassing. | Nej, det är en överraskning. | Nie, to niespodzianka. | Nu, este o surpriză. | No, és una sorpresa.
+Mamie : Bonjour, les enfants ! De quoi parlez-vous ? | Hallo, kinderen! Waar praten jullie over? | Hej, barn! Vad pratar ni om? | Dzień dobry, dzieci! O czym rozmawiacie? | Bună, copii! Despre ce vorbiți? | Hola, nens! De què parleu?
+Hugo : De rien ! Pas de la fête de samedi ! | Over niets! Niet over het feest van zaterdag! | Om ingenting! Inte om festen på lördag! | O niczym! Nie o sobotnim przyjęciu! | Despre nimic! Nu despre petrecerea de sâmbătă! | De res! I no de la festa de dissabte!
+Nina : Hugo... tu parles trop ! | Hugo... jij praat te veel! | Hugo... du pratar för mycket! | Hugo... za dużo mówisz! | Hugo... vorbești prea mult! | Hugo... parles massa!
+
+## Le cours de cuisine
+Léa : Tom, qu'est-ce que tu fais ? | Tom, wat ben je aan het doen? | Tom, vad gör du? | Tom, co robisz? | Tom, ce faci? | Tom, què fas?
+Tom : Je prépare le souper. C'est une nouvelle recette. | Ik maak het avondeten klaar. Het is een nieuw recept. | Jag lagar middag. Det är ett nytt recept. | Przygotowuję kolację. To nowy przepis. | Pregătesc cina. Este o rețetă nouă. | Preparo el sopar. És una recepta nova.
+Léa : Ça sent bizarre... | Het ruikt raar... | Det luktar konstigt... | Dziwnie pachnie... | Miroase ciudat... | Fa una olor estranya...
+Tom : Il faut deux oignons et beaucoup d'ail. | Je hebt twee uien en veel knoflook nodig. | Man behöver två lökar och mycket vitlök. | Potrzeba dwóch cebul i dużo czosnku. | Trebuie două cepe și mult usturoi. | Calen dues cebes i molt d'all.
+Léa : Combien d'ail as-tu mis ? | Hoeveel knoflook heb je erin gedaan? | Hur mycket vitlök har du tagit? | Ile dałeś czosnku? | Cât usturoi ai pus? | Quant d'all hi has posat?
+Tom : Dix têtes, comme dans la recette. | Tien bollen, zoals in het recept. | Tio hela lökar, precis som i receptet. | Dziesięć główek, jak w przepisie. | Zece căpățâni, ca în rețetă. | Deu cabeces, com a la recepta.
+Léa : Tom, la recette est pour cinquante personnes ! | Tom, het recept is voor vijftig personen! | Tom, receptet är för femtio personer! | Tom, ten przepis jest dla pięćdziesięciu osób! | Tom, rețeta este pentru cincizeci de persoane! | Tom, la recepta és per a cinquanta persones!
+Tom : Nous pouvons inviter les voisins ? | Kunnen we de buren uitnodigen? | Kan vi bjuda in grannarna? | Możemy zaprosić sąsiadów? | Putem să invităm vecinii? | Podem convidar els veïns?
+
+## L'examen
+Nina : Tu es prêt pour l'examen d'anglais ? | Ben je klaar voor het examen Engels? | Är du redo för provet i engelska? | Jesteś gotowy na egzamin z angielskiego? | Ești pregătit pentru examenul de engleză? | Estàs preparat per a l'examen d'anglès?
+Hugo : Non ! Je ne comprends rien à la grammaire. | Nee! Ik begrijp niets van de grammatica. | Nej! Jag förstår ingenting av grammatiken. | Nie! Nic nie rozumiem z gramatyki. | Nu! Nu înțeleg nimic din gramatică. | No! No entenc res de la gramàtica.
+Nina : Je peux t'aider ce soir, si tu veux. | Ik kan je vanavond helpen, als je wilt. | Jag kan hjälpa dig i kväll, om du vill. | Mogę ci pomóc dziś wieczorem, jeśli chcesz. | Te pot ajuta diseară, dacă vrei. | Et puc ajudar aquest vespre, si vols.
+Hugo : Merci ! À quelle heure ? | Bedankt! Hoe laat? | Tack! Vilken tid? | Dzięki! O której? | Mulțumesc! La ce oră? | Gràcies! A quina hora?
+Nina : À sept heures, à la bibliothèque. | Om zeven uur, in de bibliotheek. | Klockan sju, på biblioteket. | O siódmej, w bibliotece. | La ora șapte, la bibliotecă. | A les set, a la biblioteca.
+Hugo : Parfait. L'examen est mardi, n'est-ce pas ? | Perfect. Het examen is dinsdag, toch? | Perfekt. Provet är på tisdag, eller hur? | Świetnie. Egzamin jest we wtorek, prawda? | Perfect. Examenul este marți, nu-i așa? | Perfecte. L'examen és dimarts, oi?
+Nina : Non, Hugo. Il est dans dix minutes. | Nee, Hugo. Het is over tien minuten. | Nej, Hugo. Det är om tio minuter. | Nie, Hugo. Jest za dziesięć minut. | Nu, Hugo. Este peste zece minute. | No, Hugo. És d'aquí a deu minuts.
+Hugo : Alors, j'ai besoin d'un miracle ! | Dan heb ik een wonder nodig! | Då behöver jag ett mirakel! | W takim razie potrzebuję cudu! | Atunci am nevoie de un miracol! | Doncs necessito un miracle!
+
+## Le voisin bruyant
+Léa : Tom, tu entends cette musique ? | Tom, hoor je die muziek? | Tom, hör du musiken? | Tom, słyszysz tę muzykę? | Tom, auzi muzica asta? | Tom, sents aquesta música?
+Tom : Oui. Ça vient de la maison d'à côté. | Ja. Het komt uit het huis hiernaast. | Ja. Det kommer från huset bredvid. | Tak. Dochodzi z domu obok. | Da. Vine din casa de alături. | Sí. Ve de la casa del costat.
+Léa : Il est minuit ! Je veux dormir. | Het is middernacht! Ik wil slapen. | Det är midnatt! Jag vill sova. | Jest północ! Chcę spać. | Este miezul nopții! Vreau să dorm. | És mitjanit! Vull dormir.
+Tom : C'est une trompette, je crois. | Het is een trompet, denk ik. | Det är en trumpet, tror jag. | To chyba trąbka. | Este o trompetă, cred. | És una trompeta, em sembla.
+Léa : Nous devons parler au voisin. | We moeten met de buurman praten. | Vi måste prata med grannen. | Musimy porozmawiać z sąsiadem. | Trebuie să vorbim cu vecinul. | Hem de parlar amb el veí.
+Tom : Tu peux y aller ? Je suis timide. | Kun jij gaan? Ik ben verlegen. | Kan du gå dit? Jag är blyg. | Możesz tam pójść? Jestem nieśmiały. | Poți să mergi tu? Eu sunt timid. | Hi pots anar tu? Soc tímid.
+Léa : D'accord, j'y vais. Bonsoir ! Il y a quelqu'un ? | Goed, ik ga. Goedenavond! Is daar iemand? | Okej, jag går. God kväll! Är det någon där? | Dobrze, idę. Dobry wieczór! Jest tam ktoś? | Bine, mă duc. Bună seara! Este cineva acolo? | D'acord, hi vaig. Bona nit! Que hi ha algú?
+Mamie : Bonsoir ! Vous aimez ma musique ? | Goedenavond! Vindt u mijn muziek mooi? | God kväll! Tycker du om min musik? | Dobry wieczór! Podoba się pani moja muzyka? | Bună seara! Vă place muzica mea? | Bona nit! Li agrada la meva música?
+Léa : Oh ! C'est vous qui jouez ? | O! Bent u het die speelt? | Åh! Är det du som spelar? | Och! To pani gra? | Oh! Dumneavoastră cântați? | Oh! És vostè qui toca?
+Mamie : Oui, j'apprends. J'ai un concert samedi. | Ja, ik ben het aan het leren. Zaterdag heb ik een concert. | Ja, jag håller på att lära mig. Jag har en konsert på lördag. | Tak, uczę się. W sobotę mam koncert. | Da, învăț. Am un concert sâmbătă. | Sí, estic aprenent. Tinc un concert dissabte.
+Tom : Alors, Léa ? Que dit le voisin ? | En, Léa? Wat zegt de buurman? | Nå, Léa? Vad säger grannen? | I co, Léa? Co mówi sąsiad? | Ei, Léa? Ce spune vecinul? | I doncs, Léa? Què diu el veí?
+Léa : Nous avons deux billets pour samedi ! | We hebben twee kaartjes voor zaterdag! | Vi har två biljetter till lördag! | Mamy dwa bilety na sobotę! | Avem două bilete pentru sâmbătă! | Tenim dues entrades per a dissabte!
+
+## Le régime de Tom
+Tom : C'est décidé : je mange mieux ! | Het is besloten: ik ga beter eten! | Det är bestämt: jag äter bättre! | Postanowione: jem lepiej! | M-am hotărât: mănânc mai bine! | Està decidit: menjo millor!
+Léa : Bravo ! Que manges-tu à midi ? | Bravo! Wat eet je tussen de middag? | Bravo! Vad äter du till lunch? | Brawo! Co jesz na obiad? | Bravo! Ce mănânci la prânz? | Bravo! Què menges al migdia?
+Tom : Une salade, une pomme et de l'eau. | Een salade, een appel en water. | En sallad, ett äpple och vatten. | Sałatkę, jabłko i wodę. | O salată, un măr și apă. | Una amanida, una poma i aigua.
+Léa : C'est tout ? Tu es courageux. | Is dat alles? Wat ben je dapper. | Är det allt? Du är modig. | To wszystko? Jesteś odważny. | Asta e tot? Ești curajos. | Això és tot? Ets valent.
+Tom : Je ne pense jamais au chocolat. | Ik denk nooit aan chocolade. | Jag tänker aldrig på choklad. | Nigdy nie myślę o czekoladzie. | Nu mă gândesc niciodată la ciocolată. | No penso mai en la xocolata.
+Léa : Jamais ? C'est difficile à croire. | Nooit? Dat is moeilijk te geloven. | Aldrig? Det är svårt att tro. | Nigdy? Trudno w to uwierzyć. | Niciodată? E greu de crezut. | Mai? És difícil de creure.
+Tom : Ni aux gâteaux, ni à la glace... | Ook niet aan taart, ook niet aan ijs... | Inte på tårtor, inte på glass... | Ani o ciastach, ani o lodach... | Nici la prăjituri, nici la înghețată... | Ni en els pastissos, ni en el gelat...
+Léa : Tom, tu parles seulement de desserts. | Tom, je praat alleen maar over toetjes. | Tom, du pratar bara om efterrätter. | Tom, mówisz tylko o deserach. | Tom, vorbești numai despre deserturi. | Tom, només parles de postres.
+Tom : Qu'est-ce que tu as dans ton sac ? | Wat heb je in je tas? | Vad har du i din väska? | Co masz w torbie? | Ce ai în geantă? | Què tens a la bossa?
+Léa : Rien... Seulement un petit biscuit. | Niets... Alleen een klein koekje. | Ingenting... Bara en liten kaka. | Nic... Tylko małe ciastko. | Nimic... Doar un biscuit mic. | Res... Només una galeta petita.
+Tom : Donne-moi la moitié, s'il te plaît ! | Geef me de helft, alsjeblieft! | Ge mig hälften, snälla! | Daj mi połowę, proszę! | Dă-mi jumătate, te rog! | Dona-me'n la meitat, si us plau!
+Léa : Ton régime dure depuis dix minutes ! | Je dieet duurt al tien minuten! | Din diet har pågått i tio minuter! | Twoja dieta trwa od dziesięciu minut! | Dieta ta durează de zece minute! | La teva dieta dura des de fa deu minuts!
+
+## Le restaurant chic
+Serveur : Bonsoir. Avez-vous une réservation ? | Goedenavond. Hebt u een reservering? | God kväll. Har ni en reservation? | Dobry wieczór. Czy mają państwo rezerwację? | Bună seara. Aveți o rezervare? | Bona nit. Tenen una reserva?
+Tom : Oui, une table pour deux personnes. | Ja, een tafel voor twee personen. | Ja, ett bord för två personer. | Tak, stolik dla dwóch osób. | Da, o masă pentru două persoane. | Sí, una taula per a dues persones.
+Serveur : Très bien. Voici le menu. | Heel goed. Hier is het menu. | Mycket bra. Här är menyn. | Bardzo dobrze. Oto menu. | Foarte bine. Iată meniul. | Molt bé. Aquí tenen el menú.
+Léa : Tom, je ne comprends rien à ce menu. | Tom, ik begrijp niets van dit menu. | Tom, jag förstår ingenting av den här menyn. | Tom, nic nie rozumiem z tego menu. | Tom, nu înțeleg nimic din acest meniu. | Tom, no entenc res d'aquest menú.
+Tom : Moi non plus, mais c'est très chic. | Ik ook niet, maar het is heel chic. | Inte jag heller, men det är mycket elegant. | Ja też nie, ale jest bardzo elegancko. | Nici eu, dar este foarte elegant. | Jo tampoc, però és molt elegant.
+Serveur : Vous avez choisi ? | Hebt u gekozen? | Har ni valt? | Czy państwo już wybrali? | Ați ales? | Ja han triat?
+Tom : Nous prenons le numéro sept, s'il vous plaît. | Wij nemen nummer zeven, alstublieft. | Vi tar nummer sju, tack. | Poprosimy numer siedem. | Luăm numărul șapte, vă rog. | Prendrem el número set, si us plau.
+Serveur : Le numéro sept ? Vous êtes sûr, monsieur ? | Nummer zeven? Weet u het zeker, meneer? | Nummer sju? Är du säker? | Numer siedem? Jest pan pewien? | Numărul șapte? Sunteți sigur, domnule? | El número set? N'està segur, senyor?
+Tom : Bien sûr. C'est mon plat préféré ! | Natuurlijk. Het is mijn lievelingsgerecht! | Självklart. Det är min favoriträtt! | Oczywiście. To moje ulubione danie! | Bineînțeles. Este mâncarea mea preferată! | És clar. És el meu plat preferit!
+Serveur : Monsieur, le numéro sept est le pianiste. | Meneer, nummer zeven is de pianist. | Ursäkta, men nummer sju är pianisten. | Proszę pana, numer siedem to pianista. | Domnule, numărul șapte este pianistul. | Senyor, el número set és el pianista.
+Léa : Ce n'est pas grave. Est-ce qu'il joue bien ? | Dat geeft niet. Speelt hij goed? | Det gör inget. Spelar han bra? | Nic nie szkodzi. Czy dobrze gra? | Nu-i nimic. Cântă bine? | No passa res. Que toca bé?
+Tom : J'espère. Et deux pizzas, s'il vous plaît ! | Ik hoop het. En twee pizza's, alstublieft! | Jag hoppas det. Och två pizzor, tack! | Mam nadzieję. I dwie pizze, proszę! | Sper că da. Și două pizze, vă rog! | Espero que sí. I dues pizzes, si us plau!
+
+## La panne d'internet
+Nina : Internet ne marche plus ! C'est terrible ! | Het internet doet het niet meer! Wat vreselijk! | Internet fungerar inte längre! Det är hemskt! | Internet już nie działa! To straszne! | Internetul nu mai merge! E groaznic! | Internet ja no funciona! És terrible!
+Hugo : Qu'est-ce qu'on fait maintenant ? | Wat doen we nu? | Vad gör vi nu? | Co teraz robimy? | Ce facem acum? | Què fem ara?
+Mamie : Vous pouvez lire un livre. | Jullie kunnen een boek lezen. | Ni kan läsa en bok. | Możecie poczytać książkę. | Puteți citi o carte. | Podeu llegir un llibre.
+Nina : Un livre ? Où est le bouton ? | Een boek? Waar zit de knop? | En bok? Var är knappen? | Książkę? Gdzie jest przycisk? | O carte? Unde este butonul? | Un llibre? On és el botó?
+Mamie : Très drôle. Vous connaissez les cartes ? | Heel grappig. Kennen jullie kaartspelen? | Mycket roligt. Kan ni spela kort? | Bardzo śmieszne. Umiecie grać w karty? | Foarte amuzant. Știți să jucați cărți? | Molt graciós. Sabeu jugar a cartes?
+Hugo : Un peu. Tu nous apprends un jeu ? | Een beetje. Leer je ons een spel? | Lite. Kan du lära oss ett spel? | Trochę. Nauczysz nas jakiejś gry? | Puțin. Ne înveți un joc? | Una mica. Ens ensenyes un joc?
+Mamie : D'accord. Le perdant fait la vaisselle. | Goed. De verliezer doet de afwas. | Okej. Förloraren diskar. | Dobrze. Przegrany zmywa naczynia. | Bine. Cine pierde spală vasele. | D'acord. Qui perd renta els plats.
+Nina : Je gagne toujours. Je n'ai pas peur ! | Ik win altijd. Ik ben niet bang! | Jag vinner alltid. Jag är inte rädd! | Zawsze wygrywam. Nie boję się! | Eu câștig mereu. Nu mi-e frică! | Jo sempre guanyo. No tinc por!
+Mamie : Voilà, j'ai encore gagné. | Zo, ik heb weer gewonnen. | Så där, jag vann igen. | Proszę, znowu wygrałam. | Gata, am câștigat din nou. | Ja està, he tornat a guanyar.
+Hugo : Dix fois ! Mamie, comment fais-tu ? | Tien keer! Oma, hoe doe je dat? | Tio gånger! Mormor, hur gör du? | Dziesięć razy! Babciu, jak ty to robisz? | De zece ori! Bunico, cum faci? | Deu vegades! Àvia, com ho fas?
+Nina : Hugo, regarde ! Internet marche de nouveau ! | Hugo, kijk! Het internet doet het weer! | Hugo, titta! Internet fungerar igen! | Hugo, patrz! Internet znowu działa! | Hugo, uite! Internetul merge din nou! | Hugo, mira! Internet torna a funcionar!
+Hugo : Pas maintenant, Nina. Je veux gagner une fois ! | Niet nu, Nina. Ik wil één keer winnen! | Inte nu, Nina. Jag vill vinna en gång! | Nie teraz, Nina. Chcę raz wygrać! | Nu acum, Nina. Vreau să câștig o dată! | Ara no, Nina. Vull guanyar una vegada!
+
+## Le match de soccer
+Hugo : Le match commence dans une heure ! | De wedstrijd begint over een uur! | Matchen börjar om en timme! | Mecz zaczyna się za godzinę! | Meciul începe peste o oră! | El partit comença d'aquí a una hora!
+Nina : Notre équipe est prête ? | Is ons team klaar? | Är vårt lag redo? | Nasza drużyna jest gotowa? | Echipa noastră este pregătită? | El nostre equip està preparat?
+Hugo : Non, il manque un joueur. Paul est malade. | Nee, er ontbreekt een speler. Paul is ziek. | Nej, det saknas en spelare. Paul är sjuk. | Nie, brakuje jednego gracza. Paul jest chory. | Nu, lipsește un jucător. Paul este bolnav. | No, falta un jugador. En Paul està malalt.
+Nina : Nous devons trouver quelqu'un ! | We moeten iemand vinden! | Vi måste hitta någon! | Musimy kogoś znaleźć! | Trebuie să găsim pe cineva! | Hem de trobar algú!
+Hugo : Monsieur ! Vous savez jouer au soccer ? | Meneer! Kunt u voetballen? | Ursäkta! Kan du spela fotboll? | Proszę pana! Umie pan grać w piłkę nożną? | Domnule! Știți să jucați fotbal? | Senyor! Sap jugar a futbol?
+Policier : Moi ? Je travaille, les enfants. | Ik? Ik ben aan het werk, kinderen. | Jag? Jag arbetar, barn. | Ja? Ja pracuję, dzieci. | Eu? Eu lucrez, copii. | Jo? Estic treballant, nens.
+Nina : C'est une urgence ! | Het is een noodgeval! | Det är en nödsituation! | To nagły wypadek! | Este o urgență! | És una urgència!
+Policier : Une urgence ? Alors, je dois venir ! | Een noodgeval? Dan moet ik komen! | En nödsituation? Då måste jag komma! | Nagły wypadek? W takim razie muszę przyjść! | O urgență? Atunci trebuie să vin! | Una urgència? Doncs he de venir!
+Hugo : Vous courez très vite, monsieur ! | U rent heel snel, meneer! | Du springer mycket snabbt! | Bardzo szybko pan biega! | Alergați foarte repede, domnule! | Corre molt ràpid, senyor!
+Policier : Je cours après les voleurs tous les jours. | Ik ren elke dag achter dieven aan. | Jag springer efter tjuvar varje dag. | Codziennie biegam za złodziejami. | Alerg după hoți în fiecare zi. | Corro darrere dels lladres cada dia.
+Nina : Nous gagnons cinq à zéro ! | We winnen met vijf tegen nul! | Vi vinner med fem mot noll! | Wygrywamy pięć do zera! | Câștigăm cu cinci la zero! | Guanyem cinc a zero!
+Policier : Et l'autre équipe veut appeler la police ! | En het andere team wil de politie bellen! | Och det andra laget vill ringa polisen! | A druga drużyna chce wezwać policję! | Iar cealaltă echipă vrea să cheme poliția! | I l'altre equip vol trucar a la policia!
+
+## Les vacances de Tom
+Léa : Alors, comment étaient tes vacances ? | En, hoe was je vakantie? | Nå, hur var din semester? | I jak tam twoje wakacje? | Ei, cum a fost vacanța ta? | I doncs, com van anar les vacances?
+Tom : Terribles ! Il a plu tous les jours. | Vreselijk! Het heeft elke dag geregend. | Hemsk! Det regnade varje dag. | Okropnie! Codziennie padał deszcz. | Groaznică! A plouat în fiecare zi. | Terribles! Va ploure cada dia.
+Léa : Oh non ! Tu n'es pas allé à la plage ? | O nee! Ben je niet naar het strand gegaan? | Åh nej! Gick du inte till stranden? | O nie! Nie poszedłeś na plażę? | O, nu! Nu ai mers la plajă? | Oh, no! No vas anar a la platja?
+Tom : Une fois. J'ai perdu mes lunettes dans la mer. | Eén keer. Ik heb mijn bril in de zee verloren. | En gång. Jag tappade mina glasögon i havet. | Raz. Zgubiłem okulary w morzu. | O dată. Mi-am pierdut ochelarii în mare. | Una vegada. Vaig perdre les ulleres al mar.
+Léa : Et l'hôtel ? | En het hotel? | Och hotellet? | A hotel? | Și hotelul? | I l'hotel?
+Tom : Il y avait une souris dans ma chambre. | Er zat een muis in mijn kamer. | Det fanns en mus i mitt rum. | W moim pokoju była mysz. | Era un șoarece în camera mea. | Hi havia un ratolí a la meva habitació.
+Léa : Tu ne retourneras jamais là-bas ! | Je gaat daar nooit meer naartoe! | Du kommer aldrig att åka tillbaka dit! | Nigdy tam nie wrócisz! | Nu te vei mai întoarce niciodată acolo! | No hi tornaràs mai més!
+Tom : Si, en juillet. J'ai rencontré une femme merveilleuse ! | Jawel, in juli. Ik heb een geweldige vrouw ontmoet! | Jo, i juli. Jag träffade en underbar kvinna! | Wrócę, w lipcu. Poznałem cudowną kobietę! | Ba da, în iulie. Am întâlnit o femeie minunată! | Sí, al juliol. Vaig conèixer una dona meravellosa!
+
+## Quand Mamie était jeune
+Nina : Mamie, qui est cette femme sur la photo ? | Oma, wie is die vrouw op de foto? | Mormor, vem är kvinnan på bilden? | Babciu, kim jest ta kobieta na zdjęciu? | Bunico, cine este femeia din fotografie? | Àvia, qui és aquesta dona de la foto?
+Mamie : C'est moi ! J'avais vingt ans. | Dat ben ik! Ik was twintig jaar. | Det är jag! Jag var tjugo år. | To ja! Miałam dwadzieścia lat. | Sunt eu! Aveam douăzeci de ani. | Soc jo! Tenia vint anys.
+Nina : Tu avais une moto ? | Had je een motor? | Hade du en motorcykel? | Miałaś motocykl? | Aveai o motocicletă? | Tenies una moto?
+Mamie : Oui. Je voyageais seule dans tout le pays. | Ja. Ik reisde alleen door het hele land. | Ja. Jag reste ensam genom hela landet. | Tak. Podróżowałam sama po całym kraju. | Da. Călătoream singură prin toată țara. | Sí. Viatjava sola per tot el país.
+Nina : Tu n'avais pas peur ? | Was je niet bang? | Var du inte rädd? | Nie bałaś się? | Nu-ți era frică? | No tenies por?
+Mamie : Jamais. J'ai rencontré ton grand-père sur la route. | Nooit. Ik heb je opa onderweg ontmoet. | Aldrig. Jag träffade din morfar på vägen. | Nigdy. Poznałam twojego dziadka na drodze. | Niciodată. L-am întâlnit pe bunicul tău pe drum. | Mai. Vaig conèixer el teu avi a la carretera.
+Nina : Il avait une moto aussi ? | Had hij ook een motor? | Hade han också en motorcykel? | On też miał motocykl? | Avea și el o motocicletă? | Ell també tenia una moto?
+Mamie : Non, il était policier. J'allais trop vite ! | Nee, hij was politieagent. Ik reed te hard! | Nej, han var polis. Jag körde för fort! | Nie, był policjantem. Jechałam za szybko! | Nu, era polițist. Mergeam prea repede! | No, era policia. Jo anava massa de pressa!
+
+## Le sac volé
+Léa : Monsieur, quelqu'un a volé mon sac ! | Meneer, iemand heeft mijn tas gestolen! | Hjälp, någon har stulit min väska! | Proszę pana, ktoś ukradł mi torbę! | Domnule, cineva mi-a furat geanta! | Senyor, algú m'ha robat la bossa!
+Policier : Calmez-vous, madame. Où étiez-vous ? | Rustig maar, mevrouw. Waar was u? | Lugna dig. Var var du? | Proszę się uspokoić. Gdzie pani była? | Calmați-vă, doamnă. Unde erați? | Calmi's, senyora. On era?
+Léa : J'étais au parc. Je lisais un roman. | Ik was in het park. Ik las een roman. | Jag var i parken. Jag läste en roman. | Byłam w parku. Czytałam powieść. | Eram în parc. Citeam un roman. | Era al parc. Llegia una novel·la.
+Policier : Avez-vous vu le voleur ? | Hebt u de dief gezien? | Såg du tjuven? | Czy widziała pani złodzieja? | L-ați văzut pe hoț? | Ha vist el lladre?
+Léa : Oui. Il était petit et très rapide. | Ja. Hij was klein en heel snel. | Ja. Han var liten och mycket snabb. | Tak. Był mały i bardzo szybki. | Da. Era mic și foarte rapid. | Sí. Era petit i molt ràpid.
+Policier : De quelle couleur étaient ses cheveux ? | Welke kleur had zijn haar? | Vilken färg hade hans hår? | Jakiego koloru miał włosy? | Ce culoare avea părul lui? | De quin color tenia els cabells?
+Léa : Bruns, avec une longue queue. | Bruin, met een lange staart. | Brunt, med en lång svans. | Brązowe, z długim ogonem. | Castaniu, cu o coadă lungă. | Marrons, amb una cua llarga.
+Policier : Une queue ? Madame, c'était un singe ! | Een staart? Mevrouw, dat was een aap! | En svans? Det var ju en apa! | Z ogonem? Proszę pani, to była małpa! | O coadă? Doamnă, era o maimuță! | Una cua? Senyora, era un mico!
+
+## La maison du futur
+Hugo : Comment sera la vie dans cinquante ans ? | Hoe zal het leven over vijftig jaar zijn? | Hur kommer livet att vara om femtio år? | Jakie będzie życie za pięćdziesiąt lat? | Cum va fi viața peste cincizeci de ani? | Com serà la vida d'aquí a cinquanta anys?
+Nina : Nous aurons des robots à la maison. | We zullen robots in huis hebben. | Vi kommer att ha robotar hemma. | Będziemy mieć w domu roboty. | Vom avea roboți acasă. | Tindrem robots a casa.
+Hugo : Ils feront le ménage ? | Zullen ze het huis schoonmaken? | Kommer de att städa? | Będą sprzątać? | Vor face curățenie? | Faran la neteja?
+Nina : Oui, et ils prépareront les repas. | Ja, en ze zullen het eten klaarmaken. | Ja, och de kommer att laga maten. | Tak, i będą przygotowywać posiłki. | Da, și vor pregăti mesele. | Sí, i prepararan els àpats.
+Hugo : Et l'école ? Elle existera encore ? | En de school? Zal die nog bestaan? | Och skolan? Kommer den att finnas kvar? | A szkoła? Będzie jeszcze istnieć? | Și școala? Va mai exista? | I l'escola? Encara existirà?
+Nina : Bien sûr, mais les professeurs seront des robots. | Natuurlijk, maar de leraren zullen robots zijn. | Självklart, men lärarna kommer att vara robotar. | Oczywiście, ale nauczyciele będą robotami. | Bineînțeles, dar profesorii vor fi roboți. | És clar, però els professors seran robots.
+Hugo : Super ! Je les éteindrai pendant les examens. | Super! Ik zet ze uit tijdens de examens. | Toppen! Jag stänger av dem under proven. | Super! Wyłączę ich podczas egzaminów. | Super! Îi voi opri în timpul examenelor. | Genial! Els apagaré durant els exàmens.
+Nina : Hugo, tu ne changeras jamais ! | Hugo, jij zult nooit veranderen! | Hugo, du kommer aldrig att förändras! | Hugo, ty się nigdy nie zmienisz! | Hugo, nu te vei schimba niciodată! | Hugo, no canviaràs mai!
+
+## Si j'étais riche
+Tom : J'ai acheté un billet de loterie ! | Ik heb een loterijbriefje gekocht! | Jag har köpt en lott! | Kupiłem los na loterię! | Am cumpărat un bilet de loterie! | He comprat un bitllet de loteria!
+Léa : Que ferais-tu avec un million ? | Wat zou je met een miljoen doen? | Vad skulle du göra med en miljon? | Co byś zrobił z milionem? | Ce ai face cu un milion? | Què faries amb un milió?
+Tom : J'achèterais une maison au bord de la mer. | Ik zou een huis aan zee kopen. | Jag skulle köpa ett hus vid havet. | Kupiłbym dom nad morzem. | Aș cumpăra o casă la malul mării. | Compraria una casa a la vora del mar.
+Léa : Moi, je ferais le tour du monde. | Ik zou een reis om de wereld maken. | Jag skulle resa jorden runt. | Ja pojechałabym w podróż dookoła świata. | Eu aș face înconjurul lumii. | Jo faria la volta al món.
+Tom : Nous pourrions partir ensemble ! | We zouden samen kunnen gaan! | Vi skulle kunna åka tillsammans! | Moglibyśmy pojechać razem! | Am putea pleca împreună! | Podríem marxar junts!
+Léa : Avec plaisir ! Où est le billet ? | Graag! Waar is het briefje? | Gärna! Var är lotten? | Z przyjemnością! Gdzie jest los? | Cu plăcere! Unde este biletul? | Amb molt de gust! On és el bitllet?
+Tom : Dans la poche de mon pantalon bleu. | In de zak van mijn blauwe broek. | I fickan på mina blå byxor. | W kieszeni moich niebieskich spodni. | În buzunarul pantalonilor mei albaștri. | A la butxaca dels meus pantalons blaus.
+Léa : Oh non... Je viens de le laver ! | O nee... Ik heb hem net gewassen! | Åh nej... Jag har precis tvättat dem! | O nie... Właśnie je wyprałam! | O, nu... Tocmai i-am spălat! | Oh, no... Els acabo de rentar!
+
+## Le cadeau oublié
+Tom : Léa, quel jour sommes-nous ? | Léa, welke dag is het vandaag? | Léa, vilken dag är det i dag? | Léa, którego dzisiaj mamy? | Léa, în ce dată suntem? | Léa, quin dia és avui?
+Léa : Le douze mai. Pourquoi ? | Twaalf mei. Waarom? | Den tolfte maj. Varför? | Dwunastego maja. Dlaczego? | Doisprezece mai. De ce? | El dotze de maig. Per què?
+Tom : Oh non ! J'ai oublié l'anniversaire de ma mère ! | O nee! Ik ben de verjaardag van mijn moeder vergeten! | Åh nej! Jag har glömt min mammas födelsedag! | O nie! Zapomniałem o urodzinach mojej mamy! | O, nu! Am uitat ziua de naștere a mamei mele! | Oh, no! He oblidat l'aniversari de la meva mare!
+Léa : Encore ? L'année dernière aussi, tu as oublié ! | Alweer? Vorig jaar was je het ook vergeten! | Igen? Förra året glömde du också! | Znowu? W zeszłym roku też zapomniałeś! | Iar? Și anul trecut ai uitat! | Una altra vegada? L'any passat també el vas oblidar!
+Tom : Il est tard. Tous les magasins ont fermé. | Het is laat. Alle winkels zijn dicht. | Det är sent. Alla affärer har stängt. | Jest późno. Wszystkie sklepy są zamknięte. | E târziu. Toate magazinele s-au închis. | És tard. Totes les botigues han tancat.
+Léa : Tu pourrais faire un gâteau. | Je zou een taart kunnen bakken. | Du skulle kunna baka en tårta. | Mógłbyś upiec ciasto. | Ai putea face un tort. | Podries fer un pastís.
+Tom : La dernière fois, j'ai brûlé la cuisine. | De vorige keer heb ik de keuken in brand gestoken. | Förra gången brände jag köket. | Ostatnim razem spaliłem kuchnię. | Data trecută am dat foc la bucătărie. | L'última vegada vaig cremar la cuina.
+Léa : C'est vrai. Alors, écris une belle lettre. | Dat is waar. Schrijf dan een mooie brief. | Det är sant. Skriv ett fint brev i stället. | To prawda. W takim razie napisz piękny list. | E adevărat. Atunci, scrie o scrisoare frumoasă. | És veritat. Doncs escriu una carta bonica.
+Tom : Quelle bonne idée ! Je l'appelle d'abord. | Wat een goed idee! Ik bel haar eerst. | Vilken bra idé! Jag ringer henne först. | Co za dobry pomysł! Najpierw do niej zadzwonię. | Ce idee bună! O sun mai întâi. | Quina bona idea! Primer li truco.
+Léa : Alors, qu'est-ce qu'elle a dit ? | En, wat heeft ze gezegd? | Nå, vad sa hon? | I co powiedziała? | Ei, ce a spus? | I doncs, què ha dit?
+Tom : Elle a beaucoup ri. Son anniversaire est en juin. | Ze heeft veel gelachen. Haar verjaardag is in juni. | Hon skrattade mycket. Hennes födelsedag är i juni. | Bardzo się śmiała. Jej urodziny są w czerwcu. | A râs mult. Ziua ei de naștere este în iunie. | Ha rigut molt. El seu aniversari és al juny.
+Léa : Cette fois, tu es en avance d'un mois ! | Deze keer ben je een maand te vroeg! | Den här gången är du en månad för tidig! | Tym razem jesteś miesiąc za wcześnie! | De data asta ai ajuns cu o lună mai devreme! | Aquesta vegada t'has avançat un mes!
+
+## La nuit au camping
+Nina : Hugo, tu dors ? | Hugo, slaap je? | Hugo, sover du? | Hugo, śpisz? | Hugo, dormi? | Hugo, dorms?
+Hugo : Je dormais. Que se passe-t-il ? | Ik sliep. Wat is er? | Jag sov. Vad är det som händer? | Spałem. Co się dzieje? | Dormeam. Ce se întâmplă? | Dormia. Què passa?
+Nina : J'ai entendu un bruit près de la tente. | Ik heb een geluid bij de tent gehoord. | Jag hörde ett ljud nära tältet. | Słyszałam jakiś hałas obok namiotu. | Am auzit un zgomot lângă cort. | He sentit un soroll a prop de la tenda.
+Hugo : C'était le vent. Bonne nuit. | Dat was de wind. Welterusten. | Det var vinden. God natt. | To był wiatr. Dobranoc. | Era vântul. Noapte bună. | Era el vent. Bona nit.
+Nina : Le vent ne mange pas de biscuits ! | De wind eet geen koekjes! | Vinden äter inte kakor! | Wiatr nie je ciastek! | Vântul nu mănâncă biscuiți! | El vent no menja galetes!
+Hugo : Tu as raison. C'est peut-être un ours ! | Je hebt gelijk. Misschien is het een beer! | Du har rätt. Det kanske är en björn! | Masz rację. Może to niedźwiedź! | Ai dreptate. Poate este un urs! | Tens raó. Potser és un os!
+Nina : Qu'est-ce qu'on va faire ? | Wat gaan we doen? | Vad ska vi göra? | Co zrobimy? | Ce o să facem? | Què farem?
+Hugo : Je sortirai le premier. Tu prendras la lampe de poche. | Ik ga als eerste naar buiten. Jij pakt de zaklamp. | Jag går ut först. Du tar ficklampan. | Wyjdę pierwszy. Ty weźmiesz latarkę. | Eu voi ieși primul. Tu vei lua lanterna. | Jo sortiré primer. Tu agafaràs la llanterna.
+Nina : Attention, il est derrière l'arbre ! | Pas op, hij staat achter de boom! | Se upp, den är bakom trädet! | Uważaj, jest za drzewem! | Atenție, este în spatele copacului! | Compte, és darrere l'arbre!
+Mamie : Bonsoir, les enfants ! Vous ne dormez pas ? | Goedenavond, kinderen! Slapen jullie niet? | God kväll, barn! Sover ni inte? | Dobry wieczór, dzieci! Nie śpicie? | Bună seara, copii! Nu dormiți? | Bona nit, nens! Que no dormiu?
+Hugo : Mamie ! C'était toi, l'ours ! | Oma! Jij was de beer! | Mormor! Det var du som var björnen! | Babciu! To ty byłaś niedźwiedziem! | Bunico! Tu erai ursul! | Àvia! L'os eres tu!
+Mamie : J'avais faim, et vos biscuits étaient délicieux. | Ik had honger, en jullie koekjes waren heerlijk. | Jag var hungrig, och era kakor var jättegoda. | Byłam głodna, a wasze ciastka były pyszne. | Îmi era foame, iar biscuiții voștri erau delicioși. | Tenia gana, i les vostres galetes eren delicioses.
+
+## Une lettre du passé
+Nina : Mamie, j'ai trouvé une lettre dans ce livre. | Oma, ik heb een brief in dit boek gevonden. | Mormor, jag har hittat ett brev i den här boken. | Babciu, znalazłam list w tej książce. | Bunico, am găsit o scrisoare în această carte. | Àvia, he trobat una carta en aquest llibre.
+Mamie : Une lettre ? Elle doit être très vieille. | Een brief? Die moet heel oud zijn. | Ett brev? Det måste vara mycket gammalt. | List? Musi być bardzo stary. | O scrisoare? Trebuie să fie foarte veche. | Una carta? Deu ser molt vella.
+Nina : Elle a cinquante ans. Je peux la lire ? | Hij is vijftig jaar oud. Mag ik hem lezen? | Det är femtio år gammalt. Får jag läsa det? | Ma pięćdziesiąt lat. Mogę go przeczytać? | Are cincizeci de ani. Pot să o citesc? | Té cinquanta anys. La puc llegir?
+Mamie : Oui, je n'ai plus mes lunettes. | Ja, ik heb mijn bril niet meer. | Ja, jag har inte mina glasögon längre. | Tak, nie mam już okularów. | Da, nu mai am ochelarii. | Sí, ja no tinc les ulleres.
+Nina : « Ma chère amie, je pense à toi tous les jours. » | “Mijn lieve vriendin, ik denk elke dag aan je.” | ”Min kära vän, jag tänker på dig varje dag.” | „Moja droga przyjaciółko, myślę o tobie codziennie.” | „Draga mea prietenă, mă gândesc la tine în fiecare zi.” | «Estimada amiga, penso en tu cada dia.»
+Mamie : Oh ! Qui a écrit ça ? | O! Wie heeft dat geschreven? | Åh! Vem har skrivit det? | Och! Kto to napisał? | Oh! Cine a scris asta? | Oh! Qui ha escrit això?
+Nina : « Si tu voulais, nous danserions toute la nuit. » | “Als je wilde, zouden we de hele nacht dansen.” | ”Om du ville skulle vi dansa hela natten.” | „Gdybyś chciała, tańczylibyśmy całą noc.” | „Dacă ai vrea, am dansa toată noaptea.” | «Si volguessis, ballaríem tota la nit.»
+Mamie : C'était un homme très romantique. | Dat was een heel romantische man. | Det var en mycket romantisk man. | To był bardzo romantyczny mężczyzna. | Era un bărbat foarte romantic. | Era un home molt romàntic.
+Nina : C'est signé... « Le voisin du deuxième ». | Het is ondertekend... “De buurman van de tweede verdieping”. | Det är undertecknat... ”Grannen på andra våningen”. | Podpisano... „Sąsiad z drugiego piętra”. | Este semnată... „Vecinul de la etajul doi”. | Està signada... «El veí del segon pis».
+Mamie : Monsieur Dubois ! Il habite encore ici ! | Meneer Dubois! Hij woont hier nog steeds! | Herr Dubois! Han bor fortfarande här! | Pan Dubois! On nadal tu mieszka! | Domnul Dubois! Încă locuiește aici! | El senyor Dubois! Encara viu aquí!
+Nina : Tu n'avais jamais répondu ? | Had je nooit geantwoord? | Hade du aldrig svarat? | Nigdy nie odpisałaś? | Nu ai răspuns niciodată? | No havies contestat mai?
+Mamie : Non. Donne-moi mes chaussures de danse ! | Nee. Geef me mijn dansschoenen! | Nej. Ge mig mina dansskor! | Nie. Podaj mi moje buty do tańca! | Nu. Dă-mi pantofii mei de dans! | No. Dona'm les meves sabates de ball!
+
+## Le voyage dans l'espace
+Hugo : Plus tard, je serai astronaute. | Later word ik astronaut. | När jag blir stor ska jag bli astronaut. | Kiedyś będę astronautą. | Când voi fi mare, voi fi astronaut. | Quan sigui gran, seré astronauta.
+Nina : Tu iras sur la Lune ? | Ga je naar de maan? | Ska du åka till månen? | Polecisz na Księżyc? | Vei merge pe Lună? | Aniràs a la Lluna?
+Hugo : Non, sur Mars. Le voyage durera sept mois. | Nee, naar Mars. De reis zal zeven maanden duren. | Nej, till Mars. Resan kommer att ta sju månader. | Nie, na Marsa. Podróż będzie trwała siedem miesięcy. | Nu, pe Marte. Călătoria va dura șapte luni. | No, a Mart. El viatge durarà set mesos.
+Nina : Sept mois ! Que mangeras-tu ? | Zeven maanden! Wat ga je eten? | Sju månader! Vad ska du äta? | Siedem miesięcy! Co będziesz jeść? | Șapte luni! Ce vei mânca? | Set mesos! Què menjaràs?
+Hugo : J'emporterai la soupe de Mamie. | Ik neem de soep van oma mee. | Jag tar med mig mormors soppa. | Zabiorę zupę babci. | Voi lua cu mine supa bunicii. | M'enduré la sopa de l'àvia.
+Nina : Et si tu avais un problème ? | En als je een probleem had? | Och om du hade ett problem? | A gdybyś miał jakiś problem? | Și dacă ai avea o problemă? | I si tinguessis un problema?
+Hugo : Je t'appellerais, bien sûr ! | Dan zou ik jou bellen, natuurlijk! | Då skulle jag ringa dig, så klart! | Oczywiście zadzwoniłbym do ciebie! | Te-aș suna pe tine, bineînțeles! | Et trucaria a tu, és clar!
+Nina : Je serai peut-être occupée. | Misschien heb ik het dan druk. | Jag kanske är upptagen då. | Może będę zajęta. | Poate voi fi ocupată. | Potser estaré ocupada.
+Mamie : Hugo ! As-tu rangé ta chambre ? | Hugo! Heb je je kamer opgeruimd? | Hugo! Har du städat ditt rum? | Hugo! Posprzątałeś swój pokój? | Hugo! Ți-ai făcut ordine în cameră? | Hugo! Has endreçat la teva habitació?
+Hugo : Pas encore, Mamie. Je le ferai demain. | Nog niet, oma. Ik doe het morgen. | Inte än, mormor. Jag gör det i morgon. | Jeszcze nie, babciu. Zrobię to jutro. | Încă nu, bunico. O voi face mâine. | Encara no, àvia. Ho faré demà.
+Mamie : Un astronaute range toujours sa chambre. | Een astronaut ruimt altijd zijn kamer op. | En astronaut städar alltid sitt rum. | Astronauta zawsze sprząta swój pokój. | Un astronaut își face mereu ordine în cameră. | Un astronauta sempre endreça la seva habitació.
+Hugo : Alors, finalement, je serai pirate ! | Dan word ik toch maar piraat! | Då ska jag bli pirat i stället! | W takim razie jednak zostanę piratem! | Atunci, până la urmă, voi fi pirat! | Doncs, al final, seré pirata!
+
+## L'entrevue
+Tom : J'ai une entrevue demain. Je suis nerveux. | Ik heb morgen een sollicitatiegesprek. Ik ben zenuwachtig. | Jag har en intervju i morgon. Jag är nervös. | Mam jutro rozmowę kwalifikacyjną. Denerwuję się. | Am un interviu mâine. Sunt emoționat. | Demà tinc una entrevista. Estic nerviós.
+Léa : Nous pourrions répéter ensemble. | We zouden samen kunnen oefenen. | Vi skulle kunna öva tillsammans. | Moglibyśmy poćwiczyć razem. | Am putea repeta împreună. | Podríem practicar junts.
+Tom : Bonne idée. Tu seras la patronne. | Goed idee. Jij bent de bazin. | Bra idé. Du får vara chefen. | Dobry pomysł. Ty będziesz szefową. | Bună idee. Tu vei fi șefa. | Bona idea. Tu seràs la directora.
+Léa : Bonjour, monsieur. Où avez-vous travaillé ? | Goedemorgen, meneer. Waar hebt u gewerkt? | God dag. Var har du arbetat? | Dzień dobry panu. Gdzie pan pracował? | Bună ziua, domnule. Unde ați lucrat? | Bon dia, senyor. On ha treballat?
+Tom : J'ai travaillé cinq ans dans une banque. | Ik heb vijf jaar bij een bank gewerkt. | Jag har arbetat fem år på en bank. | Pracowałem pięć lat w banku. | Am lucrat cinci ani într-o bancă. | He treballat cinc anys en un banc.
+Léa : Pourquoi êtes-vous parti ? | Waarom bent u weggegaan? | Varför slutade du? | Dlaczego pan odszedł? | De ce ați plecat? | Per què va marxar?
+Tom : J'arrivais toujours en retard. | Ik kwam altijd te laat. | Jag kom alltid för sent. | Zawsze się spóźniałem. | Întârziam mereu. | Sempre arribava tard.
+Léa : Tom ! Tu ne devrais pas dire ça ! | Tom! Dat zou je niet moeten zeggen! | Tom! Du borde inte säga så! | Tom! Nie powinieneś tego mówić! | Tom! Nu ar trebui să spui asta! | Tom! No hauries de dir això!
+Tom : Demain, je me lèverai à six heures. | Morgen sta ik om zes uur op. | I morgon ska jag gå upp klockan sex. | Jutro wstanę o szóstej. | Mâine mă voi trezi la ora șase. | Demà em llevaré a les sis.
+Léa : À quelle heure est l'entrevue ? | Hoe laat is het gesprek? | Vilken tid är intervjun? | O której jest rozmowa? | La ce oră este interviul? | A quina hora és l'entrevista?
+Tom : À neuf heures, le vendredi treize. | Om negen uur, op vrijdag de dertiende. | Klockan nio, fredagen den trettonde. | O dziewiątej, w piątek trzynastego. | La ora nouă, vineri, treisprezece. | A les nou, el divendres tretze.
+Léa : Tom... le vendredi treize, c'était hier ! | Tom... vrijdag de dertiende was gisteren! | Tom... fredagen den trettonde var i går! | Tom... piątek trzynastego był wczoraj! | Tom... vineri, treisprezece, a fost ieri! | Tom... el divendres tretze va ser ahir!
+
+## L'étagère de Tom
+Léa : Tom, quel est ce bruit ? | Tom, wat is dat voor lawaai? | Tom, vad är det för oväsen? | Tom, co to za hałas? | Tom, ce este zgomotul acesta? | Tom, què és aquest soroll?
+Tom : Je mets une étagère au mur. | Ik hang een plank aan de muur. | Jag sätter upp en hylla på väggen. | Wieszam półkę na ścianie. | Pun un raft pe perete. | Poso un prestatge a la paret.
+Léa : Tu avais dit que tu détestais le bricolage. | Je had gezegd dat je een hekel aan klussen had. | Du hade sagt att du avskydde att snickra. | Mówiłeś, że nie znosisz majsterkowania. | Spuseseși că nu suporți bricolajul. | Havies dit que odiaves el bricolatge.
+Tom : C'est facile ! Passe-moi le marteau. | Het is makkelijk! Geef me de hamer. | Det är lätt! Ge mig hammaren. | To łatwe! Podaj mi młotek. | E ușor! Dă-mi ciocanul. | És fàcil! Passa'm el martell.
+Léa : As-tu mesuré le mur ? | Heb je de muur opgemeten? | Har du mätt väggen? | Zmierzyłeś ścianę? | Ai măsurat peretele? | Has mesurat la paret?
+Tom : Non, j'ai de bons yeux. | Nee, ik heb goede ogen. | Nej, jag har bra ögon. | Nie, mam dobre oko. | Nu, am ochi buni. | No, tinc bon ull.
+Léa : Il y a déjà six trous ! | Er zitten al zes gaten in! | Det finns redan sex hål! | Jest już sześć dziur! | Sunt deja șase găuri! | Ja hi ha sis forats!
+Tom : Les cinq premiers étaient des essais. | De eerste vijf waren om te oefenen. | De första fem var bara försök. | Pierwsze pięć to były próby. | Primele cinci au fost încercări. | Els cinc primers eren proves.
+Léa : Et ce trou-là ? Je vois une lumière. | En dat gat daar? Ik zie licht. | Och det där hålet? Jag ser ett ljus. | A tamta dziura? Widzę światło. | Și gaura aceea? Văd o lumină. | I aquell forat? Veig una llum.
+Mamie : Bonjour, Tom ! Je te vois aussi ! | Goedemorgen, Tom! Ik zie jou ook! | God morgon, Tom! Jag ser dig också! | Dzień dobry, Tom! Ja ciebie też widzę! | Bună ziua, Tom! Și eu te văd! | Bon dia, Tom! Jo també et veig!
+Tom : Mamie ? Que fais-tu dans mon mur ? | Oma? Wat doe je in mijn muur? | Mormor? Vad gör du i min vägg? | Babciu? Co robisz w mojej ścianie? | Bunico? Ce faci în peretele meu? | Àvia? Què fas a la meva paret?
+Mamie : Je suis dans ma cuisine, et ton clou est dans ma soupe ! | Ik ben in mijn keuken, en je spijker ligt in mijn soep! | Jag är i mitt kök, och din spik är i min soppa! | Jestem w swojej kuchni, a twój gwóźdź jest w mojej zupie! | Sunt în bucătăria mea, iar cuiul tău este în supa mea! | Soc a la meva cuina, i el teu clau és a la meva sopa!
+
+## Le renard du jardin
+Nina : Mamie, je vois un renard dans le jardin ! | Oma, ik zie een vos in de tuin! | Mormor, jag ser en räv i trädgården! | Babciu, widzę lisa w ogrodzie! | Bunico, văd o vulpe în grădină! | Àvia, veig una guineu al jardí!
+Mamie : Un renard ? Que fait-il ? | Een vos? Wat doet hij? | En räv? Vad gör den? | Lisa? Co on robi? | O vulpe? Ce face? | Una guineu? Què fa?
+Nina : Il creuse un trou près des tomates. | Hij graaft een gat bij de tomaten. | Den gräver ett hål nära tomaterna. | Kopie dziurę obok pomidorów. | Sapă o gaură lângă roșii. | Cava un forat a prop dels tomàquets.
+Mamie : Mes tomates ! Elles sont enfin mûres ! | Mijn tomaten! Ze zijn eindelijk rijp! | Mina tomater! De är äntligen mogna! | Moje pomidory! Są wreszcie dojrzałe! | Roșiile mele! Sunt în sfârșit coapte! | Els meus tomàquets! Per fi són madurs!
+Nina : Il a quelque chose dans la bouche. | Hij heeft iets in zijn bek. | Den har något i munnen. | Ma coś w pysku. | Are ceva în gură. | Té alguna cosa a la boca.
+Mamie : C'est une souris ? | Is het een muis? | Är det en mus? | Czy to mysz? | Este un șoarece? | És un ratolí?
+Nina : Non, c'est vert, avec des boutons. | Nee, het is groen, met knopen. | Nej, den är grön, med knappar. | Nie, to jest zielone, z guzikami. | Nu, e verde, cu nasturi. | No, és verd, amb botons.
+Mamie : Ma pantoufle ! Je la cherchais depuis lundi ! | Mijn pantoffel! Ik zocht hem al sinds maandag! | Min toffel! Jag har letat efter den sedan i måndags! | Mój kapeć! Szukałam go od poniedziałku! | Papucul meu! Îl căutam de luni! | La meva sabatilla! La buscava des de dilluns!
+Nina : Regarde, il la donne à ses petits. | Kijk, hij geeft hem aan zijn jongen. | Titta, den ger den till sina ungar. | Patrz, daje go swoim małym. | Uite, îl dă puilor ei. | Mira, la dona a les seves cries.
+Mamie : Oh ! Ils dorment dedans ! | O! Ze slapen erin! | Åh! De sover i den! | Och! Śpią w nim! | Oh! Dorm în el! | Oh! Hi dormen a dins!
+Nina : Tu veux la reprendre ? | Wil je hem terugpakken? | Vill du ta tillbaka den? | Chcesz go odebrać? | Vrei să îl iei înapoi? | La vols recuperar?
+Mamie : Non. Va leur porter l'autre, il fait froid ce soir. | Nee. Breng ze de andere maar, het is koud vanavond. | Nej. Gå och ge dem den andra, det är kallt i kväll. | Nie. Zanieś im drugi, dziś wieczorem jest zimno. | Nu. Du-le și celălalt papuc, e frig în seara asta. | No. Porta'ls l'altra, que aquest vespre fa fred.
+
+## L'examen de conduite
+Policier : Bonjour, madame. Vous conduisez depuis longtemps ? | Goedemorgen, mevrouw. Rijdt u al lang? | God dag. Har du kört bil länge? | Dzień dobry pani. Od dawna pani prowadzi? | Bună ziua, doamnă. Conduceți de mult timp? | Bon dia, senyora. Fa molt de temps que condueix?
+Mamie : Depuis cinquante ans. Mais sans permis. | Al vijftig jaar. Maar zonder rijbewijs. | I femtio år. Men utan körkort. | Od pięćdziesięciu lat. Ale bez prawa jazdy. | De cincizeci de ani. Dar fără permis. | Fa cinquanta anys. Però sense carnet.
+Policier : Pardon ? | Pardon? | Förlåt? | Słucham? | Poftim? | Com diu?
+Mamie : C'est une blague ! On commence ? | Dat was een grapje! Zullen we beginnen? | Det är ett skämt! Ska vi börja? | To żart! Zaczynamy? | E o glumă! Începem? | És una broma! Comencem?
+Policier : Tournez à gauche après le feu. | Sla linksaf na het stoplicht. | Sväng vänster efter trafikljuset. | Proszę skręcić w lewo za światłami. | Faceți la stânga după semafor. | Giri a l'esquerra després del semàfor.
+Mamie : Quel feu ? | Welk stoplicht? | Vilket trafikljus? | Za jakimi światłami? | Care semafor? | Quin semàfor?
+Policier : Celui que vous venez de passer. Il était rouge ! | Dat waar u net langs bent gereden. Het was rood! | Det som du precis passerade. Det var rött! | Tymi, które pani właśnie minęła. Były czerwone! | Cel pe care tocmai l-ați trecut. Era roșu! | El que acaba de passar. Estava en vermell!
+Mamie : Rouge ? Je l'avais vu orange. | Rood? Ik had oranje gezien. | Rött? Jag såg gult. | Czerwone? Ja widziałam pomarańczowe. | Roșu? Eu îl văzusem portocaliu. | Vermell? Jo l'havia vist taronja.
+Policier : Et maintenant, vous roulez sur le trottoir ! | En nu rijdt u op de stoep! | Och nu kör du på trottoaren! | A teraz jedzie pani po chodniku! | Și acum mergeți pe trotuar! | I ara va per la vorera!
+Mamie : Il y avait un embouteillage dans la rue. | Er stond een file in de straat. | Det var kö på gatan. | Na ulicy był korek. | Era un ambuteiaj pe stradă. | Hi havia un embús al carrer.
+Policier : Arrêtez la voiture, s'il vous plaît. | Stop de auto, alstublieft. | Stanna bilen, tack. | Proszę zatrzymać samochód. | Opriți mașina, vă rog. | Aturi el cotxe, si us plau.
+Mamie : Déjà ? J'ai réussi ? | Nu al? Ben ik geslaagd? | Redan? Klarade jag det? | Już? Zdałam? | Deja? Am reușit? | Ja? He aprovat?
+Policier : Oui... l'examen de pilote de course ! | Ja... voor het examen van autocoureur! | Ja... provet för racerförare! | Tak... egzamin na kierowcę wyścigowego! | Da... examenul de pilot de curse! | Sí... l'examen de pilot de curses!
+
+## Le pyjama de Tom
+Vendeuse : Bonjour, monsieur. Vous cherchez quelque chose ? | Goedemorgen, meneer. Zoekt u iets? | God dag. Letar du efter något? | Dzień dobry panu. Szuka pan czegoś? | Bună ziua, domnule. Căutați ceva? | Bon dia, senyor. Busca alguna cosa?
+Tom : Oui, une cravate élégante pour un mariage. | Ja, een nette stropdas voor een bruiloft. | Ja, en elegant slips till ett bröllop. | Tak, eleganckiego krawata na wesele. | Da, o cravată elegantă pentru o nuntă. | Sí, una corbata elegant per a un casament.
+Vendeuse : Avec quel costume la portez-vous ? | Bij welk pak draagt u hem? | Vilken kostym ska du ha den till? | Do jakiego garnituru pan go założy? | La ce costum o purtați? | Amb quin vestit la portarà?
+Tom : Avec celui que je porte maintenant. | Bij het pak dat ik nu draag. | Den som jag har på mig nu. | Do tego, który mam teraz na sobie. | La cel pe care îl port acum. | Amb el que porto ara.
+Vendeuse : Euh... Monsieur, c'est un pyjama. | Eh... Meneer, dat is een pyjama. | Öh... Ursäkta, men det är en pyjamas. | Yyy... Proszę pana, to jest piżama. | Ăă... Domnule, este o pijama. | Eh... Senyor, això és un pijama.
+Tom : Oh non ! Je m'étais habillé dans le noir ! | O nee! Ik had me in het donker aangekleed! | Åh nej! Jag klädde på mig i mörkret! | O nie! Ubrałem się po ciemku! | O, nu! Mă îmbrăcasem pe întuneric! | Oh, no! M'havia vestit a les fosques!
+Vendeuse : Il est joli, avec ses petits éléphants. | Hij is mooi, met die kleine olifantjes. | Den är fin, med sina små elefanter. | Jest ładna, z tymi małymi słoniami. | E frumoasă, cu elefanții ei mici. | És bonic, amb els seus elefants petits.
+Tom : À quelle heure ferme le magasin ? Le mariage est à midi ! | Hoe laat gaat de winkel dicht? De bruiloft is om twaalf uur! | När stänger affären? Bröllopet är klockan tolv! | O której zamykają sklep? Wesele jest o dwunastej! | La ce oră se închide magazinul? Nunta e la ora douăsprezece! | A quina hora tanca la botiga? El casament és a les dotze!
+Vendeuse : Nous avons ce costume en laine. | We hebben dit wollen pak. | Vi har den här kostymen i ull. | Mamy ten wełniany garnitur. | Avem acest costum de lână. | Tenim aquest vestit de llana.
+Tom : Il est trop étroit. Je ne peux pas respirer. | Het zit te strak. Ik kan niet ademen. | Den är för trång. Jag kan inte andas. | Jest za ciasny. Nie mogę oddychać. | E prea strâmt. Nu pot să respir. | És massa estret. No puc respirar.
+Léa : Tom ! Je te cherchais partout ! | Tom! Ik zocht je overal! | Tom! Jag har letat efter dig överallt! | Tom! Wszędzie cię szukałam! | Tom! Te căutam peste tot! | Tom! Et buscava per tot arreu!
+Tom : Léa ! Je serai prêt dans cinq minutes ! | Léa! Ik ben over vijf minuten klaar! | Léa! Jag är klar om fem minuter! | Léa! Będę gotowy za pięć minut! | Léa! O să fiu gata în cinci minute! | Léa! Estaré a punt d'aquí a cinc minuts!
+Léa : Garde ton pyjama. C'est un mariage sur la plage, en pyjama ! | Hou je pyjama maar aan. Het is een bruiloft op het strand, in pyjama! | Behåll pyjamasen på. Det är ett bröllop på stranden, i pyjamas! | Zostań w piżamie. To wesele na plaży, w piżamach! | Rămâi în pijama. E o nuntă pe plajă, în pijama! | Queda't el pijama. És un casament a la platja, en pijama!
+
+## L'élection de la classe
+Hugo : Nina, je veux devenir président de la classe. | Nina, ik wil klassenvoorzitter worden. | Nina, jag vill bli klassens ordförande. | Nina, chcę zostać przewodniczącym klasy. | Nina, vreau să devin președintele clasei. | Nina, vull ser el president de la classe.
+Nina : Toi ? Quelles sont tes idées ? | Jij? Wat zijn je ideeën? | Du? Vilka är dina idéer? | Ty? Jakie masz pomysły? | Tu? Ce idei ai? | Tu? Quines idees tens?
+Hugo : Moins de devoirs et plus de glace. | Minder huiswerk en meer ijs. | Mindre läxor och mer glass. | Mniej zadań domowych i więcej lodów. | Mai puține teme și mai multă înghețată. | Menys deures i més gelat.
+Nina : Tout le monde va voter pour toi ! | Iedereen gaat op je stemmen! | Alla kommer att rösta på dig! | Wszyscy na ciebie zagłosują! | Toată lumea o să voteze pentru tine! | Tothom et votarà!
+Hugo : Le débat est cet après-midi. Je suis prêt ! | Het debat is vanmiddag. Ik ben er klaar voor! | Debatten är i eftermiddag. Jag är redo! | Debata jest dziś po południu. Jestem gotowy! | Dezbaterea este în după-amiaza asta. Sunt pregătit! | El debat és aquesta tarda. Estic preparat!
+Nina : Contre qui ? | Tegen wie? | Mot vem? | Przeciwko komu? | Împotriva cui? | Contra qui?
+Hugo : Je ne sais pas. Quelqu'un de très sérieux. | Ik weet het niet. Iemand die heel serieus is. | Jag vet inte. Någon som är mycket seriös. | Nie wiem. Ktoś bardzo poważny. | Nu știu. Cineva foarte serios. | No ho sé. Algú molt seriós.
+Nina : Cette personne propose deux glaces par jour. | Die persoon belooft twee ijsjes per dag. | Den personen föreslår två glassar om dagen. | Ta osoba proponuje dwa lody dziennie. | Persoana aceea propune două înghețate pe zi. | Aquesta persona proposa dos gelats al dia.
+Hugo : Deux ? C'est impossible ! Comment le sais-tu ? | Twee? Dat is onmogelijk! Hoe weet je dat? | Två? Det är omöjligt! Hur vet du det? | Dwa? To niemożliwe! Skąd to wiesz? | Două? E imposibil! De unde știi? | Dos? És impossible! Com ho saps?
+Nina : Parce que c'est moi ! | Omdat ik het ben! | För att det är jag! | Bo to ja! | Pentru că sunt eu! | Perquè soc jo!
+Hugo : Toi ? Tu aurais pu me le dire ! | Jij? Dat had je me kunnen zeggen! | Du? Det kunde du ha sagt till mig! | Ty? Mogłaś mi powiedzieć! | Tu? Ai fi putut să îmi spui! | Tu? M'ho hauries pogut dir!
+Nina : Un bon président choisit bien ses amis... et ses secrets. | Een goede voorzitter kiest zijn vrienden goed... en zijn geheimen. | En bra ordförande väljer sina vänner väl... och sina hemligheter. | Dobry przewodniczący dobrze wybiera przyjaciół... i tajemnice. | Un președinte bun își alege bine prietenii... și secretele. | Un bon president tria bé els seus amics... i els seus secrets.
+
+## Le dragon fatigué
+Hugo : Mamie, raconte-nous une histoire ! | Oma, vertel ons een verhaal! | Mormor, berätta en saga för oss! | Babciu, opowiedz nam bajkę! | Bunico, spune-ne o poveste! | Àvia, explica'ns un conte!
+Mamie : Il était une fois un dragon qui gardait un trésor. | Er was eens een draak die een schat bewaakte. | Det var en gång en drake som vaktade en skatt. | Był sobie raz smok, który pilnował skarbu. | A fost odată un dragon care păzea o comoară. | Hi havia una vegada un drac que guardava un tresor.
+Nina : Il était méchant ? | Was hij gemeen? | Var den elak? | Był zły? | Era rău? | Era dolent?
+Mamie : Non, il était fatigué. Il ne dormait jamais. | Nee, hij was moe. Hij sliep nooit. | Nej, den var trött. Den sov aldrig. | Nie, był zmęczony. Nigdy nie spał. | Nu, era obosit. Nu dormea niciodată. | No, estava cansat. No dormia mai.
+Hugo : Pourquoi ne dormait-il pas ? | Waarom sliep hij niet? | Varför sov den inte? | Dlaczego nie spał? | De ce nu dormea? | Per què no dormia?
+Mamie : Chaque nuit, un chevalier venait avec son épée. | Elke nacht kwam er een ridder met zijn zwaard. | Varje natt kom en riddare med sitt svärd. | Co noc przychodził rycerz ze swoim mieczem. | În fiecare noapte venea un cavaler cu sabia lui. | Cada nit venia un cavaller amb la seva espasa.
+Nina : Et la princesse ? | En de prinses? | Och prinsessan? | A księżniczka? | Și prințesa? | I la princesa?
+Mamie : Un jour, elle a apporté un oreiller au dragon. | Op een dag bracht ze een kussen voor de draak mee. | En dag kom hon med en kudde till draken. | Pewnego dnia przyniosła smokowi poduszkę. | Într-o zi, i-a adus dragonului o pernă. | Un dia va portar un coixí al drac.
+Hugo : Et ensuite ? | En toen? | Och sedan? | A potem? | Și apoi? | I després?
+Mamie : Il a dormi cent ans, et elle a pris le trésor. | Hij sliep honderd jaar, en zij nam de schat mee. | Den sov i hundra år, och hon tog skatten. | Spał sto lat, a ona zabrała skarb. | A dormit o sută de ani, iar ea a luat comoara. | Va dormir cent anys, i ella va agafar el tresor.
+Nina : Quelle princesse intelligente ! | Wat een slimme prinses! | Vilken smart prinsessa! | Co za mądra księżniczka! | Ce prințesă deșteaptă! | Quina princesa més intel·ligent!
+Mamie : Merci, ma chérie. Maintenant, voici vos oreillers. | Dank je, lieverd. En hier zijn jullie kussens. | Tack, älskling. Och här är era kuddar. | Dziękuję, kochanie. A teraz oto wasze poduszki. | Mulțumesc, draga mea. Acum, iată pernele voastre. | Gràcies, reina. Ara, aquí teniu els vostres coixins.
+Hugo : Attends... Le trésor, ce sont nos biscuits ? | Wacht... De schat, zijn dat onze koekjes? | Vänta... Skatten, är det våra kakor? | Zaraz... Ten skarb to nasze ciastka? | Stai... Comoara, sunt biscuiții noștri? | Espera... El tresor són les nostres galetes?
+
+## L'enquête de Nina
+Nina : Personne ne bouge ! Le gâteau a disparu ! | Niemand bewegen! De taart is verdwenen! | Ingen rör sig! Tårtan har försvunnit! | Nikt się nie rusza! Ciasto zniknęło! | Nu mișcă nimeni! Tortul a dispărut! | Que ningú no es mogui! El pastís ha desaparegut!
+Tom : Le gâteau au chocolat ? Quelle horreur ! | De chocoladetaart? Wat vreselijk! | Chokladtårtan? Så hemskt! | Ciasto czekoladowe? To okropne! | Tortul de ciocolată? Ce groaznic! | El pastís de xocolata? Quin horror!
+Nina : Je suis la détective. Où étais-tu à trois heures ? | Ik ben de detective. Waar was je om drie uur? | Jag är detektiven. Var var du klockan tre? | Ja jestem detektywem. Gdzie byłeś o trzeciej? | Eu sunt detectivul. Unde erai la ora trei? | Jo soc la detectiu. On eres a les tres?
+Tom : J'étais déjà parti au travail. | Ik was al naar mijn werk vertrokken. | Jag hade redan åkt till jobbet. | Wyszedłem już do pracy. | Plecasem deja la serviciu. | Ja havia marxat a la feina.
+Nina : Intéressant. Aujourd'hui, c'est dimanche. | Interessant. Vandaag is het zondag. | Intressant. I dag är det söndag. | Ciekawe. Dzisiaj jest niedziela. | Interesant. Astăzi este duminică. | Interessant. Avui és diumenge.
+Tom : Euh... J'avais oublié ! | Eh... Dat was ik vergeten! | Öh... Det hade jag glömt! | Yyy... Zapomniałem! | Ăă... Uitasem! | Eh... Me n'havia oblidat!
+Nina : Et cette tache brune sur ta chemise ? | En die bruine vlek op je overhemd? | Och den där bruna fläcken på din skjorta? | A ta brązowa plama na twojej koszuli? | Și pata asta maro de pe cămașa ta? | I aquesta taca marró a la teva camisa?
+Tom : C'est... du café. | Dat is... koffie. | Det är... kaffe. | To... kawa. | Este... cafea. | És... cafè.
+Nina : Cela sent le chocolat. Avoue ! | Het ruikt naar chocola. Beken! | Det luktar choklad. Erkänn! | Pachnie czekoladą. Przyznaj się! | Miroase a ciocolată. Recunoaște! | Fa olor de xocolata. Confessa!
+Tom : D'accord, j'en ai mangé un morceau. Un seul ! | Goed, ik heb een stukje gegeten. Eentje maar! | Okej, jag åt en bit. Bara en! | Dobrze, zjadłem kawałek. Tylko jeden! | Bine, am mâncat o bucată. Doar una! | D'acord, n'he menjat un tros. Només un!
+Nina : Alors, où est le reste ? | Waar is de rest dan? | Var är resten då? | W takim razie gdzie jest reszta? | Atunci unde este restul? | Doncs, on és la resta?
+Mamie : Bravo, Nina ! Tu as trouvé le premier coupable. | Bravo, Nina! Je hebt de eerste dader gevonden. | Bravo, Nina! Du har hittat den första skyldiga. | Brawo, Nina! Znalazłaś pierwszego winnego. | Bravo, Nina! Ai găsit primul vinovat. | Bravo, Nina! Has trobat el primer culpable.
+Nina : Mamie... tu as du chocolat sur le nez. | Oma... je hebt chocola op je neus. | Mormor... du har choklad på näsan. | Babciu... masz czekoladę na nosie. | Bunico... ai ciocolată pe nas. | Àvia... tens xocolata al nas.
+
+## Tom a mal partout
+Médecin : Bonjour, Tom. Comment vous sentez-vous ? | Goedemorgen, Tom. Hoe voelt u zich? | God morgon, Tom. Hur mår du? | Dzień dobry, panie Tomie. Jak się pan czuje? | Bună ziua, Tom. Cum vă simțiți? | Bon dia, Tom. Com es troba?
+Tom : Très mal. J'ai mal partout ! | Heel slecht. Ik heb overal pijn! | Mycket dåligt. Jag har ont överallt! | Bardzo źle. Wszystko mnie boli! | Foarte rău. Mă doare peste tot! | Molt malament. Em fa mal tot!
+Médecin : Montrez-moi où, avec le doigt. | Wijs maar aan waar, met uw vinger. | Visa mig var, med fingret. | Proszę mi pokazać gdzie, palcem. | Arătați-mi unde, cu degetul. | Ensenyi'm on, amb el dit.
+Tom : Ici, au genou. Aïe ! Et là, à l'épaule. Aïe ! | Hier, aan mijn knie. Au! En daar, aan mijn schouder. Au! | Här, i knät. Aj! Och där, i axeln. Aj! | Tutaj, w kolanie. Au! I tam, w ramieniu. Au! | Aici, la genunchi. Au! Și acolo, la umăr. Au! | Aquí, al genoll. Ai! I allà, a l'espatlla. Ai!
+Médecin : Et le cou ? | En uw nek? | Och nacken? | A szyja? | Și gâtul? | I el coll?
+Tom : Aïe ! Aussi ! C'est grave ? | Au! Ook! Is het ernstig? | Aj! Där också! Är det allvarligt? | Au! Też! Czy to coś poważnego? | Au! Și acolo! E grav? | Ai! També! És greu?
+Médecin : Qu'aviez-vous fait avant d'avoir mal ? | Wat had u gedaan voordat u pijn kreeg? | Vad hade du gjort innan du fick ont? | Co pan zrobił, zanim zaczęło boleć? | Ce ați făcut înainte să vă doară? | Què havia fet abans de tenir mal?
+Tom : J'avais fermé la porte de la voiture. Sur ma main. | Ik had het portier van de auto dichtgedaan. Op mijn hand. | Jag hade stängt bildörren. På min hand. | Zamknąłem drzwi samochodu. Na swojej ręce. | Închisesem portiera mașinii. Pe mâna mea. | Havia tancat la porta del cotxe. A la meva mà.
+Médecin : Je comprends. Votre genou va très bien. | Ik begrijp het. Met uw knie is niets mis. | Jag förstår. Ditt knä mår mycket bra. | Rozumiem. Pana kolano jest całkiem zdrowe. | Înțeleg. Genunchiul dumneavoastră este foarte bine. | Ja ho entenc. El seu genoll està molt bé.
+Tom : Mais j'ai mal quand je le touche ! | Maar het doet pijn als ik eraan kom! | Men det gör ont när jag rör det! | Ale boli mnie, kiedy go dotykam! | Dar mă doare când îl ating! | Però em fa mal quan el toco!
+Médecin : Parce que votre doigt est cassé ! | Omdat uw vinger gebroken is! | För att ditt finger är brutet! | Bo ma pan złamany palec! | Pentru că aveți degetul rupt! | Perquè té el dit trencat!
+Tom : Oh ! Alors, une piqûre n'est pas nécessaire ? | O! Dan is een prik niet nodig? | Åh! Då behövs ingen spruta? | Och! Więc zastrzyk nie jest potrzebny? | Oh! Atunci nu este nevoie de injecție? | Oh! Doncs no cal cap injecció?
+Médecin : Non, seulement un pansement... et l'autre main ! | Nee, alleen een verband... en de andere hand! | Nej, bara ett förband... och den andra handen! | Nie, tylko opatrunek... i druga ręka! | Nu, doar un pansament... și cealaltă mână! | No, només una bena... i l'altra mà!
+
+## Le grand concert
+Léa : Je ne peux pas chanter ce soir. J'ai trop peur ! | Ik kan vanavond niet zingen. Ik ben te bang! | Jag kan inte sjunga i kväll. Jag är för rädd! | Nie mogę dziś śpiewać. Za bardzo się boję! | Nu pot să cânt în seara asta. Mi-e prea frică! | No puc cantar aquest vespre. Tinc massa por!
+Mamie : Tu as beaucoup de talent, ma belle. | Je hebt veel talent, meisje. | Du har mycket talang, min vän. | Masz wielki talent, moja droga. | Ai mult talent, frumoasa mea. | Tens molt de talent, bonica.
+Léa : Il y a mille personnes dans la salle ! | Er zitten duizend mensen in de zaal! | Det är tusen personer i salen! | Na sali jest tysiąc osób! | Sunt o mie de persoane în sală! | Hi ha mil persones a la sala!
+Mamie : Imagine que le public est en pyjama. | Stel je voor dat het publiek in pyjama is. | Tänk dig att publiken har pyjamas. | Wyobraź sobie, że publiczność jest w piżamach. | Imaginează-ți că publicul este în pijama. | Imagina't que el públic va en pijama.
+Léa : Le rideau se lève ! Où est mon micro ? | Het doek gaat op! Waar is mijn microfoon? | Ridån går upp! Var är min mikrofon? | Kurtyna się podnosi! Gdzie jest mój mikrofon? | Se ridică cortina! Unde este microfonul meu? | El teló s'aixeca! On és el meu micròfon?
+Tom : Je l'avais mis dans mon sac... à la maison. | Ik had hem in mijn tas gestopt... thuis. | Jag hade lagt den i min väska... hemma. | Włożyłem go do torby... w domu. | Îl pusesem în geantă... acasă. | L'havia posat a la meva bossa... a casa.
+Léa : Tom ! Sans micro, personne ne m'entendra ! | Tom! Zonder microfoon hoort niemand me! | Tom! Utan mikrofon kommer ingen att höra mig! | Tom! Bez mikrofonu nikt mnie nie usłyszy! | Tom! Fără microfon, nimeni nu mă va auzi! | Tom! Sense micròfon, ningú no em sentirà!
+Mamie : Alors, demande au public de chanter avec toi. | Vraag het publiek dan om met je mee te zingen. | Be då publiken att sjunga med dig. | W takim razie poproś publiczność, żeby śpiewała z tobą. | Atunci, roagă publicul să cânte cu tine. | Doncs demana al públic que canti amb tu.
+Tom : Écoute ! Mille voix ! C'est magnifique ! | Luister! Duizend stemmen! Het is prachtig! | Lyssna! Tusen röster! Det är underbart! | Posłuchaj! Tysiąc głosów! To wspaniałe! | Ascultă! O mie de voci! E minunat! | Escolta! Mil veus! És magnífic!
+Léa : Avec un micro, cela n'aurait pas été aussi beau. | Met een microfoon was het niet zo mooi geweest. | Med en mikrofon hade det inte varit lika vackert. | Z mikrofonem nie byłoby tak pięknie. | Cu un microfon, nu ar fi fost la fel de frumos. | Amb un micròfon, no hauria estat tan bonic.
+Tom : Tu vois ? J'avais tout prévu ! | Zie je wel? Ik had alles gepland! | Ser du? Jag hade planerat allt! | Widzisz? Wszystko zaplanowałem! | Vezi? Prevăzusem totul! | Ho veus? Ho havia previst tot!
+Mamie : Tom, tu portes encore tes pantoufles. | Tom, je hebt je pantoffels nog aan. | Tom, du har fortfarande dina tofflor på dig. | Tom, nadal masz na nogach kapcie. | Tom, încă porți papucii de casă. | Tom, encara portes les sabatilles.
+
+## La limonade de Hugo
+Hugo : Limonade fraîche ! Un dollar le verre ! | Verse limonade! Een dollar per glas! | Färsk lemonad! En dollar per glas! | Świeża lemoniada! Dolar za szklankę! | Limonadă proaspătă! Un dolar paharul! | Llimonada fresca! Un dòlar el got!
+Léa : Tu as ouvert un commerce ? Bravo ! | Ben je een winkeltje begonnen? Bravo! | Har du öppnat en affär? Bravo! | Otworzyłeś sklep? Brawo! | Ți-ai deschis un magazin? Bravo! | Has obert un negoci? Bravo!
+Hugo : Oui, je veux acheter un vélo. | Ja, ik wil een fiets kopen. | Ja, jag vill köpa en cykel. | Tak, chcę kupić rower. | Da, vreau să cumpăr o bicicletă. | Sí, vull comprar una bicicleta.
+Léa : Qui est ton fournisseur de citrons ? | Wie is je leverancier van citroenen? | Vem är din leverantör av citroner? | Kto jest twoim dostawcą cytryn? | Cine este furnizorul tău de lămâi? | Qui és el teu proveïdor de llimones?
+Hugo : Mamie. Elle a un grand citronnier. | Oma. Ze heeft een grote citroenboom. | Mormor. Hon har ett stort citronträd. | Babcia. Ma duże drzewo cytrynowe. | Bunica. Are un lămâi mare. | L'àvia. Té un llimoner gran.
+Léa : As-tu beaucoup de clients ? | Heb je veel klanten? | Har du många kunder? | Masz dużo klientów? | Ai mulți clienți? | Tens molts clients?
+Hugo : J'en aurais eu plus sans la concurrence. | Ik had er meer gehad zonder de concurrentie. | Jag hade haft fler utan konkurrensen. | Miałbym więcej, gdyby nie konkurencja. | Aș fi avut mai mulți fără concurență. | N'hauria tingut més sense la competència.
+Léa : Quelle concurrence ? | Welke concurrentie? | Vilken konkurrens? | Jaka konkurencja? | Ce concurență? | Quina competència?
+Hugo : Nina. Elle vend la sienne à cinquante cents. | Nina. Zij verkoopt die van haar voor vijftig cent. | Nina. Hon säljer sin för femtio cent. | Nina. Ona sprzedaje swoją za pięćdziesiąt centów. | Nina. Ea o vinde pe a ei cu cincizeci de cenți. | La Nina. Ella ven la seva a cinquanta centaus.
+Léa : Tu devrais négocier avec elle. | Je zou met haar moeten onderhandelen. | Du borde förhandla med henne. | Powinieneś z nią negocjować. | Ar trebui să negociezi cu ea. | Hauries de negociar amb ella.
+Hugo : J'ai eu une meilleure idée : j'achète toute sa limonade ! | Ik had een beter idee: ik koop al haar limonade! | Jag fick en bättre idé: jag köper all hennes lemonad! | Miałem lepszy pomysł: kupuję całą jej lemoniadę! | Am avut o idee mai bună: îi cumpăr toată limonada! | He tingut una idea millor: li compro tota la llimonada!
+Léa : À cinquante cents, pour la vendre un dollar ? | Voor vijftig cent, om die voor een dollar te verkopen? | För femtio cent, för att sälja den för en dollar? | Za pięćdziesiąt centów, żeby sprzedać ją za dolara? | Cu cincizeci de cenți, ca să o vinzi cu un dolar? | A cinquanta centaus, per vendre-la a un dòlar?
+Nina : Et moi, j'ai déjà acheté mon vélo grâce à lui ! | En ik heb dankzij hem al een fiets gekocht! | Och jag har redan köpt min cykel tack vare honom! | A ja dzięki niemu już kupiłam rower! | Iar eu mi-am cumpărat deja bicicleta datorită lui! | I jo ja m'he comprat la bicicleta gràcies a ell!

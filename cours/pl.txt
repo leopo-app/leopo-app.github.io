@@ -1,0 +1,2258 @@
+## Saluer
+bonjour | dzień dobry
+salut | cześć
+bonsoir | dobry wieczór
+bonne nuit | dobranoc
+au revoir | do widzenia
+oui | tak
+non | nie
+merci | dziękuję / dzięki
+bienvenue | witamy / witaj
+à demain | do jutra
+Salut, Ana. | Cześć, Ana.
+Merci, bonne nuit. | Dziękuję, dobranoc.
+Comment vas-tu ? | Jak się masz? / Co słychać?
+Je vais bien, merci. | Mam się dobrze, dziękuję. / Dobrze, dziękuję.
+Et toi ? | A ty?
+Au revoir, à demain. | Do widzenia, do jutra.
+
+## Se présenter
+je | ja
+nom | imię / nazwisko
+ami | przyjaciel
+homme | mężczyzna
+femme | kobieta
+enfant | dziecko
+pays | kraj
+langue | język
+ici | tutaj / tu
+aussi | też / także
+Je m'appelle Léa. | Nazywam się Léa. / Mam na imię Léa.
+Comment t'appelles-tu ? | Jak się nazywasz? / Jak masz na imię?
+Je viens du Canada. | Jestem z Kanady. / Pochodzę z Kanady.
+J'habite ici. | Mieszkam tutaj. / Mieszkam tu.
+Je parle français. | Mówię po francusku.
+Elle est mon amie. | Ona jest moją przyjaciółką. / Jest moją przyjaciółką. / To moja przyjaciółka.
+
+## La politesse
+s'il te plaît | proszę
+pardon | przepraszam
+de rien | nie ma za co
+monsieur | pan
+madame | pani
+bien sûr | oczywiście
+peut-être | może / być może
+aide | pomoc
+question | pytanie
+réponse | odpowiedź
+Excuse-moi, je suis en retard. | Przepraszam, spóźniłem się. / Przepraszam, spóźniłam się. / Przepraszam, jestem spóźniony. / Przepraszam, jestem spóźniona.
+Je ne comprends pas. | Nie rozumiem.
+Peux-tu répéter ? | Możesz powtórzyć? / Czy możesz powtórzyć?
+Parles-tu français ? | Mówisz po francusku? / Czy mówisz po francusku?
+J'ai une question. | Mam pytanie.
+Merci pour ton aide. | Dziękuję za pomoc. / Dziękuję za twoją pomoc.
+
+## Au café
+eau | woda
+café | kawa
+thé | herbata
+lait | mleko
+pain | chleb
+sucre | cukier
+jus | sok
+gâteau | ciasto / tort
+tasse | filiżanka
+verre | szklanka
+Je veux un café. | Chcę kawę. / Chcę kawy.
+Un thé avec du lait, s'il te plaît. | Poproszę herbatę z mlekiem. / Herbatę z mlekiem, proszę. / Herbata z mlekiem, proszę.
+L'eau est froide. | Woda jest zimna.
+Je bois du jus. | Piję sok.
+Le gâteau est très bon. | Ciasto jest bardzo dobre.
+Sans sucre, merci. | Bez cukru, dziękuję.
+
+## La famille
+mère | matka / mama
+père | ojciec / tata
+frère | brat
+sœur | siostra
+fils | syn
+fille | córka
+grand-mère | babcia
+grand-père | dziadek
+oncle | wujek
+bébé | niemowlę
+J'ai deux frères. | Mam dwóch braci.
+Ma mère s'appelle Rosa. | Moja mama ma na imię Rosa. / Moja matka ma na imię Rosa. / Moja mama nazywa się Rosa.
+As-tu des enfants ? | Masz dzieci? / Czy masz dzieci?
+Ma sœur est petite. | Moja siostra jest mała. / Moja siostra jest niska.
+Le bébé dort. | Dziecko śpi. / Niemowlę śpi.
+J'aime ma famille. | Kocham swoją rodzinę. / Kocham moją rodzinę.
+
+## Les nombres
+un | jeden
+deux | dwa
+trois | trzy
+quatre | cztery
+cinq | pięć
+six | sześć
+sept | siedem
+huit | osiem
+neuf | dziewięć
+dix | dziesięć
+J'ai trois livres. | Mam trzy książki.
+Quel âge as-tu ? | Ile masz lat?
+J'ai vingt ans. | Mam dwadzieścia lat.
+Deux et deux font quatre. | Dwa i dwa to cztery. / Dwa plus dwa to cztery.
+Il y a cinq chaises. | Jest pięć krzeseł.
+Combien de personnes ? | Ile osób?
+
+## Au restaurant
+menu | menu / karta dań
+addition | rachunek
+viande | mięso
+poisson | ryba
+soupe | zupa
+riz | ryż
+dessert | deser
+assiette | talerz
+fourchette | widelec
+serveur | kelner
+L'addition, s'il te plaît. | Rachunek, proszę. / Poproszę rachunek.
+Je voudrais du poisson. | Chciałbym rybę. / Chciałabym rybę.
+La soupe est chaude. | Zupa jest gorąca. / Zupa jest ciepła.
+Une table pour deux. | Stolik dla dwóch osób. / Stolik dla dwojga.
+Je ne mange pas de viande. | Nie jem mięsa.
+C'est délicieux. | To jest pyszne. / To pyszne.
+
+## Dire ce qu'on aime
+aimer | lubić / kochać
+manger | jeść
+boire | pić
+lire | czytać
+danser | tańczyć
+chanter | śpiewać
+jouer | bawić się / grać
+dormir | spać
+beaucoup | dużo
+rien | nic
+J'aime lire. | Lubię czytać.
+Je n'aime pas danser. | Nie lubię tańczyć.
+Aimes-tu le chocolat ? | Lubisz czekoladę? / Czy lubisz czekoladę?
+Nous aimons chanter. | Lubimy śpiewać.
+Je préfère le thé. | Wolę herbatę.
+Il joue avec le chien. | On bawi się z psem. / Bawi się z psem.
+
+## La maison
+maison | dom
+porte | drzwi
+fenêtre | okno
+table | stół
+chaise | krzesło
+lit | łóżko
+cuisine | kuchnia
+clé | klucz
+jardin | ogród
+chambre | sypialnia / pokój
+La maison est grande. | Dom jest duży.
+Ouvre la porte. | Otwórz drzwi.
+Ferme la fenêtre. | Zamknij okno.
+Le chat est sur le lit. | Kot jest na łóżku. / Kot leży na łóżku.
+Où sont mes clés ? | Gdzie są moje klucze?
+Ma chambre est petite. | Mój pokój jest mały.
+
+## Les couleurs
+rouge | czerwony
+bleu | niebieski
+vert | zielony
+jaune | żółty
+noir | czarny
+blanc | biały
+gris | szary
+rose | różowy
+brun | brązowy
+couleur | kolor
+Le ciel est bleu. | Niebo jest niebieskie.
+J'ai une voiture rouge. | Mam czerwony samochód.
+Quelle est ta couleur préférée ? | Jaki jest twój ulubiony kolor?
+La fleur est jaune. | Kwiat jest żółty.
+Le chat noir dort. | Czarny kot śpi.
+Je préfère le vert. | Wolę zielony.
+
+## Les animaux
+chien | pies
+chat | kot
+oiseau | ptak
+cheval | koń
+vache | krowa
+cochon | świnia
+souris | mysz
+lapin | królik
+mouton | owca
+ours | niedźwiedź
+Mon chien est vieux. | Mój pies jest stary.
+L'oiseau chante. | Ptak śpiewa.
+Les chevaux courent vite. | Konie biegają szybko. / Konie szybko biegają.
+As-tu un animal ? | Masz zwierzę? / Czy masz zwierzę? / Masz jakieś zwierzę?
+Le lapin mange une carotte. | Królik je marchewkę.
+J'ai peur des souris. | Boję się myszy.
+
+## En ville
+rue | ulica
+ville | miasto
+magasin | sklep
+banque | bank
+pont | most
+gauche | lewo
+droite | prawo
+près | blisko
+loin | daleko
+place | plac
+Où sont les toilettes ? | Gdzie jest toaleta? / Gdzie są toalety?
+Tourne à gauche. | Skręć w lewo.
+La banque est près d'ici. | Bank jest blisko stąd. / Bank jest niedaleko stąd.
+Je suis perdu. | Zgubiłem się. / Zgubiłam się.
+C'est loin ? | Czy to daleko? / To daleko?
+La ville est belle. | Miasto jest piękne.
+
+## Se déplacer
+train | pociąg
+autobus | autobus
+voiture | samochód / auto
+vélo | rower
+avion | samolot
+bateau | statek / łódź
+gare | dworzec
+billet | bilet
+arrêt | przystanek
+route | droga
+Je prends le train. | Jadę pociągiem.
+Le bus arrive. | Autobus jedzie. / Jedzie autobus. / Autobus przyjeżdża.
+Je vais au travail à vélo. | Jadę do pracy rowerem. / Jeżdżę do pracy rowerem. / Jeżdżę do pracy na rowerze.
+Où est la gare ? | Gdzie jest dworzec? / Gdzie jest stacja?
+Deux billets, s'il te plaît. | Dwa bilety, proszę. / Poproszę dwa bilety.
+La voiture est neuve. | Samochód jest nowy.
+
+## Le temps qui passe
+aujourd'hui | dzisiaj / dziś
+demain | jutro
+hier | wczoraj
+maintenant | teraz
+plus tard | później
+heure | godzina
+minute | minuta
+matin | rano / ranek
+nuit | noc
+toujours | zawsze
+Quelle heure est-il ? | Która jest godzina? / Która godzina?
+Il est tard. | Jest późno.
+Je travaille aujourd'hui. | Dzisiaj pracuję. / Pracuję dzisiaj. / Dziś pracuję.
+On se voit demain. | Widzimy się jutro. / Do zobaczenia jutro.
+Attends une minute. | Poczekaj minutę. / Zaczekaj minutę.
+Elle est toujours en retard. | Ona zawsze się spóźnia. / Zawsze się spóźnia.
+
+## La semaine
+lundi | poniedziałek
+mardi | wtorek
+mercredi | środa
+jeudi | czwartek
+vendredi | piątek
+samedi | sobota
+dimanche | niedziela
+semaine | tydzień
+mois | miesiąc
+année | rok
+Quel jour sommes-nous ? | Jaki dziś dzień? / Jaki dzisiaj jest dzień? / Jaki jest dzisiaj dzień?
+Je ne travaille pas le dimanche. | Nie pracuję w niedziele. / Nie pracuję w niedzielę.
+À lundi ! | Do poniedziałku! / Do zobaczenia w poniedziałek!
+La semaine a sept jours. | Tydzień ma siedem dni.
+Mon anniversaire est samedi. | Moje urodziny są w sobotę.
+Cette année, je voyage. | W tym roku podróżuję.
+
+## La météo
+soleil | słońce
+pluie | deszcz
+neige | śnieg
+vent | wiatr
+nuage | chmura
+chaud | ciepło / gorąco / ciepły / gorący
+froid | zimno / zimny
+été | lato
+hiver | zima
+printemps | wiosna
+Il fait froid. | Jest zimno.
+Il pleut aujourd'hui. | Dzisiaj pada deszcz. / Dziś pada deszcz. / Dzisiaj pada.
+J'aime l'été. | Lubię lato.
+Quel temps fait-il ? | Jaka jest pogoda?
+La neige est blanche. | Śnieg jest biały.
+Prends ton parapluie. | Weź parasol. / Weź swój parasol.
+
+## Les vêtements
+chemise | koszula
+pantalon | spodnie
+robe | sukienka
+chaussure | but
+chapeau | kapelusz
+manteau | płaszcz
+jupe | spódnica
+chaussette | skarpetka
+gant | rękawiczka
+sac | torba / torebka
+Cette robe est belle. | Ta sukienka jest piękna. / Ta sukienka jest ładna.
+Je porte un manteau. | Noszę płaszcz. / Mam na sobie płaszcz.
+Mes chaussures sont sales. | Moje buty są brudne.
+C'est trop grand. | To jest za duże. / To za duże.
+Où est mon chapeau ? | Gdzie jest mój kapelusz?
+J'achète une chemise. | Kupuję koszulę.
+
+## Le corps
+tête | głowa
+main | ręka / dłoń
+pied | stopa
+œil | oko
+bouche | usta
+nez | nos
+oreille | ucho
+bras | ramię
+jambe | noga
+cœur | serce
+J'ai mal à la tête. | Boli mnie głowa.
+Elle a les yeux verts. | Ona ma zielone oczy. / Ma zielone oczy.
+Donne-moi la main. | Podaj mi rękę. / Daj mi rękę.
+Ouvre la bouche. | Otwórz usta.
+Mon bras est cassé. | Mam złamaną rękę. / Moje ramię jest złamane.
+Lave-toi les mains. | Umyj ręce.
+
+## Chez le médecin
+médecin | lekarz
+malade | chory
+fièvre | gorączka
+douleur | ból
+hôpital | szpital
+médicament | lekarstwo / lek
+pharmacie | apteka
+toux | kaszel
+santé | zdrowie
+dent | ząb
+Je suis malade. | Jestem chory. / Jestem chora.
+J'ai de la fièvre. | Mam gorączkę.
+J'ai besoin d'un médecin. | Potrzebuję lekarza.
+Où est la pharmacie ? | Gdzie jest apteka?
+Prends ce médicament. | Weź to lekarstwo. / Weź ten lek.
+Je me sens mieux. | Czuję się lepiej.
+
+## Les émotions
+heureux | szczęśliwy
+triste | smutny
+fatigué | zmęczony
+en colère | zły
+peur | strach
+faim | głód
+soif | pragnienie
+amour | miłość
+surpris | zaskoczony
+calme | spokojny
+Je suis fatigué. | Jestem zmęczony. / Jestem zmęczona.
+J'ai faim. | Jestem głodny. / Jestem głodna.
+Pourquoi es-tu triste ? | Dlaczego jesteś smutny? / Dlaczego jesteś smutna?
+N'aie pas peur. | Nie bój się.
+Je suis très heureux. | Jestem bardzo szczęśliwy. / Jestem bardzo szczęśliwa.
+Il est en colère contre moi. | On jest na mnie zły. / Jest na mnie zły.
+
+## Ma journée
+se lever | wstawać
+petit-déjeuner | śniadanie
+dîner | obiad
+souper | kolacja
+douche | prysznic
+midi | południe
+marcher | chodzić / iść
+travailler | pracować
+rentrer | wracać do domu
+tôt | wcześnie
+Je me lève à sept heures. | Wstaję o siódmej.
+Je prends une douche. | Biorę prysznic.
+Nous mangeons à midi. | Jemy w południe.
+Je rentre à la maison. | Wracam do domu.
+Je dors huit heures. | Śpię osiem godzin.
+Que fais-tu ce soir ? | Co robisz dziś wieczorem? / Co robisz dzisiaj wieczorem?
+
+## Le travail
+travail | praca
+bureau | biuro
+patron | szef
+collègue | kolega z pracy / kolega
+réunion | spotkanie / zebranie
+argent | pieniądze
+ordinateur | komputer
+occupé | zajęty
+métier | zawód
+vacances | wakacje / urlop
+Où travailles-tu ? | Gdzie pracujesz?
+Je travaille dans un bureau. | Pracuję w biurze.
+Mon patron est gentil. | Mój szef jest miły.
+J'ai une réunion demain. | Jutro mam spotkanie. / Mam jutro spotkanie.
+Elle est très occupée. | Ona jest bardzo zajęta. / Jest bardzo zajęta.
+Je suis en vacances. | Jestem na wakacjach. / Jestem na urlopie.
+
+## À l'école
+école | szkoła
+livre | książka
+stylo | długopis
+papier | papier
+professeur | nauczyciel
+élève | uczeń
+écrire | pisać
+apprendre | uczyć się
+mot | słowo
+facile | łatwy / łatwe
+J'apprends l'espagnol. | Uczę się hiszpańskiego.
+C'est facile. | To jest łatwe. / To łatwe.
+Le livre est sur la table. | Książka jest na stole. / Książka leży na stole.
+Que veut dire ce mot ? | Co znaczy to słowo? / Co oznacza to słowo?
+Écris ton nom. | Napisz swoje imię. / Napisz swoje nazwisko. / Napisz swoje imię i nazwisko.
+Les élèves lisent. | Uczniowie czytają.
+
+## Faire des achats
+prix | cena
+cher | drogi
+pas cher | tani
+acheter | kupować / kupić
+vendre | sprzedawać / sprzedać
+payer | płacić / zapłacić
+carte | karta
+marché | targ / rynek
+ouvert | otwarty
+fermé | zamknięty
+Combien ça coûte ? | Ile to kosztuje?
+C'est trop cher. | To jest za drogie. / To za drogie.
+Puis-je payer par carte ? | Czy mogę zapłacić kartą? / Mogę zapłacić kartą?
+Le magasin est fermé. | Sklep jest zamknięty.
+Je cherche un cadeau. | Szukam prezentu.
+Je prends celui-ci. | Wezmę ten. / Wezmę to.
+
+## Cuisiner
+sel | sól
+poivre | pieprz
+œuf | jajko
+beurre | masło
+fromage | ser
+huile | olej / oliwa
+couteau | nóż
+cuillère | łyżka
+couper | kroić / ciąć
+cuisiner | gotować
+Il manque du sel. | Brakuje soli.
+Je cuisine pour mes amis. | Gotuję dla przyjaciół. / Gotuję dla moich przyjaciół. / Gotuję dla swoich przyjaciół.
+Coupe le pain. | Pokrój chleb.
+Le souper est prêt. | Kolacja jest gotowa.
+Il y a des œufs dans le frigo. | W lodówce są jajka. / Jajka są w lodówce.
+Le couteau est propre. | Nóż jest czysty.
+
+## Fruits et légumes
+pomme | jabłko
+banane | banan
+fraise | truskawka
+citron | cytryna
+raisin | winogrono
+tomate | pomidor
+pomme de terre | ziemniak
+carotte | marchewka
+oignon | cebula
+salade | sałatka / sałata
+Je mange une pomme. | Jem jabłko.
+Les fraises sont rouges. | Truskawki są czerwone.
+J'achète des légumes. | Kupuję warzywa.
+La salade est fraîche. | Sałatka jest świeża. / Sałata jest świeża.
+Il n'aime pas les oignons. | On nie lubi cebuli. / Nie lubi cebuli.
+Un kilo de tomates, s'il te plaît. | Kilogram pomidorów, proszę. / Poproszę kilogram pomidorów. / Kilo pomidorów, proszę.
+
+## Partir en voyage
+voyage | podróż
+valise | walizka
+passeport | paszport
+carte routière | mapa
+plage | plaża
+montagne | góra
+île | wyspa
+monde | świat
+étranger | zagranica
+photo | zdjęcie
+Je voyage seul. | Podróżuję sam. / Podróżuję sama.
+Nous allons à la plage. | Idziemy na plażę. / Jedziemy na plażę.
+Ma valise est lourde. | Moja walizka jest ciężka.
+J'ai perdu mon passeport. | Zgubiłem paszport. / Zgubiłam paszport.
+Peux-tu prendre une photo ? | Możesz zrobić zdjęcie? / Czy możesz zrobić zdjęcie?
+Les montagnes sont hautes. | Góry są wysokie.
+
+## À l'hôtel
+hôtel | hotel
+réservation | rezerwacja
+ascenseur | winda
+étage | piętro
+serviette | ręcznik
+oreiller | poduszka
+couverture | koc / kołdra
+bruit | hałas
+propre | czysty
+sale | brudny
+J'ai une réservation. | Mam rezerwację.
+Avez-vous une chambre libre ? | Czy ma pan wolny pokój? / Czy ma pani wolny pokój? / Czy mają państwo wolny pokój?
+L'ascenseur ne marche pas. | Winda nie działa.
+Le petit-déjeuner est inclus. | Śniadanie jest wliczone. / Śniadanie jest wliczone w cenę.
+Il y a trop de bruit. | Jest za dużo hałasu.
+Je reste trois nuits. | Zostaję trzy noce. / Zostaję na trzy noce.
+
+## À l'aéroport
+aéroport | lotnisko
+vol | lot
+porte d'embarquement | wyjście do samolotu / bramka
+bagage | bagaż
+retard | opóźnienie
+arrivée | przylot / przyjazd
+départ | odlot / odjazd
+siège | miejsce
+frontière | granica
+douane | odprawa celna / kontrola celna / cło
+Mon vol est en retard. | Mój lot jest opóźniony. / Mój lot ma opóźnienie.
+L'avion part à six heures. | Samolot odlatuje o szóstej.
+Je n'ai rien à déclarer. | Nie mam nic do oclenia.
+Où sont les bagages ? | Gdzie jest bagaż? / Gdzie są bagaże?
+Un siège près de la fenêtre. | Miejsce przy oknie.
+Bon voyage ! | Szczęśliwej podróży! / Miłej podróży!
+
+## La nature
+arbre | drzewo
+fleur | kwiat
+forêt | las
+rivière | rzeka
+mer | morze
+lac | jezioro
+ciel | niebo
+étoile | gwiazda
+lune | księżyc
+terre | ziemia
+La mer est calme. | Morze jest spokojne.
+Je marche dans la forêt. | Idę przez las. / Spaceruję po lesie. / Chodzę po lesie.
+Regarde les étoiles. | Popatrz na gwiazdy. / Spójrz na gwiazdy. / Patrz na gwiazdy.
+L'arbre est très haut. | Drzewo jest bardzo wysokie.
+Nous nageons dans le lac. | Pływamy w jeziorze.
+La lune est belle ce soir. | Księżyc jest piękny dziś wieczorem. / Księżyc jest dziś piękny.
+
+## Le sport
+sport | sport
+ballon | piłka
+équipe | drużyna
+match | mecz
+courir | biegać
+nager | pływać
+gagner | wygrywać / wygrać
+perdre | przegrywać / przegrać
+fort | silny
+rapide | szybki
+Je joue au soccer. | Gram w piłkę nożną. / Gram w piłkę.
+Notre équipe a gagné. | Nasza drużyna wygrała.
+Elle court chaque matin. | Ona biega każdego ranka. / Ona biega co rano. / Biega każdego ranka.
+Sais-tu nager ? | Umiesz pływać? / Czy umiesz pływać?
+Le match commence à huit heures. | Mecz zaczyna się o ósmej.
+Tu es très rapide. | Jesteś bardzo szybki. / Jesteś bardzo szybka.
+
+## Musique et cinéma
+musique | muzyka
+chanson | piosenka
+film | film
+guitare | gitara
+piano | pianino / fortepian
+acteur | aktor
+histoire | historia / opowieść
+théâtre | teatr
+écouter | słuchać
+regarder | oglądać / patrzeć
+J'écoute de la musique. | Słucham muzyki.
+Le film est ennuyeux. | Film jest nudny.
+Elle joue du piano. | Ona gra na pianinie. / Gra na pianinie. / Ona gra na fortepianie.
+C'est ma chanson préférée. | To moja ulubiona piosenka. / To jest moja ulubiona piosenka.
+Nous regardons un film. | Oglądamy film.
+Raconte-moi une histoire. | Opowiedz mi historię. / Opowiedz mi bajkę.
+
+## Téléphone et internet
+téléphone | telefon
+message | wiadomość
+courriel | e-mail / mejl
+appel | połączenie / rozmowa
+écran | ekran
+batterie | bateria
+mot de passe | hasło
+site web | strona internetowa
+appeler | dzwonić / zadzwonić
+envoyer | wysyłać / wysłać
+Appelle-moi demain. | Zadzwoń do mnie jutro.
+Mon téléphone ne marche pas. | Mój telefon nie działa.
+Quel est ton numéro ? | Jaki jest twój numer? / Jaki masz numer?
+Je t'envoie un message. | Wysyłam ci wiadomość.
+J'ai oublié mon mot de passe. | Zapomniałem hasła. / Zapomniałam hasła.
+As-tu internet ici ? | Masz tu internet? / Czy masz tutaj internet? / Masz tutaj internet?
+
+## Décrire quelqu'un
+grand | duży / wysoki
+petit | mały / niski
+jeune | młody
+vieux | stary
+beau | piękny / ładny
+gentil | miły
+drôle | zabawny / śmieszny
+intelligent | inteligentny / mądry
+timide | nieśmiały
+cheveux | włosy
+Mon frère est grand. | Mój brat jest wysoki.
+Elle a les cheveux longs. | Ona ma długie włosy. / Ma długie włosy.
+Il est drôle et intelligent. | On jest zabawny i inteligentny. / Jest zabawny i inteligentny.
+Comment est-elle ? | Jaka ona jest? / Jaka jest?
+Tu es très gentil. | Jesteś bardzo miły. / Jesteś bardzo miła.
+Je suis un peu timide. | Jestem trochę nieśmiały. / Jestem trochę nieśmiała.
+
+## Entre amis
+inviter | zapraszać / zaprosić
+rire | śmiać się
+parler | mówić / rozmawiać
+rencontrer | spotykać / spotkać
+ensemble | razem
+seul | sam
+secret | tajemnica / sekret
+vérité | prawda
+voisin | sąsiad
+confiance | zaufanie
+Mes amis arrivent bientôt. | Moi przyjaciele wkrótce przyjdą. / Moi przyjaciele niedługo przyjdą. / Moi przyjaciele wkrótce przyjadą.
+Veux-tu venir avec moi ? | Chcesz iść ze mną? / Czy chcesz iść ze mną? / Chcesz pójść ze mną?
+Nous rions beaucoup ensemble. | Dużo się razem śmiejemy.
+C'est un secret. | To tajemnica. / To jest tajemnica. / To sekret.
+Dis-moi la vérité. | Powiedz mi prawdę.
+Tu me manques. | Tęsknię za tobą.
+
+## Faire la fête
+fête | impreza / przyjęcie
+cadeau | prezent
+anniversaire | urodziny
+bougie | świeca / świeczka
+invité | gość
+vin | wino
+bière | piwo
+Noël | Boże Narodzenie
+mariage | ślub / wesele
+minuit | północ
+Joyeux anniversaire ! | Wszystkiego najlepszego z okazji urodzin! / Wszystkiego najlepszego!
+Merci pour le cadeau. | Dziękuję za prezent.
+La fête commence à minuit. | Impreza zaczyna się o północy. / Przyjęcie zaczyna się o północy.
+Combien d'invités viennent ? | Ilu gości przyjdzie?
+Bonne année ! | Szczęśliwego Nowego Roku!
+Tout le monde danse. | Wszyscy tańczą.
+
+## Raconter le passé
+avant | przed / przedtem
+après | po / potem
+déjà | już
+jamais | nigdy
+souvent | często
+dernier | ostatni
+souvenir | wspomnienie
+enfance | dzieciństwo
+siècle | wiek / stulecie
+oublier | zapominać / zapomnieć
+J'ai mangé une pizza. | Zjadłem pizzę. / Zjadłam pizzę. / Jadłem pizzę. / Jadłam pizzę.
+Hier, il a plu. | Wczoraj padał deszcz. / Wczoraj padało.
+Elle est déjà partie. | Ona już wyszła. / Już wyszła. / Ona już poszła.
+Je n'ai jamais vu la mer. | Nigdy nie widziałem morza. / Nigdy nie widziałam morza.
+Qu'as-tu fait hier ? | Co robiłeś wczoraj? / Co robiłaś wczoraj? / Co wczoraj robiłeś?
+Nous étions jeunes. | Byliśmy młodzi. / Byłyśmy młode.
+
+## Parler de l'avenir
+bientôt | wkrótce / niedługo
+rêve | marzenie / sen
+projet | projekt / plan
+avenir | przyszłość
+espoir | nadzieja
+chance | szczęście
+commencer | zaczynać / zacząć
+finir | kończyć / skończyć
+changer | zmieniać / zmienić
+prochain | następny
+Je vais voyager demain. | Jutro będę podróżować. / Jutro wyjeżdżam. / Będę jutro podróżować.
+Que veux-tu faire plus tard ? | Co chcesz robić później?
+J'ai un rêve. | Mam marzenie.
+Bonne chance ! | Powodzenia!
+Je veux apprendre une langue. | Chcę nauczyć się języka. / Chcę się nauczyć języka.
+Elle arrivera bientôt. | Ona wkrótce przyjdzie. / Wkrótce przyjdzie. / Ona niedługo przyjdzie.
+
+## Donner son avis
+penser | myśleć
+croire | wierzyć
+savoir | wiedzieć
+vrai | prawdziwy
+faux | fałszywy
+important | ważny
+idée | pomysł
+problème | problem
+difficile | trudny
+meilleur | lepszy
+Je pense que oui. | Myślę, że tak.
+Tu as raison. | Masz rację.
+C'est une bonne idée. | To dobry pomysł. / To jest dobry pomysł.
+Je ne suis pas d'accord. | Nie zgadzam się.
+Qu'en penses-tu ? | Co o tym myślisz? / Co myślisz?
+Ce n'est pas un problème. | To nie jest problem. / To nie problem. / To żaden problem.
+
+## En cas d'urgence
+urgence | nagły wypadek
+police | policja
+feu | ogień / pożar
+danger | niebezpieczeństwo
+voleur | złodziej
+accident | wypadek
+pompier | strażak
+blessé | ranny
+attention | uwaga
+vite | szybko
+Appelle la police ! | Zadzwoń na policję! / Wezwij policję!
+On m'a volé mon sac. | Ukradziono mi torbę. / Ukradli mi torbę.
+Il y a eu un accident. | Zdarzył się wypadek. / Był wypadek.
+Peux-tu m'aider ? | Możesz mi pomóc? / Czy możesz mi pomóc?
+C'est dangereux. | To niebezpieczne. / To jest niebezpieczne.
+Tout va bien maintenant. | Teraz wszystko jest dobrze. / Wszystko jest teraz dobrze. / Wszystko już dobrze.
+
+## Parler de soi
+= être au présent | jestem, jesteś, jest, jesteśmy, jesteście, są
+prénom | imię
+nom de famille | nazwisko
+adresse | adres
+âge | wiek
+adulte | dorosły
+marié | żonaty / zamężna
+célibataire | kawaler / panna / singiel / wolny
+fier | dumny
+patient | cierpliwy
+curieux | ciekawski / ciekawy
+Nous sommes mariés. | Jesteśmy małżeństwem. / My jesteśmy małżeństwem. / Jesteśmy po ślubie.
+Je suis fier de toi. | Jestem z ciebie dumny. / Jestem z ciebie dumna. / Jestem dumny z ciebie. / Jestem dumna z ciebie.
+Es-tu célibataire ? | Jesteś singlem? / Jesteś singielką? / Czy jesteś singlem? / Czy jesteś singielką? / Jesteś kawalerem? / Jesteś panną?
+Ils ne sont pas patients. | Oni nie są cierpliwi. / Nie są cierpliwi. / One nie są cierpliwe. / Nie są cierpliwe.
+Quelle est ton adresse ? | Jaki jest twój adres? / Jaki masz adres?
+C'est un enfant curieux. | To jest ciekawskie dziecko. / To ciekawskie dziecko. / To jest ciekawe świata dziecko.
+
+## Ce qu'on possède
+= avoir au présent | mam, masz, ma, mamy, macie, mają
+montre | zegarek
+parapluie | parasol
+lunettes | okulary
+bague | pierścionek
+portefeuille | portfel
+miroir | lustro
+lampe | lampa
+boîte | pudełko
+jouet | zabawka
+chose | rzecz
+Nous avons une grande maison. | Mamy duży dom. / My mamy duży dom.
+Elle a de nouvelles lunettes. | Ona ma nowe okulary. / Ma nowe okulary.
+Vous avez beaucoup de choses. | Macie dużo rzeczy. / Wy macie dużo rzeczy. / Macie wiele rzeczy. / Ma pan dużo rzeczy. / Ma pani dużo rzeczy. / Mają państwo dużo rzeczy.
+Il n'a pas de montre. | On nie ma zegarka. / Nie ma zegarka.
+As-tu un parapluie ? | Masz parasol? / Czy masz parasol? / Masz parasolkę? / Czy masz parasolkę?
+Les enfants ont trop de jouets. | Dzieci mają za dużo zabawek. / Dzieci mają zbyt dużo zabawek. / Dzieci mają zbyt wiele zabawek.
+
+## Le ménage
+= faire au présent | robię, robisz, robi, robimy, robicie, robią
+nettoyer | sprzątać / czyścić
+laver | myć / prać
+ranger | porządkować / posprzątać
+vaisselle | naczynia
+lessive | pranie
+poubelle | śmietnik / śmieci / kosz na śmieci
+balai | miotła
+savon | mydło
+sol | podłoga
+poussière | kurz
+Que fais-tu ? | Co robisz?
+Il fait la vaisselle. | On zmywa naczynia. / Zmywa naczynia. / On myje naczynia. / Myje naczynia. / On zmywa. / Zmywa.
+Nous faisons le ménage le samedi. | Sprzątamy w soboty. / My sprzątamy w soboty. / W soboty sprzątamy. / Sprzątamy w sobotę.
+Sors la poubelle. | Wynieś śmieci. / Wyrzuć śmieci.
+Le sol est propre maintenant. | Podłoga jest teraz czysta. / Teraz podłoga jest czysta.
+Ils font trop de bruit. | Oni robią za dużo hałasu. / Robią za dużo hałasu. / Za bardzo hałasują. / Oni robią zbyt dużo hałasu. / Robią zbyt dużo hałasu.
+
+## Sortir en ville
+= aller au présent | idę, idziesz, idzie, idziemy, idziecie, idą
+musée | muzeum
+parc | park
+église | kościół
+bibliothèque | biblioteka
+boulangerie | piekarnia
+piscine | basen
+quartier | dzielnica
+bâtiment | budynek
+coin | róg
+foule | tłum
+Où vas-tu ? | Dokąd idziesz? / Gdzie idziesz?
+Je vais à la bibliothèque. | Idę do biblioteki.
+Ils vont au parc avec leur chien. | Oni idą do parku z psem. / Idą do parku z psem. / Oni idą do parku ze swoim psem. / Idą do parku ze swoim psem. / Oni idą z psem do parku. / Idą z psem do parku.
+Allez-vous au musée ? | Idziecie do muzeum? / Czy idziecie do muzeum? / Idzie pan do muzeum? / Czy idą państwo do muzeum?
+La boulangerie est au coin de la rue. | Piekarnia jest na rogu ulicy. / Piekarnia jest na rogu. / Piekarnia znajduje się na rogu ulicy.
+Elle va au travail à pied. | Ona chodzi do pracy pieszo. / Chodzi do pracy pieszo. / Ona chodzi do pracy piechotą. / Chodzi do pracy piechotą. / Ona chodzi pieszo do pracy. / Chodzi pieszo do pracy. / Ona idzie do pracy pieszo. / Idzie do pracy pieszo. / Ona idzie pieszo do pracy. / Idzie pieszo do pracy.
+
+## Vouloir et choisir
+= vouloir au présent | chcę, chcesz, chce, chcemy, chcecie, chcą
+choix | wybór
+choisir | wybierać / wybrać
+envie | ochota
+besoin | potrzeba
+différent | różny / inny
+même | ten sam / taki sam
+autre | inny / drugi
+quelque chose | coś
+assez | dość / wystarczająco
+seulement | tylko
+Que voulez-vous boire ? | Co chcecie pić? / Czego chcecie się napić? / Co chce pan pić? / Co chce pani pić?
+Il veut changer de travail. | On chce zmienić pracę. / Chce zmienić pracę.
+Nous voulons quelque chose de différent. | Chcemy czegoś innego. / My chcemy czegoś innego.
+Je n'ai pas le choix. | Nie mam wyboru.
+Ils veulent la même chose. | Oni chcą tego samego. / Chcą tego samego. / Oni chcą tej samej rzeczy. / Chcą tej samej rzeczy.
+Veux-tu un autre verre d'eau ? | Chcesz jeszcze jedną szklankę wody? / Czy chcesz jeszcze jedną szklankę wody? / Chcesz jeszcze szklankę wody?
+
+## Être capable
+= pouvoir au présent | mogę, możesz, może, możemy, możecie, mogą
+essayer | próbować / spróbować
+réussir | odnieść sukces / udać się
+porter | nosić / nieść
+pousser | pchać
+tirer | ciągnąć
+ouvrir | otwierać / otworzyć
+fermer | zamykać / zamknąć
+réparer | naprawiać / naprawić
+possible | możliwy / możliwe
+force | siła
+Peux-tu ouvrir la fenêtre ? | Możesz otworzyć okno? / Czy możesz otworzyć okno?
+Je ne peux pas venir ce soir. | Nie mogę przyjść dziś wieczorem. / Nie mogę przyjść dzisiaj wieczorem. / Dziś wieczorem nie mogę przyjść.
+Nous pouvons essayer encore. | Możemy spróbować jeszcze raz. / My możemy spróbować jeszcze raz. / Możemy spróbować ponownie. / My możemy spróbować ponownie. / Możemy znowu spróbować. / My możemy znowu spróbować.
+Il peut réparer mon vélo. | On może naprawić mój rower. / Może naprawić mój rower.
+C'est encore possible. | To jest jeszcze możliwe. / To wciąż jest możliwe. / To nadal możliwe. / To jeszcze możliwe.
+Pouvez-vous fermer la porte ? | Możecie zamknąć drzwi? / Czy możecie zamknąć drzwi? / Może pan zamknąć drzwi? / Może pani zamknąć drzwi? / Czy może pan zamknąć drzwi?
+
+## Les obligations
+= devoir au présent | muszę, musisz, musi, musimy, musicie, muszą
+règle | zasada / reguła
+devoirs | praca domowa / zadanie domowe / lekcje
+effort | wysiłek
+erreur | błąd
+examen | egzamin
+étudier | uczyć się / studiować
+attendre | czekać
+aider | pomagać / pomóc
+interdit | zabroniony / zakazany / zabronione
+nécessaire | konieczny / konieczne / potrzebny
+Je dois partir maintenant. | Muszę już iść. / Muszę teraz iść. / Muszę teraz wyjść. / Muszę już wyjść.
+Nous devons étudier ce soir. | Musimy uczyć się dziś wieczorem. / My musimy uczyć się dziś wieczorem. / Musimy się dziś wieczorem uczyć. / Musimy się uczyć dziś wieczorem. / Dziś wieczorem musimy się uczyć.
+Il est interdit de fumer ici. | Tu nie wolno palić. / Palenie jest tutaj zabronione. / Palenie jest tu zabronione. / Tutaj nie wolno palić.
+Tu dois faire un effort. | Musisz się postarać. / Ty musisz się postarać. / Musisz się wysilić. / Ty musisz się wysilić.
+Ce n'est pas nécessaire. | To nie jest konieczne. / To niekonieczne. / Nie trzeba.
+Ils doivent attendre le bus. | Oni muszą czekać na autobus. / Muszą czekać na autobus. / Oni muszą poczekać na autobus. / Muszą poczekać na autobus.
+
+## Conversations
+= parler au présent | mówię / rozmawiam, mówisz / rozmawiasz, mówi / rozmawia, mówimy / rozmawiamy, mówicie / rozmawiacie, mówią / rozmawiają
+voix | głos
+bavarder | gawędzić / rozmawiać / pogadać
+expliquer | wyjaśniać / wyjaśnić / tłumaczyć
+répéter | powtarzać / powtórzyć
+répondre | odpowiadać / odpowiedzieć
+demander | pytać / zapytać
+comprendre | rozumieć / zrozumieć
+lentement | powoli / wolno
+silence | cisza
+blague | żart / dowcip
+Parle plus lentement, s'il te plaît. | Mów wolniej, proszę. / Proszę, mów wolniej. / Mów trochę wolniej, proszę.
+Elle parle trois langues. | Ona mówi w trzech językach. / Mówi w trzech językach. / Ona mówi trzema językami. / Mówi trzema językami. / Ona zna trzy języki. / Zna trzy języki.
+De quoi parlez-vous ? | O czym mówicie? / O czym rozmawiacie? / O czym pan mówi? / O czym państwo rozmawiają?
+Ils parlent au téléphone. | Oni rozmawiają przez telefon. / Rozmawiają przez telefon. / Oni mówią przez telefon. / Mówią przez telefon.
+Peux-tu m'expliquer cette règle ? | Możesz mi wyjaśnić tę zasadę? / Czy możesz mi wyjaśnić tę zasadę? / Możesz mi wytłumaczyć tę zasadę? / Możesz mi wyjaśnić tę regułę?
+Il ne répond jamais à mes messages. | On nigdy nie odpowiada na moje wiadomości. / Nigdy nie odpowiada na moje wiadomości.
+
+## Bien manger
+= manger au présent | jem, jesz, je, jemy, jecie, jedzą
+repas | posiłek
+poulet | kurczak
+pâtes | makaron
+légume | warzywo
+haricots | fasola
+ail | czosnek
+miel | miód
+glace | lody / lód
+goût | smak
+recette | przepis
+Nous mangeons souvent du poulet. | Często jemy kurczaka. / My często jemy kurczaka. / Jemy często kurczaka.
+Elle ne mange pas assez. | Ona je za mało. / Je za mało. / Ona nie je wystarczająco dużo. / Nie je wystarczająco dużo. / Ona nie je dość. / Nie je dość.
+Tu manges trop vite. | Jesz za szybko. / Ty jesz za szybko. / Jesz zbyt szybko. / Ty jesz zbyt szybko.
+Ils mangent une glace au chocolat. | Oni jedzą lody czekoladowe. / Jedzą lody czekoladowe. / Oni jedzą czekoladowe lody. / Jedzą czekoladowe lody.
+C'est la recette de ma grand-mère. | To jest przepis mojej babci. / To przepis mojej babci.
+Mangez-vous des légumes ? | Jecie warzywa? / Czy jecie warzywa? / Je pan warzywa? / Czy je pani warzywa?
+
+## Allées et venues
+= venir au présent | przychodzę, przychodzisz, przychodzi, przychodzimy, przychodzicie, przychodzą
+partir | wyjeżdżać / wyjechać / odjechać / odejść
+arriver | przyjeżdżać / przyjechać / przybyć
+entrer | wchodzić / wejść
+sortir | wychodzić / wyjść
+rester | zostawać / zostać
+monter | wchodzić na górę / wejść na górę / iść na górę / wspinać się
+descendre | schodzić / zejść
+tomber | upadać / upaść / spadać / spaść
+visite | wizyta
+sortie | wyjście
+D'où venez-vous ? | Skąd jesteście? / Skąd pochodzicie? / Skąd pan jest? / Skąd pani jest? / Skąd państwo są?
+Il vient de partir. | On właśnie wyszedł. / Właśnie wyszedł. / On właśnie wyjechał. / Właśnie wyjechał.
+Viens-tu souvent ici ? | Często tu przychodzisz? / Czy często tu przychodzisz? / Przychodzisz tu często? / Często tutaj przychodzisz?
+Je reste à la maison. | Zostaję w domu.
+Où est la sortie ? | Gdzie jest wyjście?
+Nos voisins viennent souper. | Nasi sąsiedzi przychodzą na kolację.
+
+## Réfléchir
+= penser au présent | myślę, myślisz, myśli, myślimy, myślicie, myślą
+esprit | umysł
+raison | powód
+doute | wątpliwość
+décision | decyzja
+exemple | przykład
+opinion | opinia / zdanie
+imaginer | wyobrażać sobie / wyobrazić sobie
+décider | decydować / zdecydować
+sûr | pewny / pewien
+utile | przydatny / użyteczny / pożyteczny
+À quoi penses-tu ? | O czym myślisz?
+Nous pensons à toi. | Myślimy o tobie. / My myślimy o tobie.
+Je ne suis pas sûr. | Nie jestem pewny. / Nie jestem pewna. / Nie jestem pewien.
+C'est une décision difficile. | To jest trudna decyzja. / To trudna decyzja.
+Donne-moi un exemple. | Daj mi przykład. / Podaj mi przykład.
+Il pense que c'est facile. | On myśli, że to jest łatwe. / Myśli, że to jest łatwe. / On myśli, że to łatwe. / Myśli, że to łatwe. / On uważa, że to łatwe. / Uważa, że to łatwe.
+
+## Les relations
+= aimer au présent | kocham, kochasz, kocha, kochamy, kochacie, kochają
+couple | para
+mari | mąż
+épouse | żona
+cousin | kuzyn
+parents | rodzice
+baiser | pocałunek
+dispute | kłótnia
+pardonner | wybaczać / wybaczyć / przebaczyć
+détester | nienawidzić
+jaloux | zazdrosny
+Ils s'aiment beaucoup. | Oni bardzo się kochają. / Bardzo się kochają.
+Elle aime son mari. | Ona kocha swojego męża. / Kocha swojego męża. / Ona kocha męża. / Kocha męża.
+Mes parents habitent loin. | Moi rodzice mieszkają daleko.
+Pourquoi es-tu jaloux ? | Dlaczego jesteś zazdrosny? / Dlaczego jesteś zazdrosna? / Czemu jesteś zazdrosny? / Czemu jesteś zazdrosna?
+Je te pardonne. | Wybaczam ci. / Przebaczam ci.
+Nous aimons nos enfants. | Kochamy swoje dzieci. / My kochamy swoje dzieci. / Kochamy nasze dzieci. / My kochamy nasze dzieci.
+
+## Lire et s'informer
+= lire au présent | czytam, czytasz, czyta, czytamy, czytacie, czytają
+journal | gazeta
+nouvelles | wiadomości
+page | strona
+auteur | autor
+roman | powieść
+titre | tytuł
+lettre | list
+phrase | zdanie
+intéressant | interesujący / ciekawy
+fin | koniec
+Je lis le journal chaque matin. | Czytam gazetę każdego ranka. / Każdego ranka czytam gazetę. / Co rano czytam gazetę. / Codziennie rano czytam gazetę.
+Que lisez-vous ? | Co czytacie? / Co pan czyta? / Co pani czyta?
+Ce roman est très intéressant. | Ta powieść jest bardzo interesująca. / Ta powieść jest bardzo ciekawa.
+Il lit une histoire à sa fille. | On czyta córce bajkę. / Czyta córce bajkę. / On czyta swojej córce historię. / Czyta swojej córce historię. / On czyta córce historię. / Czyta córce historię. / On czyta swojej córce bajkę. / Czyta swojej córce bajkę.
+Je n'aime pas la fin du film. | Nie podoba mi się koniec filmu. / Nie podoba mi się zakończenie filmu. / Nie lubię zakończenia filmu.
+As-tu lu les nouvelles ? | Czytałeś wiadomości? / Czytałaś wiadomości? / Czy czytałeś wiadomości? / Czy czytałaś wiadomości?
+
+## Écrire et créer
+= écrire au présent | piszę, piszesz, pisze, piszemy, piszecie, piszą
+artiste | artysta
+peinture | obraz
+dessin | rysunek
+dessiner | rysować
+peindre | malować
+poème | wiersz
+crayon | ołówek
+cahier | zeszyt
+créer | tworzyć / stworzyć
+œuvre | dzieło
+Elle écrit un livre. | Ona pisze książkę. / Pisze książkę.
+Nous écrivons à nos amis. | Piszemy do przyjaciół. / My piszemy do przyjaciół. / Piszemy do naszych przyjaciół. / My piszemy do naszych przyjaciół. / Piszemy do swoich przyjaciół.
+Comment écris-tu ce mot ? | Jak piszesz to słowo? / Jak się pisze to słowo?
+Mon fils dessine très bien. | Mój syn rysuje bardzo dobrze. / Mój syn bardzo dobrze rysuje.
+Cette peinture est célèbre. | Ten obraz jest sławny. / Ten obraz jest słynny. / Ten obraz jest znany.
+J'ai besoin d'un crayon et de papier. | Potrzebuję ołówka i papieru.
+
+## Les sciences
+= savoir au présent | wiem, wiesz, wie, wiemy, wiecie, wiedzą
+science | nauka
+scientifique | naukowiec
+recherche | badania / badanie
+découvrir | odkrywać / odkryć
+expérience | eksperyment / doświadczenie
+planète | planeta
+espace | przestrzeń / kosmos
+énergie | energia
+résultat | wynik / rezultat
+preuve | dowód
+Je ne sais pas. | Nie wiem.
+Savez-vous où il est ? | Wiecie, gdzie on jest? / Czy wiecie, gdzie on jest? / Wie pan, gdzie on jest? / Czy wie pani, gdzie on jest?
+Elle sait tout. | Ona wie wszystko. / Wie wszystko.
+La Terre est une planète. | Ziemia jest planetą. / Ziemia to planeta.
+Les scientifiques cherchent une réponse. | Naukowcy szukają odpowiedzi.
+Nous savons la vérité. | Znamy prawdę. / My znamy prawdę.
+
+## La justice
+= dire au présent | mówię, mówisz, mówi, mówimy, mówicie, mówią
+loi | ustawa / prawo
+juge | sędzia
+avocat | adwokat / prawnik
+prison | więzienie
+crime | przestępstwo / zbrodnia
+témoin | świadek
+mensonge | kłamstwo
+coupable | winny
+innocent | niewinny
+droit | prawo
+Que dis-tu ? | Co mówisz?
+Ils disent la vérité. | Oni mówią prawdę. / Mówią prawdę.
+Le témoin dit qu'il est innocent. | Świadek mówi, że on jest niewinny. / Świadek mówi, że jest niewinny.
+La loi est la même pour tous. | Prawo jest takie samo dla wszystkich.
+J'ai besoin d'un avocat. | Potrzebuję adwokata. / Potrzebuję prawnika.
+Tu as le droit de dire non. | Masz prawo powiedzieć nie. / Ty masz prawo powiedzieć nie. / Masz prawo odmówić. / Ty masz prawo odmówić.
+
+## Autour du monde
+= connaître au présent | znam, znasz, zna, znamy, znacie, znają
+peuple | naród / lud
+culture | kultura
+tradition | tradycja
+capitale | stolica
+village | wieś / wioska
+désert | pustynia
+côte | wybrzeże
+nord | północ
+sud | południe
+célèbre | sławny / słynny / znany
+Connais-tu cette ville ? | Znasz to miasto? / Czy znasz to miasto?
+Nous ne connaissons personne ici. | Nikogo tu nie znamy. / My nikogo tu nie znamy. / Nikogo tutaj nie znamy. / Nie znamy tu nikogo. / Nie znamy tutaj nikogo.
+Quelle est la capitale de ce pays ? | Jaka jest stolica tego kraju? / Co jest stolicą tego kraju?
+Il connaît bien la culture italienne. | On dobrze zna włoską kulturę. / Dobrze zna włoską kulturę. / On zna dobrze włoską kulturę. / Zna dobrze włoską kulturę. / On dobrze zna kulturę włoską. / Dobrze zna kulturę włoską.
+Le village est au nord. | Wieś jest na północy. / Wioska jest na północy. / Wieś leży na północy.
+C'est une vieille tradition. | To jest stara tradycja. / To stara tradycja.
+
+## Prendre son temps
+= prendre au présent | biorę, bierzesz, bierze, bierzemy, bierzecie, biorą
+temps | czas
+moment | chwila / moment
+pause | przerwa
+horloge | zegar
+calendrier | kalendarz
+début | początek
+prêt | gotowy
+lent | powolny / wolny
+presque | prawie
+parfois | czasami / czasem
+Prends ton temps. | Nie spiesz się. / Nie śpiesz się.
+Nous prenons une pause. | Robimy przerwę. / My robimy przerwę. / Robimy sobie przerwę. / My robimy sobie przerwę.
+Es-tu prêt ? | Jesteś gotowy? / Jesteś gotowa? / Czy jesteś gotowy? / Czy jesteś gotowa?
+Il prend toujours le même chemin. | On zawsze idzie tą samą drogą. / Zawsze idzie tą samą drogą. / On zawsze wybiera tę samą drogę. / Zawsze wybiera tę samą drogę. / On zawsze jeździ tą samą drogą. / Zawsze jeździ tą samą drogą.
+Il est presque midi. | Jest prawie południe. / Jest prawie dwunasta.
+Je n'ai pas le temps aujourd'hui. | Nie mam dzisiaj czasu. / Nie mam dziś czasu. / Dzisiaj nie mam czasu. / Dziś nie mam czasu.
+
+## La mémoire
+= se souvenir au présent | pamiętam, pamiętasz, pamięta, pamiętamy, pamiętacie, pamiętają
+passé | przeszłość
+image | obraz / obrazek
+détail | szczegół / detal
+visage | twarz
+date | data
+liste | lista
+parfait | doskonały / idealny
+mauvais | zły
+clair | jasny
+exactement | dokładnie
+Te souviens-tu de moi ? | Pamiętasz mnie? / Czy mnie pamiętasz? / Czy pamiętasz mnie?
+Je ne me souviens pas de son nom. | Nie pamiętam jego imienia. / Nie pamiętam jej imienia. / Nie pamiętam jego nazwiska.
+J'ai une bonne mémoire. | Mam dobrą pamięć.
+Il se souvient de chaque détail. | On pamięta każdy szczegół. / Pamięta każdy szczegół. / On pamięta każdy detal. / Pamięta każdy detal.
+Fais une liste. | Zrób listę.
+C'est exactement ce que je veux. | To jest dokładnie to, czego chcę. / To dokładnie to, czego chcę. / Właśnie tego chcę.
+
+## Bien dormir
+= dormir au présent | śpię, śpisz, śpi, śpimy, śpicie, śpią
+sommeil | sen
+cauchemar | koszmar
+sieste | drzemka
+réveil | budzik
+se réveiller | budzić się / obudzić się
+se reposer | odpoczywać / odpocząć
+rêver | śnić / marzyć
+drap | prześcieradło
+profond | głęboki
+sombre | ciemny
+Dors-tu bien ? | Dobrze śpisz? / Czy dobrze śpisz? / Śpisz dobrze?
+Les enfants dorment encore. | Dzieci jeszcze śpią. / Dzieci wciąż śpią. / Dzieci nadal śpią.
+J'ai sommeil. | Chce mi się spać. / Jestem śpiący. / Jestem śpiąca.
+Nous dormons dans la même chambre. | Śpimy w tym samym pokoju. / My śpimy w tym samym pokoju. / Śpimy w tej samej sypialni. / My śpimy w tej samej sypialni.
+Il fait sombre dehors. | Na dworze jest ciemno. / Na zewnątrz jest ciemno. / Jest ciemno na dworze. / Jest ciemno na zewnątrz.
+Elle dort peu en été. | Ona mało śpi latem. / Mało śpi latem. / Ona latem mało śpi. / Latem mało śpi. / Ona śpi mało latem. / Śpi mało latem. / Ona mało śpi w lecie. / Mało śpi w lecie.
+
+## Souvenirs de voyage
+= voyager au passé composé | podróżowałem / podróżowałam, podróżowałeś / podróżowałaś, podróżował, podróżowaliśmy / podróżowałyśmy, podróżowaliście / podróżowałyście, podróżowali
+touriste | turysta
+carte postale | pocztówka
+paysage | krajobraz / pejzaż
+appareil photo | aparat / aparat fotograficzny
+guide touristique | przewodnik
+aventure | przygoda
+château | zamek
+sable | piasek
+visiter | zwiedzać / zwiedzić
+magnifique | wspaniały / przepiękny
+Nous avons voyagé tout l'été. | Podróżowaliśmy całe lato. / My podróżowaliśmy całe lato. / Podróżowałyśmy całe lato. / Podróżowaliśmy przez całe lato. / Całe lato podróżowaliśmy.
+As-tu visité le château ? | Zwiedziłeś zamek? / Zwiedziłaś zamek? / Czy zwiedziłeś zamek? / Czy zwiedziłaś zamek? / Zwiedzałeś zamek? / Zwiedzałaś zamek?
+Le paysage était magnifique. | Krajobraz był wspaniały. / Krajobraz był przepiękny.
+J'ai envoyé une carte postale. | Wysłałem pocztówkę. / Wysłałam pocztówkę.
+Ils ont voyagé en train. | Oni podróżowali pociągiem. / Podróżowali pociągiem. / One podróżowały pociągiem. / Podróżowały pociągiem.
+Il y avait beaucoup de touristes. | Było dużo turystów. / Było wielu turystów.
+
+## Un repas mémorable
+= manger au passé composé | zjadłem / zjadłam / jadłem / jadłam, zjadłeś / zjadłaś / jadłeś / jadłaś, zjadł / jadł, zjedliśmy / zjadłyśmy / jedliśmy / jadłyśmy, zjedliście / zjadłyście / jedliście / jadłyście, zjedli / jedli
+nappe | obrus
+bouteille | butelka
+crevette | krewetka
+champignon | grzyb
+fruit | owoc
+tarte | tarta / placek
+piquant | ostry / pikantny
+sucré | słodki
+salé | słony
+cru | surowy
+Qu'avez-vous mangé hier soir ? | Co jedliście wczoraj wieczorem? / Co zjedliście wczoraj wieczorem? / Co pan jadł wczoraj wieczorem? / Co pani jadła wczoraj wieczorem?
+Elle a tout mangé. | Ona zjadła wszystko. / Zjadła wszystko. / Ona wszystko zjadła. / Wszystko zjadła.
+La soupe était trop salée. | Zupa była za słona. / Zupa była zbyt słona.
+Nous avons bu une bonne bouteille. | Wypiliśmy dobrą butelkę. / My wypiliśmy dobrą butelkę. / Wypiłyśmy dobrą butelkę.
+Je n'ai jamais mangé de poisson cru. | Nigdy nie jadłem surowej ryby. / Nigdy nie jadłam surowej ryby.
+Ce plat est trop piquant pour moi. | To danie jest dla mnie za ostre. / To danie jest za ostre dla mnie. / To danie jest dla mnie zbyt ostre.
+
+## La fin de semaine dernière
+= aller au passé composé | poszedłem / poszłam, poszedłeś / poszłaś, poszedł, poszliśmy / poszłyśmy, poszliście / poszłyście, poszli
+fin de semaine | weekend
+cinéma | kino
+concert | koncert
+spectacle | przedstawienie / spektakl
+pique-nique | piknik
+promenade | spacer
+campagne | wieś
+ferme | gospodarstwo / farma
+amusant | zabawny
+ennuyeux | nudny
+Où es-tu allé samedi ? | Dokąd poszedłeś w sobotę? / Dokąd poszłaś w sobotę? / Gdzie poszedłeś w sobotę? / Gdzie poszłaś w sobotę? / Gdzie byłeś w sobotę? / Gdzie byłaś w sobotę?
+Nous sommes allés au cinéma. | Poszliśmy do kina. / My poszliśmy do kina. / Poszłyśmy do kina.
+Le concert était très long. | Koncert był bardzo długi.
+Elle est allée chez sa sœur. | Ona poszła do siostry. / Poszła do siostry. / Ona poszła do swojej siostry. / Poszła do swojej siostry. / Ona pojechała do siostry. / Pojechała do siostry.
+On s'est bien amusés. | Dobrze się bawiliśmy. / Dobrze się bawiłyśmy. / Świetnie się bawiliśmy. / Świetnie się bawiłyśmy.
+Ils sont allés à la campagne. | Oni pojechali na wieś. / Pojechali na wieś. / One pojechały na wieś. / Pojechały na wieś.
+
+## Faire des courses
+= acheter au passé composé | kupiłem / kupiłam, kupiłeś / kupiłaś, kupił, kupiliśmy / kupiłyśmy, kupiliście / kupiłyście, kupili
+client | klient
+vendeur | sprzedawca
+caisse | kasa
+reçu | paragon
+rabais | zniżka / rabat
+taille | rozmiar
+qualité | jakość
+panier | koszyk
+échanger | wymieniać / wymienić
+gratuit | darmowy / bezpłatny
+J'ai acheté un nouveau manteau. | Kupiłem nowy płaszcz. / Kupiłam nowy płaszcz.
+Qu'as-tu acheté ? | Co kupiłeś? / Co kupiłaś?
+Avez-vous une plus petite taille ? | Czy jest mniejszy rozmiar? / Czy ma pan mniejszy rozmiar? / Czy ma pani mniejszy rozmiar? / Czy macie mniejszy rozmiar?
+Nous avons payé en argent comptant. | Zapłaciliśmy gotówką. / My zapłaciliśmy gotówką. / Zapłaciłyśmy gotówką.
+Elle a perdu le reçu. | Ona zgubiła paragon. / Zgubiła paragon.
+C'était gratuit. | To było za darmo. / To było darmowe. / Było za darmo.
+
+## Ce que j'ai vu
+= voir au passé composé | widziałem / widziałam, widziałeś / widziałaś, widział, widzieliśmy / widziałyśmy, widzieliście / widziałyście, widzieli
+voir | widzieć / zobaczyć
+montrer | pokazywać / pokazać
+chercher | szukać
+trouver | znajdować / znaleźć
+ombre | cień
+lumière | światło
+fantôme | duch
+étrange | dziwny
+quelqu'un | ktoś
+personne | osoba
+As-tu vu mes clés ? | Widziałeś moje klucze? / Widziałaś moje klucze? / Czy widziałeś moje klucze? / Czy widziałaś moje klucze?
+Nous avons vu un ours dans la forêt. | Widzieliśmy niedźwiedzia w lesie. / My widzieliśmy niedźwiedzia w lesie. / Widziałyśmy niedźwiedzia w lesie. / Widzieliśmy w lesie niedźwiedzia. / Widziałyśmy w lesie niedźwiedzia.
+Je n'ai rien vu. | Nic nie widziałem. / Nic nie widziałam. / Niczego nie widziałem. / Niczego nie widziałam.
+Il a trouvé un chat. | On znalazł kota. / Znalazł kota.
+Quelqu'un est venu ce matin. | Ktoś przyszedł dziś rano. / Ktoś przyszedł dzisiaj rano. / Dziś rano ktoś przyszedł.
+Montre-moi la photo. | Pokaż mi zdjęcie. / Pokaż mi to zdjęcie.
+
+## Les études
+= apprendre au passé composé | nauczyłem się / nauczyłam się, nauczyłeś się / nauczyłaś się, nauczył się, nauczyliśmy się / nauczyłyśmy się, nauczyliście się / nauczyłyście się, nauczyli się
+université | uniwersytet
+cours | lekcja / zajęcia
+diplôme | dyplom
+note | ocena
+mathématiques | matematyka
+géographie | geografia
+enseigner | uczyć / nauczać
+compter | liczyć
+dictionnaire | słownik
+grammaire | gramatyka
+J'ai appris beaucoup de mots. | Nauczyłem się wielu słów. / Nauczyłam się wielu słów. / Nauczyłem się dużo słów. / Nauczyłam się dużo słów.
+Où avez-vous appris l'anglais ? | Gdzie nauczyliście się angielskiego? / Gdzie nauczył się pan angielskiego? / Gdzie nauczyła się pani angielskiego? / Gdzie się nauczyliście angielskiego?
+Elle a eu une bonne note. | Ona dostała dobrą ocenę. / Dostała dobrą ocenę.
+Il a étudié la musique. | On studiował muzykę. / Studiował muzykę.
+Nous avons fini nos devoirs. | Skończyliśmy pracę domową. / My skończyliśmy pracę domową. / Skończyłyśmy pracę domową. / Skończyliśmy zadanie domowe. / Skończyliśmy lekcje. / Odrobiliśmy lekcje. / Odrobiłyśmy lekcje.
+La grammaire n'est pas facile. | Gramatyka nie jest łatwa.
+
+## Petits malheurs
+= perdre au passé composé | zgubiłem / zgubiłam / straciłem / straciłam, zgubiłeś / zgubiłaś / straciłeś / straciłaś, zgubił / stracił, zgubiliśmy / zgubiłyśmy / straciliśmy / straciłyśmy, zgubiliście / zgubiłyście / straciliście / straciłyście, zgubili / stracili
+casser | łamać / złamać / stłuc / zepsuć
+brûler | palić / spalić
+pleurer | płakać
+crier | krzyczeć
+oubli | przeoczenie
+sang | krew
+blessure | rana
+vide | pusty
+plein | pełny
+mouillé | mokry
+Il a perdu son téléphone. | On zgubił telefon. / Zgubił telefon. / On zgubił swój telefon. / Zgubił swój telefon.
+J'ai cassé un verre. | Stłukłem szklankę. / Stłukłam szklankę. / Zbiłem szklankę. / Zbiłam szklankę.
+Nous avons manqué le train. | Spóźniliśmy się na pociąg. / My spóźniliśmy się na pociąg. / Spóźniłyśmy się na pociąg. / Uciekł nam pociąg.
+Pourquoi pleures-tu ? | Dlaczego płaczesz? / Czemu płaczesz?
+Le frigo est vide. | Lodówka jest pusta.
+Ils ont perdu le match. | Oni przegrali mecz. / Przegrali mecz. / One przegrały mecz. / Przegrały mecz.
+
+## Quand j'étais petit
+= être à l'imparfait | byłem / byłam, byłeś / byłaś, był, byliśmy / byłyśmy, byliście / byłyście, byli
+adolescent | nastolatek
+naissance | narodziny / urodzenie
+grandir | dorastać / rosnąć
+poupée | lalka
+conte | bajka / baśń
+roi | król
+reine | królowa
+sage | grzeczny
+paresseux | leniwy
+bruyant | głośny / hałaśliwy
+J'étais un enfant timide. | Byłem nieśmiałym dzieckiem. / Byłam nieśmiałym dzieckiem.
+Où étiez-vous hier ? | Gdzie byliście wczoraj? / Gdzie byłyście wczoraj? / Gdzie pan był wczoraj? / Gdzie pani była wczoraj?
+Notre école était très petite. | Nasza szkoła była bardzo mała.
+Ils étaient toujours ensemble. | Oni zawsze byli razem. / Zawsze byli razem. / One zawsze były razem. / Zawsze były razem. / Byli zawsze razem.
+Il était une fois un roi. | Był sobie król. / Był sobie kiedyś król. / Dawno, dawno temu był sobie król.
+Tu étais plus calme avant. | Kiedyś byłeś spokojniejszy. / Ty kiedyś byłeś spokojniejszy. / Kiedyś byłaś spokojniejsza. / Ty kiedyś byłaś spokojniejsza. / Wcześniej byłeś spokojniejszy. / Wcześniej byłaś spokojniejsza. / Byłeś kiedyś spokojniejszy.
+
+## Comme avant
+= avoir à l'imparfait | miałem / miałam, miałeś / miałaś, miał, mieliśmy / miałyśmy, mieliście / miałyście, mieli
+habitude | zwyczaj / nawyk
+époque | epoka
+guerre | wojna
+paix | pokój
+usine | fabryka
+radio | radio
+moderne | nowoczesny
+ancien | starożytny / dawny
+pauvre | biedny
+riche | bogaty
+Nous avions un petit jardin. | Mieliśmy mały ogród. / My mieliśmy mały ogród. / Miałyśmy mały ogród.
+Il avait les cheveux longs. | On miał długie włosy. / Miał długie włosy.
+J'avais peur du noir. | Bałem się ciemności. / Bałam się ciemności.
+Mes grands-parents avaient une ferme. | Moi dziadkowie mieli gospodarstwo. / Moi dziadkowie mieli farmę.
+La vie était plus simple. | Życie było prostsze.
+Tu avais raison. | Miałeś rację. / Ty miałeś rację. / Miałaś rację. / Ty miałaś rację.
+
+## Jeux d'enfants
+= jouer à l'imparfait | bawiłem się / bawiłam się, bawiłeś się / bawiłaś się, bawił się, bawiliśmy się / bawiłyśmy się, bawiliście się / bawiłyście się, bawili się
+jeu | gra / zabawa
+corde | lina / sznur
+sauter | skakać / skoczyć
+cacher | chować / ukrywać / schować
+attraper | łapać / złapać
+lancer | rzucać / rzucić
+gagnant | zwycięzca
+tour | kolej / tura
+dehors | na dworze / na zewnątrz
+dedans | w środku / wewnątrz
+Nous jouions dehors tous les jours. | Bawiliśmy się na dworze codziennie. / My bawiliśmy się na dworze codziennie. / Codziennie bawiliśmy się na dworze. / Codziennie bawiłyśmy się na dworze. / Bawiliśmy się codziennie na dworze. / Bawiliśmy się na dworze każdego dnia.
+C'est ton tour. | Twoja kolej. / To twoja kolej. / Teraz twoja kolej.
+Il jouait avec ses cousins. | On bawił się z kuzynami. / Bawił się z kuzynami. / On bawił się ze swoimi kuzynami. / Bawił się ze swoimi kuzynami.
+Lance-moi le ballon. | Rzuć mi piłkę. / Rzuć do mnie piłkę.
+Les chats dormaient dedans. | Koty spały w środku. / Koty spały wewnątrz.
+Qui est le gagnant ? | Kto jest zwycięzcą? / Kto wygrał?
+
+## Prochain voyage
+= voyager au futur | będę podróżować / będę podróżował / będę podróżowała, będziesz podróżować / będziesz podróżował / będziesz podróżowała, będzie podróżować / będzie podróżował, będziemy podróżować / będziemy podróżowali / będziemy podróżowały, będziecie podróżować / będziecie podróżowali / będziecie podróżowały, będą podróżować / będą podróżowali
+réserver | rezerwować / zarezerwować
+itinéraire | trasa / plan podróży
+sac à dos | plecak
+tente | namiot
+camping | kemping / pole namiotowe
+randonnée | wędrówka / wycieczka
+vague | fala
+visa | wiza
+étape | etap
+retour | powrót
+Un jour, je voyagerai en Italie. | Pewnego dnia pojadę do Włoch. / Kiedyś pojadę do Włoch. / Któregoś dnia pojadę do Włoch.
+Nous dormirons sous la tente. | Będziemy spać w namiocie. / My będziemy spać w namiocie. / Będziemy spali w namiocie. / My będziemy spali w namiocie. / Będziemy spały w namiocie. / My będziemy spały w namiocie.
+Quand partiras-tu ? | Kiedy wyjedziesz? / Kiedy wyjeżdżasz? / Kiedy pojedziesz?
+Ils voyageront pendant six mois. | Oni będą podróżować sześć miesięcy. / Będą podróżować sześć miesięcy. / Oni będą podróżować przez sześć miesięcy. / Będą podróżować przez sześć miesięcy. / Oni będą podróżowali przez sześć miesięcy. / Będą podróżowali przez sześć miesięcy.
+Il faut réserver l'hôtel. | Trzeba zarezerwować hotel. / Musimy zarezerwować hotel.
+Mon sac à dos est trop lourd. | Mój plecak jest za ciężki. / Mój plecak jest zbyt ciężki.
+
+## La carrière
+= travailler au futur | będę pracować / będę pracował / będę pracowała, będziesz pracować / będziesz pracował / będziesz pracowała, będzie pracować / będzie pracował, będziemy pracować / będziemy pracowali / będziemy pracowały, będziecie pracować / będziecie pracowali / będziecie pracowały, będą pracować / będą pracowali
+entreprise | firma / przedsiębiorstwo
+employé | pracownik
+salaire | pensja / wynagrodzenie
+contrat | umowa / kontrakt
+entrevue | rozmowa kwalifikacyjna / rozmowa o pracę
+succès | sukces
+ingénieur | inżynier
+infirmière | pielęgniarka
+retraite | emerytura
+chômage | bezrobocie
+Elle travaillera à l'hôpital. | Ona będzie pracować w szpitalu. / Będzie pracować w szpitalu. / Ona będzie pracowała w szpitalu. / Będzie pracowała w szpitalu.
+J'ai une entrevue lundi. | W poniedziałek mam rozmowę kwalifikacyjną. / Mam rozmowę kwalifikacyjną w poniedziałek. / W poniedziałek mam rozmowę o pracę. / Mam w poniedziałek rozmowę kwalifikacyjną.
+Nous travaillerons ensemble. | Będziemy pracować razem. / My będziemy pracować razem. / Będziemy razem pracować. / My będziemy razem pracować. / Będziemy pracowali razem. / My będziemy pracowali razem.
+Le salaire est trop bas. | Pensja jest za niska. / Pensja jest zbyt niska. / Wynagrodzenie jest za niskie.
+Il veut devenir ingénieur. | On chce zostać inżynierem. / Chce zostać inżynierem. / On chce być inżynierem. / Chce być inżynierem.
+Cette entreprise a cent employés. | Ta firma ma stu pracowników. / Ta firma zatrudnia stu pracowników.
+
+## Prévisions
+= être au futur | będę, będziesz, będzie, będziemy, będziecie, będą
+orage | burza
+éclair | błyskawica
+brouillard | mgła
+température | temperatura
+degré | stopień
+automne | jesień
+saison | pora roku
+humide | wilgotny
+sec | suchy
+arc-en-ciel | tęcza
+Il fera beau demain. | Jutro będzie ładna pogoda. / Jutro będzie ładnie. / Będzie jutro ładna pogoda. / Jutro będzie dobra pogoda.
+Je serai là à huit heures. | Będę tam o ósmej. / Będę o ósmej. / O ósmej tam będę.
+L'hiver sera long. | Zima będzie długa.
+Nous serons en vacances en juillet. | Będziemy na wakacjach w lipcu. / My będziemy na wakacjach w lipcu. / W lipcu będziemy na wakacjach. / My w lipcu będziemy na wakacjach. / W lipcu będziemy na urlopie. / My w lipcu będziemy na urlopie.
+Il y aura un orage ce soir. | Dziś wieczorem będzie burza. / Dzisiaj wieczorem będzie burza. / Wieczorem będzie burza.
+L'automne est ma saison préférée. | Jesień to moja ulubiona pora roku. / Jesień jest moją ulubioną porą roku.
+
+## La technologie
+= avoir au futur | będę mieć / będę miał / będę miała, będziesz mieć / będziesz miał / będziesz miała, będzie mieć / będzie miał, będziemy mieć / będziemy mieli / będziemy miały, będziecie mieć / będziecie mieli / będziecie miały, będą mieć / będą mieli
+machine | maszyna
+robot | robot
+clavier | klawiatura
+fichier | plik
+logiciel | oprogramowanie / program
+imprimer | drukować / wydrukować
+télécharger | pobierać / pobrać / ściągać
+allumer | włączać / włączyć
+éteindre | wyłączać / wyłączyć
+invention | wynalazek
+Bientôt, nous aurons un robot. | Wkrótce będziemy mieć robota. / Wkrótce będziemy mieli robota. / My wkrótce będziemy mieli robota. / Niedługo będziemy mieć robota.
+Éteins ton téléphone. | Wyłącz telefon. / Wyłącz swój telefon.
+Je n'arrive pas à ouvrir le fichier. | Nie mogę otworzyć pliku. / Nie mogę otworzyć tego pliku. / Nie udaje mi się otworzyć pliku.
+Il aura un nouvel ordinateur. | On będzie miał nowy komputer. / Będzie miał nowy komputer. / On będzie mieć nowy komputer. / Będzie mieć nowy komputer.
+Peux-tu imprimer cette page ? | Możesz wydrukować tę stronę? / Czy możesz wydrukować tę stronę?
+La machine fait un bruit étrange. | Maszyna wydaje dziwny dźwięk. / Maszyna robi dziwny hałas. / Maszyna wydaje dziwny odgłos.
+
+## Les rendez-vous
+= venir au futur | przyjdę, przyjdziesz, przyjdzie, przyjdziemy, przyjdziecie, przyjdą
+rendez-vous | spotkanie / wizyta
+invitation | zaproszenie
+accepter | akceptować / przyjąć / zaakceptować
+refuser | odmawiać / odmówić
+annuler | odwołać / odwoływać / anulować
+confirmer | potwierdzać / potwierdzić
+promettre | obiecywać / obiecać
+excuse | wymówka
+libre | wolny / dostępny
+ponctuel | punktualny
+Viendras-tu à la fête ? | Przyjdziesz na imprezę? / Czy przyjdziesz na imprezę? / Przyjdziesz na przyjęcie?
+Je viendrai avec plaisir. | Przyjdę z przyjemnością. / Chętnie przyjdę. / Z przyjemnością przyjdę.
+Nous devons annuler le rendez-vous. | Musimy odwołać spotkanie. / My musimy odwołać spotkanie. / Musimy odwołać wizytę. / My musimy odwołać wizytę.
+Es-tu libre vendredi soir ? | Jesteś wolny w piątek wieczorem? / Jesteś wolna w piątek wieczorem? / Czy jesteś wolny w piątek wieczorem? / Czy jesteś wolna w piątek wieczorem? / Masz czas w piątek wieczorem?
+Ils viendront plus tard. | Oni przyjdą później. / Przyjdą później. / One przyjdą później.
+Je te le promets. | Obiecuję ci to. / Obiecuję ci. / Obiecuję.
+
+## Les bonnes résolutions
+= faire au futur | zrobię, zrobisz, zrobi, zrobimy, zrobicie, zrobią
+arrêter | przestawać / przestać / zatrzymać
+améliorer | poprawiać / poprawić / ulepszać
+fumer | palić
+maigrir | chudnąć / schudnąć
+économiser | oszczędzać
+exercice | ćwiczenie
+objectif | cel
+sain | zdrowy
+poids | waga
+progrès | postęp
+Cette année, je ferai du sport. | W tym roku będę uprawiać sport. / W tym roku będę uprawiał sport. / W tym roku będę uprawiała sport.
+Il a arrêté de fumer. | On przestał palić. / Przestał palić. / On rzucił palenie. / Rzucił palenie.
+Nous ferons mieux la prochaine fois. | Następnym razem zrobimy to lepiej. / Zrobimy to lepiej następnym razem. / My zrobimy to lepiej następnym razem. / Następnym razem zrobimy lepiej.
+Tu as fait beaucoup de progrès. | Zrobiłeś duże postępy. / Ty zrobiłeś duże postępy. / Zrobiłaś duże postępy. / Ty zrobiłaś duże postępy. / Zrobiłeś wielkie postępy. / Ty zrobiłeś wielkie postępy.
+Que feras-tu après l'école ? | Co zrobisz po szkole? / Co będziesz robić po szkole? / Co będziesz robił po szkole? / Co będziesz robiła po szkole?
+Je veux économiser de l'argent. | Chcę oszczędzać pieniądze. / Chcę zaoszczędzić pieniądze.
+
+## Trouver un logement
+= vouloir au conditionnel | chciałbym / chciałabym, chciałbyś / chciałabyś, chciałby, chcielibyśmy / chciałybyśmy, chcielibyście / chciałybyście, chcieliby
+appartement | mieszkanie
+loyer | czynsz
+propriétaire | właściciel
+déménager | przeprowadzać się / przeprowadzić się
+meuble | mebel
+mur | ściana / mur
+toit | dach
+escalier | schody
+salon | salon
+confortable | wygodny
+Je voudrais un appartement plus grand. | Chciałbym większe mieszkanie. / Chciałabym większe mieszkanie. / Chciałbym mieć większe mieszkanie. / Chciałabym mieć większe mieszkanie.
+Combien coûte le loyer ? | Ile wynosi czynsz? / Ile kosztuje czynsz?
+Nous voudrions déménager bientôt. | Chcielibyśmy się wkrótce przeprowadzić. / My chcielibyśmy się wkrótce przeprowadzić. / Chciałybyśmy się wkrótce przeprowadzić. / Chcielibyśmy wkrótce się przeprowadzić. / Chcielibyśmy się niedługo przeprowadzić.
+Ce fauteuil est très confortable. | Ten fotel jest bardzo wygodny.
+Voudriez-vous visiter la maison ? | Chcieliby państwo obejrzeć dom? / Chciałby pan obejrzeć dom? / Chciałaby pani obejrzeć dom? / Chcielibyście obejrzeć dom? / Czy chcieliby państwo obejrzeć dom?
+Le salon donne sur le jardin. | Salon wychodzi na ogród.
+
+## Donner des conseils
+= devoir au conditionnel | powinienem / powinnam, powinieneś / powinnaś, powinien, powinniśmy / powinnyśmy, powinniście / powinnyście, powinni
+conseil | rada
+solution | rozwiązanie
+avantage | zaleta / korzyść
+risque | ryzyko
+éviter | unikać / uniknąć
+proposer | proponować / zaproponować
+prudent | ostrożny
+honnête | uczciwy / szczery
+inutile | bezużyteczny / niepotrzebny
+plutôt | raczej
+Tu devrais dormir plus. | Powinieneś więcej spać. / Ty powinieneś więcej spać. / Powinnaś więcej spać. / Ty powinnaś więcej spać. / Powinieneś spać więcej. / Powinnaś spać więcej.
+Nous devrions partir tôt. | Powinniśmy wyjechać wcześnie. / My powinniśmy wyjechać wcześnie. / Powinnyśmy wyjechać wcześnie. / Powinniśmy wcześnie wyjechać. / Powinniśmy wyjść wcześnie.
+Il devrait voir un médecin. | On powinien iść do lekarza. / Powinien iść do lekarza. / On powinien pójść do lekarza. / Powinien pójść do lekarza.
+C'est un bon conseil. | To jest dobra rada. / To dobra rada.
+Ne prends pas de risques. | Nie ryzykuj. / Nie podejmuj ryzyka.
+Il y a toujours une solution. | Zawsze jest rozwiązanie. / Zawsze jest jakieś rozwiązanie.
+
+## L'argent
+= pouvoir au conditionnel | mógłbym / mogłabym, mógłbyś / mogłabyś, mógłby, moglibyśmy / mogłybyśmy, moglibyście / mogłybyście, mogliby
+dette | dług
+prêt bancaire | pożyczka / kredyt
+impôt | podatek
+pièce de monnaie | moneta
+prêter | pożyczać / pożyczyć
+rendre | oddawać / oddać / zwrócić
+dépenser | wydawać / wydać
+gaspiller | marnować / zmarnować
+budget | budżet
+valeur | wartość
+Pourrais-tu me prêter dix dollars ? | Mógłbyś mi pożyczyć dziesięć dolarów? / Mogłabyś mi pożyczyć dziesięć dolarów? / Czy mógłbyś mi pożyczyć dziesięć dolarów? / Czy mogłabyś mi pożyczyć dziesięć dolarów?
+Nous dépensons trop. | Wydajemy za dużo. / My wydajemy za dużo. / Wydajemy zbyt dużo. / My wydajemy zbyt dużo. / Za dużo wydajemy. / My za dużo wydajemy.
+Je te rendrai l'argent demain. | Oddam ci pieniądze jutro. / Jutro oddam ci pieniądze.
+On pourrait acheter une voiture. | Moglibyśmy kupić samochód. / Mogłybyśmy kupić samochód. / Można by kupić samochód.
+Les impôts sont élevés. | Podatki są wysokie.
+Ne gaspille pas ton argent. | Nie marnuj pieniędzy. / Nie marnuj swoich pieniędzy.
+
+## Si seulement
+= être au conditionnel | byłbym / byłabym, byłbyś / byłabyś, byłby, bylibyśmy / byłybyśmy, bylibyście / byłybyście, byliby
+souhait | życzenie
+liberté | wolność
+bonheur | szczęście
+courage | odwaga
+destin | los / przeznaczenie
+magie | magia
+impossible | niemożliwy / niemożliwe
+réel | prawdziwy / rzeczywisty
+si | jeśli / jeżeli / gdyby
+sans | bez
+Ce serait parfait. | To byłoby idealne. / Byłoby idealnie. / To byłoby doskonałe. / To by było idealne.
+Sans toi, je serais perdu. | Bez ciebie byłbym zgubiony. / Bez ciebie byłabym zgubiona. / Byłbym zgubiony bez ciebie. / Byłabym zgubiona bez ciebie.
+Si j'étais riche, je voyagerais. | Gdybym był bogaty, podróżowałbym. / Gdybym była bogata, podróżowałabym.
+Rien n'est impossible. | Nic nie jest niemożliwe. / Nie ma rzeczy niemożliwych.
+Fais un souhait. | Pomyśl życzenie. / Pomyśl sobie życzenie.
+Nous serions plus heureux ici. | Bylibyśmy tu szczęśliwsi. / My bylibyśmy tu szczęśliwsi. / Byłybyśmy tu szczęśliwsze. / Tu bylibyśmy szczęśliwsi. / Bylibyśmy tutaj szczęśliwsi.
+
+## Protéger la planète
+= faire au conditionnel | zrobiłbym / zrobiłabym, zrobiłbyś / zrobiłabyś, zrobiłby, zrobilibyśmy / zrobiłybyśmy, zrobilibyście / zrobiłybyście, zrobiliby
+environnement | środowisko
+pollution | zanieczyszczenie
+climat | klimat
+déchets | odpady / śmieci
+recycler | recyklingować / przetwarzać
+protéger | chronić
+air | powietrze
+plante | roślina
+sauvage | dziki
+survivre | przetrwać / przeżyć
+Que ferais-tu à ma place ? | Co byś zrobił na moim miejscu? / Co byś zrobiła na moim miejscu? / Co zrobiłbyś na moim miejscu? / Co zrobiłabyś na moim miejscu?
+Il faut protéger la nature. | Trzeba chronić przyrodę. / Musimy chronić przyrodę. / Trzeba chronić naturę.
+Nous recyclons le papier et le verre. | Segregujemy papier i szkło. / My segregujemy papier i szkło. / Recyklingujemy papier i szkło. / My recyklingujemy papier i szkło. / Przetwarzamy papier i szkło. / My przetwarzamy papier i szkło.
+L'air est plus pur en montagne. | Powietrze jest czystsze w górach. / W górach powietrze jest czystsze.
+Je ferais tout pour elle. | Zrobiłbym dla niej wszystko. / Zrobiłabym dla niej wszystko. / Zrobiłbym wszystko dla niej. / Zrobiłabym wszystko dla niej.
+Les plantes ont besoin de lumière. | Rośliny potrzebują światła.
+
+## Le bricolage
+= mettre au présent | kładę, kładziesz, kładzie, kładziemy, kładziecie, kładą
+outil | narzędzie
+marteau | młotek
+clou | gwóźdź
+vis | śruba / wkręt
+échelle | drabina
+colle | klej
+bois | drewno
+métal | metal
+trou | dziura / otwór
+mesurer | mierzyć / zmierzyć
+Je mets le marteau sur la table. | Kładę młotek na stole. / Ja kładę młotek na stole. / Kładę młotek na stół. / Ja kładę młotek na stół.
+Il nous faut une échelle plus longue. | Potrzebujemy dłuższej drabiny.
+Où mets-tu les vis ? | Gdzie kładziesz śruby? / Gdzie kładziesz wkręty?
+Cette table est en bois. | Ten stół jest z drewna. / Ten stół jest drewniany.
+Mesure le mur avant de couper. | Zmierz ścianę, zanim utniesz. / Zmierz ścianę, zanim zaczniesz ciąć. / Zmierz ścianę przed cięciem.
+J'ai fait un trou dans le mur. | Zrobiłem dziurę w ścianie. / Ja zrobiłem dziurę w ścianie. / Zrobiłem otwór w ścianie. / Ja zrobiłem otwór w ścianie. / Zrobiłam dziurę w ścianie. / Ja zrobiłam dziurę w ścianie. / Zrobiłam otwór w ścianie. / Ja zrobiłam otwór w ścianie.
+
+## Les animaux sauvages
+= voir au présent | widzę, widzisz, widzi, widzimy, widzicie, widzą
+loup | wilk
+renard | lis
+lion | lew
+éléphant | słoń
+singe | małpa
+serpent | wąż
+tortue | żółw
+abeille | pszczoła
+papillon | motyl
+araignée | pająk
+Vois-tu le renard derrière l'arbre ? | Widzisz lisa za drzewem? / Czy widzisz lisa za drzewem?
+Les lions dorment presque toute la journée. | Lwy śpią prawie cały dzień. / Lwy śpią prawie przez cały dzień.
+Ma sœur a peur des araignées. | Moja siostra boi się pająków.
+Un éléphant n'oublie jamais. | Słoń nigdy nie zapomina.
+Nous voyons des singes dans les arbres. | Widzimy małpy na drzewach. / My widzimy małpy na drzewach.
+Les abeilles font du miel. | Pszczoły robią miód. / Pszczoły produkują miód.
+
+## Les cinq sens
+= entendre au présent | słyszę, słyszysz, słyszy, słyszymy, słyszycie, słyszą
+odeur | zapach
+son | dźwięk
+toucher | dotykać / dotknąć
+sentir une odeur | wąchać / powąchać
+goûter | próbować / spróbować / smakować
+doux | miękki / delikatny
+dur | twardy
+amer | gorzki
+lisse | gładki
+aveugle | niewidomy / ślepy
+J'entends un bruit étrange. | Słyszę dziwny hałas. / Ja słyszę dziwny hałas. / Słyszę dziwny dźwięk. / Ja słyszę dziwny dźwięk.
+Ces fleurs sentent très bon. | Te kwiaty bardzo ładnie pachną. / Te kwiaty pachną bardzo ładnie.
+Ne touche pas, c'est chaud ! | Nie dotykaj, to gorące! / Nie dotykaj, to jest gorące!
+Entends-tu la musique ? | Słyszysz muzykę? / Słyszysz tę muzykę? / Czy słyszysz muzykę? / Czy słyszysz tę muzykę?
+Ce café est trop amer. | Ta kawa jest za gorzka. / Ta kawa jest zbyt gorzka.
+Cette couverture est très douce. | Ten koc jest bardzo miękki.
+
+## Le jardinage
+= donner au présent | daję, dajesz, daje, dajemy, dajecie, dają
+graine | nasiono / ziarno
+herbe | trawa
+feuille | liść
+racine | korzeń
+pelle | łopata
+arroser | podlewać / podlać
+planter | sadzić / zasadzić
+creuser | kopać / wykopać
+mûr | dojrzały
+récolte | zbiory / plony / żniwa
+Je donne de l'eau aux plantes. | Daję roślinom wodę. / Ja daję roślinom wodę. / Daję wodę roślinom. / Ja daję wodę roślinom.
+N'oublie pas d'arroser les fleurs. | Nie zapomnij podlać kwiatów. / Nie zapomnij podlać kwiaty.
+Les tomates sont enfin mûres. | Pomidory są wreszcie dojrzałe. / Pomidory są nareszcie dojrzałe. / Pomidory są w końcu dojrzałe.
+Nous avons planté un arbre hier. | Zasadziliśmy wczoraj drzewo. / My zasadziliśmy wczoraj drzewo. / Posadziliśmy wczoraj drzewo. / My posadziliśmy wczoraj drzewo. / Zasadziłyśmy wczoraj drzewo. / My zasadziłyśmy wczoraj drzewo. / Wczoraj zasadziliśmy drzewo. / Wczoraj posadziliśmy drzewo. / Wczoraj zasadziłyśmy drzewo.
+Cet arbre donne beaucoup de fruits. | To drzewo daje dużo owoców.
+Les feuilles tombent en automne. | Liście spadają jesienią. / Jesienią spadają liście. / Jesienią liście spadają.
+
+## Sur la route
+= conduire au présent | prowadzę, prowadzisz, prowadzi, prowadzimy, prowadzicie, prowadzą
+conducteur | kierowca
+passager | pasażer
+métro | metro
+trottoir | chodnik
+feu de circulation | sygnalizacja świetlna / światła
+embouteillage | korek
+essence | benzyna
+permis de conduire | prawo jazdy
+vitesse | prędkość
+roue | koło
+Elle conduit trop vite. | Ona prowadzi za szybko. / Ona prowadzi zbyt szybko. / Prowadzi za szybko. / Prowadzi zbyt szybko. / Ona jeździ za szybko. / Ona jeździ zbyt szybko. / Jeździ za szybko. / Jeździ zbyt szybko.
+Nous sommes pris dans un embouteillage. | Stoimy w korku. / My stoimy w korku. / Utknęliśmy w korku. / My utknęliśmy w korku. / Utknęłyśmy w korku. / My utknęłyśmy w korku.
+Le feu est rouge, arrête-toi. | Światło jest czerwone, zatrzymaj się. / Jest czerwone światło, zatrzymaj się. / Jest czerwone, zatrzymaj się.
+Conduis-tu pour aller au travail ? | Jeździsz samochodem do pracy? / Czy jeździsz samochodem do pracy? / Jeździsz do pracy samochodem? / Czy jeździsz do pracy samochodem?
+Il n'y a plus d'essence. | Nie ma już benzyny. / Benzyna się skończyła.
+J'ai perdu mon permis de conduire. | Zgubiłem prawo jazdy. / Ja zgubiłem prawo jazdy. / Zgubiłem moje prawo jazdy. / Ja zgubiłem moje prawo jazdy. / Zgubiłem swoje prawo jazdy. / Ja zgubiłem swoje prawo jazdy. / Zgubiłam prawo jazdy. / Ja zgubiłam prawo jazdy. / Zgubiłam moje prawo jazdy. / Ja zgubiłam moje prawo jazdy. / Zgubiłam swoje prawo jazdy. / Ja zgubiłam swoje prawo jazdy.
+
+## Le caractère
+= devenir au présent | staję się, stajesz się, staje się, stajemy się, stajecie się, stają się
+généreux | hojny / szczodry
+égoïste | egoistyczny / samolubny
+têtu | uparty
+bavard | gadatliwy
+sérieux | poważny
+modeste | skromny
+poli | uprzejmy / grzeczny
+impoli | niegrzeczny / nieuprzejmy
+sensible | wrażliwy
+optimiste | optymistyczny
+Tu deviens aussi têtu que ton père. | Stajesz się tak uparty jak twój ojciec. / Ty stajesz się tak uparty jak twój ojciec. / Stajesz się tak uparty jak twój tata. / Ty stajesz się tak uparty jak twój tata. / Stajesz się tak uparta jak twój ojciec. / Ty stajesz się tak uparta jak twój ojciec. / Stajesz się tak uparta jak twój tata. / Ty stajesz się tak uparta jak twój tata. / Stajesz się tak samo uparty jak twój ojciec. / Ty stajesz się tak samo uparty jak twój ojciec. / Stajesz się tak samo uparty jak twój tata. / Ty stajesz się tak samo uparty jak twój tata. / Stajesz się tak samo uparta jak twój ojciec. / Ty stajesz się tak samo uparta jak twój ojciec. / Stajesz się tak samo uparta jak twój tata. / Ty stajesz się tak samo uparta jak twój tata.
+Mon oncle est très généreux. | Mój wujek jest bardzo hojny. / Mój wujek jest bardzo szczodry.
+Ne sois pas si égoïste. | Nie bądź taki egoistyczny. / Nie bądź taka egoistyczna. / Nie bądź taki samolubny. / Nie bądź taka samolubna.
+Elle est toujours polie. | Ona jest zawsze uprzejma. / Ona jest zawsze grzeczna. / Ona zawsze jest uprzejma. / Ona zawsze jest grzeczna. / Zawsze jest uprzejma. / Zawsze jest grzeczna.
+Avec l'âge, on devient plus sage. | Z wiekiem stajemy się mądrzejsi. / Z wiekiem człowiek staje się mądrzejszy.
+Mon voisin est bavard mais gentil. | Mój sąsiad jest gadatliwy, ale miły.
+
+## La mode
+= porter un vêtement au présent | noszę, nosisz, nosi, nosimy, nosicie, noszą
+ceinture | pasek
+cravate | krawat
+botte | kozak / but
+pyjama | piżama
+poche | kieszeń
+bouton | guzik
+laine | wełna
+coton | bawełna
+étroit | ciasny / wąski
+large | szeroki / luźny
+Il porte une cravate tous les jours. | On codziennie nosi krawat. / Codziennie nosi krawat. / On nosi krawat codziennie. / Nosi krawat codziennie.
+Ce pantalon est trop étroit. | Te spodnie są za ciasne. / Te spodnie są za wąskie. / Te spodnie są zbyt ciasne. / Te spodnie są zbyt wąskie.
+Qu'est-ce que tu portes ce soir ? | W co się ubierasz dziś wieczorem? / W co się ubierasz dzisiaj wieczorem? / Co zakładasz dziś wieczorem? / Co zakładasz dzisiaj wieczorem?
+Mes clés sont dans ma poche. | Moje klucze są w kieszeni. / Moje klucze są w mojej kieszeni.
+J'achète des chaussettes en laine. | Kupuję wełniane skarpetki. / Ja kupuję wełniane skarpetki. / Kupuję wełniane skarpety. / Ja kupuję wełniane skarpety. / Kupuję skarpetki z wełny. / Ja kupuję skarpetki z wełny. / Kupuję skarpety z wełny. / Ja kupuję skarpety z wełny.
+Nous portons des bottes en hiver. | Nosimy kozaki zimą. / My nosimy kozaki zimą. / Nosimy buty zimą. / My nosimy buty zimą. / Nosimy zimą kozaki. / My nosimy zimą kozaki. / Nosimy zimą buty. / My nosimy zimą buty. / Zimą nosimy kozaki. / Zimą nosimy buty.
+
+## La salle de bain
+= se laver au présent | myję się, myjesz się, myje się, myjemy się, myjecie się, myją się
+brosse à dents | szczoteczka do zębów / szczoteczka
+dentifrice | pasta do zębów
+peigne | grzebień
+shampoing | szampon
+rasoir | maszynka do golenia / golarka
+robinet | kran
+baignoire | wanna
+toilettes | toaleta / ubikacja
+parfum | perfumy
+se brosser les dents | myć zęby / umyć zęby
+Je me brosse les dents deux fois par jour. | Myję zęby dwa razy dziennie. / Ja myję zęby dwa razy dziennie. / Szczotkuję zęby dwa razy dziennie. / Ja szczotkuję zęby dwa razy dziennie.
+Le robinet est encore ouvert. | Kran jest jeszcze otwarty. / Kran jest jeszcze odkręcony. / Kran jest nadal otwarty. / Kran jest nadal odkręcony. / Kran jest wciąż otwarty. / Kran jest wciąż odkręcony.
+Lave-toi les mains avant de manger. | Umyj ręce przed jedzeniem.
+Il n'y a plus de shampoing. | Nie ma już szamponu. / Szampon się skończył.
+Excusez-moi, où sont les toilettes ? | Przepraszam, gdzie jest toaleta? / Przepraszam, gdzie jest ubikacja? / Przepraszam, gdzie są toalety?
+Elle se lave les cheveux le matin. | Ona myje włosy rano. / Myje włosy rano. / Ona rano myje włosy. / Rano myje włosy.
+
+## La politique
+= choisir au présent | wybieram, wybierasz, wybiera, wybieramy, wybieracie, wybierają
+président | prezydent
+gouvernement | rząd
+élection | wybory
+voter | głosować / zagłosować
+citoyen | obywatel
+manifestation | demonstracja / manifestacja
+grève | strajk
+ministre | minister
+débat | debata
+parti politique | partia polityczna / partia
+Nous votons dimanche prochain. | Głosujemy w przyszłą niedzielę. / My głosujemy w przyszłą niedzielę. / Głosujemy w następną niedzielę. / My głosujemy w następną niedzielę. / W przyszłą niedzielę głosujemy. / W następną niedzielę głosujemy.
+Les citoyens choisissent leur président. | Obywatele wybierają swojego prezydenta. / Obywatele wybierają prezydenta.
+Le gouvernement a changé. | Rząd się zmienił. / Zmienił się rząd.
+Les employés sont en grève. | Pracownicy strajkują. / Pracownicy są na strajku.
+Qui va gagner l'élection ? | Kto wygra wybory?
+Le débat commence à vingt heures. | Debata zaczyna się o dwudziestej. / Debata zaczyna się o ósmej wieczorem. / Debata rozpoczyna się o dwudziestej. / Debata rozpoczyna się o ósmej wieczorem.
+
+## Le corps en détail
+= se sentir au présent | czuję się, czujesz się, czuje się, czujemy się, czujecie się, czują się
+épaule | ramię / bark
+genou | kolano
+doigt | palec
+dos | plecy
+cou | szyja
+ventre | brzuch
+peau | skóra
+os | kość
+muscle | mięsień
+cerveau | mózg
+Je me sens beaucoup mieux. | Czuję się dużo lepiej. / Ja czuję się dużo lepiej. / Czuję się o wiele lepiej. / Ja czuję się o wiele lepiej. / Czuję się znacznie lepiej. / Ja czuję się znacznie lepiej.
+Il s'est cassé le doigt. | On złamał palec. / On złamał sobie palec. / Złamał palec. / Złamał sobie palec.
+J'ai mal à l'épaule droite. | Boli mnie prawe ramię. / Boli mnie prawy bark.
+Comment te sens-tu aujourd'hui ? | Jak się dzisiaj czujesz? / Jak się dziś czujesz? / Jak się czujesz dzisiaj? / Jak się czujesz dziś?
+Le cerveau n'est pas un muscle. | Mózg nie jest mięśniem. / Mózg to nie mięsień.
+Mon genou me fait mal quand je cours. | Boli mnie kolano, kiedy biegam. / Boli mnie kolano, gdy biegam. / Kolano mnie boli, kiedy biegam. / Kolano mnie boli, gdy biegam.
+
+## Rois et chevaliers
+= vivre à l'imparfait | żyłem / żyłam, żyłeś / żyłaś, żył, żyliśmy / żyłyśmy, żyliście / żyłyście, żyli
+chevalier | rycerz
+épée | miecz
+soldat | żołnierz
+bataille | bitwa
+empire | imperium / cesarstwo
+trésor | skarb
+statue | posąg / statua / pomnik
+ruine | ruina
+couronne | korona
+pierre | kamień
+Le roi vivait dans ce château. | Król żył w tym zamku. / Król mieszkał w tym zamku.
+Les chevaliers portaient une épée. | Rycerze nosili miecz. / Rycerze nosili miecze.
+Nous avons visité des ruines anciennes. | Zwiedziliśmy starożytne ruiny. / My zwiedziliśmy starożytne ruiny. / Zwiedziliśmy stare ruiny. / My zwiedziliśmy stare ruiny. / Zwiedziłyśmy starożytne ruiny. / My zwiedziłyśmy starożytne ruiny. / Zwiedziłyśmy stare ruiny. / My zwiedziłyśmy stare ruiny. / Zwiedzaliśmy starożytne ruiny. / My zwiedzaliśmy starożytne ruiny. / Zwiedzaliśmy stare ruiny. / My zwiedzaliśmy stare ruiny.
+Cette statue a mille ans. | Ten posąg ma tysiąc lat. / Ta statua ma tysiąc lat. / Ten pomnik ma tysiąc lat.
+Personne n'a trouvé le trésor. | Nikt nie znalazł skarbu.
+Ces soldats vivaient loin de leur famille. | Ci żołnierze żyli daleko od rodziny. / Ci żołnierze żyli daleko od swojej rodziny. / Ci żołnierze żyli daleko od swoich rodzin. / Ci żołnierze mieszkali daleko od rodziny. / Ci żołnierze mieszkali daleko od swojej rodziny. / Ci żołnierze mieszkali daleko od swoich rodzin.
+
+## Contes et légendes
+= croire à l'imparfait | wierzyłem / wierzyłam, wierzyłeś / wierzyłaś, wierzył, wierzyliśmy / wierzyłyśmy, wierzyliście / wierzyłyście, wierzyli
+dragon | smok
+sorcière | czarownica / wiedźma
+prince | książę
+princesse | księżniczka
+géant | olbrzym / gigant
+fée | wróżka
+monstre | potwór
+légende | legenda
+héros | bohater
+courageux | odważny / dzielny
+Enfant, je croyais aux fées. | Jako dziecko wierzyłem we wróżki. / Jako dziecko wierzyłam we wróżki.
+Il était une fois une princesse. | Dawno, dawno temu była sobie księżniczka. / Dawno, dawno temu żyła sobie księżniczka. / Dawno, dawno temu była księżniczka. / Dawno, dawno temu żyła księżniczka. / Była sobie raz księżniczka. / Żyła sobie raz księżniczka.
+Le dragon garde le trésor. | Smok pilnuje skarbu. / Smok strzeże skarbu.
+La sorcière habite dans la forêt. | Czarownica mieszka w lesie. / Wiedźma mieszka w lesie.
+Nous croyions à cette légende. | Wierzyliśmy w tę legendę. / My wierzyliśmy w tę legendę. / Wierzyłyśmy w tę legendę. / My wierzyłyśmy w tę legendę.
+Le héros n'avait peur de rien. | Bohater niczego się nie bał. / Bohater nie bał się niczego.
+
+## Une journée ratée
+= oublier au plus-que-parfait | zapomniałem / zapomniałam, zapomniałeś / zapomniałaś, zapomniał, zapomnieliśmy / zapomniałyśmy, zapomnieliście / zapomniałyście, zapomnieli
+panne | awaria
+pneu | opona
+coincé | zablokowany / uwięziony
+en retard | spóźniony
+glisser | poślizgnąć się / ślizgać się
+renverser | przewrócić / rozlać
+déchirer | rozerwać / podrzeć
+tache | plama
+malheureusement | niestety
+soudain | nagle
+J'avais oublié mon parapluie. | Zapomniałem parasola. / Ja zapomniałem parasola. / Zapomniałem mojego parasola. / Ja zapomniałem mojego parasola. / Zapomniałem swojego parasola. / Ja zapomniałem swojego parasola. / Zapomniałam parasola. / Ja zapomniałam parasola. / Zapomniałam mojego parasola. / Ja zapomniałam mojego parasola. / Zapomniałam swojego parasola. / Ja zapomniałam swojego parasola.
+La voiture est tombée en panne. | Samochód się zepsuł. / Zepsuł się samochód. / Auto się zepsuło.
+J'ai renversé du café sur ma chemise. | Wylałem kawę na koszulę. / Ja wylałem kawę na koszulę. / Wylałem kawę na moją koszulę. / Ja wylałem kawę na moją koszulę. / Wylałam kawę na koszulę. / Ja wylałam kawę na koszulę. / Wylałam kawę na moją koszulę. / Ja wylałam kawę na moją koszulę. / Rozlałem kawę na koszulę. / Ja rozlałem kawę na koszulę. / Rozlałem kawę na moją koszulę. / Ja rozlałem kawę na moją koszulę. / Rozlałam kawę na koszulę. / Ja rozlałam kawę na koszulę. / Rozlałam kawę na moją koszulę. / Ja rozlałam kawę na moją koszulę.
+Malheureusement, le train était déjà parti. | Niestety pociąg już odjechał.
+Elle avait oublié son mot de passe. | Ona zapomniała hasła. / Ona zapomniała swojego hasła. / Zapomniała hasła. / Zapomniała swojego hasła.
+Soudain, il a commencé à pleuvoir. | Nagle zaczęło padać. / Nagle zaczął padać deszcz.
+
+## L'enquête
+= partir au plus-que-parfait | wyszedłem / wyszłam, wyszedłeś / wyszłaś, wyszedł, wyszliśmy / wyszłyśmy, wyszliście / wyszłyście, wyszli
+enquête | śledztwo / dochodzenie
+détective | detektyw
+indice | wskazówka / poszlaka
+suspect | podejrzany
+empreinte | odcisk / odcisk palca
+mystère | tajemnica / zagadka
+disparaître | zniknąć / znikać
+suivre | śledzić / iść za
+avouer | przyznać się / przyznawać się
+victime | ofiara
+Le voleur était déjà parti. | Złodziej już wyszedł. / Złodziej już uciekł.
+Le détective cherche des indices. | Detektyw szuka wskazówek. / Detektyw szuka poszlak. / Detektyw szuka śladów.
+Le suspect n'a rien dit. | Podejrzany nic nie powiedział.
+Quelqu'un nous suit. | Ktoś nas śledzi. / Ktoś za nami idzie.
+À minuit, tous les invités étaient partis. | O północy wszyscy goście już wyszli. / O północy wszyscy goście wyszli.
+Ce mystère reste sans solution. | Ta tajemnica pozostaje nierozwiązana. / Ta tajemnica pozostaje bez rozwiązania. / Ta zagadka pozostaje nierozwiązana. / Ta zagadka pozostaje bez rozwiązania.
+
+## L'opération
+= dire au plus-que-parfait | powiedziałem / powiedziałam, powiedziałeś / powiedziałaś, powiedział, powiedzieliśmy / powiedziałyśmy, powiedzieliście / powiedziałyście, powiedzieli
+chirurgien | chirurg
+opération | operacja
+ambulance | karetka / ambulans
+ordonnance | recepta
+piqûre | zastrzyk
+pansement | opatrunek / plaster / bandaż
+grippe | grypa
+guérir | wyzdrowieć / zdrowieć / wyleczyć
+respirer | oddychać
+béquille | kula
+Le médecin avait dit de rester au lit. | Lekarz powiedział, żeby zostać w łóżku. / Lekarz kazał, żeby zostać w łóżku. / Lekarz kazał zostać w łóżku.
+L'opération a duré trois heures. | Operacja trwała trzy godziny.
+L'ambulance arrive dans cinq minutes. | Karetka przyjedzie za pięć minut. / Karetka będzie za pięć minut.
+Respirez lentement par le nez. | Proszę oddychać powoli przez nos. / Oddychajcie powoli przez nos. / Niech pan oddycha powoli przez nos. / Niech pani oddycha powoli przez nos.
+J'ai besoin d'une ordonnance. | Potrzebuję recepty. / Ja potrzebuję recepty.
+Il a la grippe depuis lundi. | On ma grypę od poniedziałku. / Ma grypę od poniedziałku.
+
+## Les liens familiaux
+= voir au plus-que-parfait | widziałem / widziałam, widziałeś / widziałaś, widział, widzieliśmy / widziałyśmy, widzieliście / widziałyście, widzieli
+neveu | siostrzeniec / bratanek
+beau-père | teść / ojczym
+belle-mère | teściowa / macocha
+jumeau | bliźniak
+ancêtre | przodek
+nièce | siostrzenica / bratanica
+héritage | spadek / dziedzictwo
+veuf | wdowiec
+adopter | adoptować / zaadoptować
+ressembler | przypominać / być podobnym
+Je n'avais jamais vu mon neveu. | Nigdy nie widziałem mojego siostrzeńca. / Ja nigdy nie widziałem mojego siostrzeńca. / Nigdy nie widziałem mojego bratanka. / Ja nigdy nie widziałem mojego bratanka. / Nigdy nie widziałem swojego siostrzeńca. / Ja nigdy nie widziałem swojego siostrzeńca. / Nigdy nie widziałem swojego bratanka. / Ja nigdy nie widziałem swojego bratanka. / Nigdy nie widziałam mojego siostrzeńca. / Ja nigdy nie widziałam mojego siostrzeńca. / Nigdy nie widziałam mojego bratanka. / Ja nigdy nie widziałam mojego bratanka. / Nigdy nie widziałam swojego siostrzeńca. / Ja nigdy nie widziałam swojego siostrzeńca. / Nigdy nie widziałam swojego bratanka. / Ja nigdy nie widziałam swojego bratanka.
+Ma nièce ressemble à sa grand-mère. | Moja siostrzenica jest podobna do swojej babci. / Moja siostrzenica jest podobna do babci. / Moja bratanica jest podobna do swojej babci. / Moja bratanica jest podobna do babci.
+Les jumeaux ont la même voix. | Bliźniacy mają taki sam głos. / Bliźniacy mają ten sam głos. / Bliźniaki mają taki sam głos. / Bliźniaki mają ten sam głos. / Bliźnięta mają taki sam głos. / Bliźnięta mają ten sam głos.
+Ils ont adopté un petit garçon. | Zaadoptowali małego chłopca. / Zaadoptowali chłopczyka. / Oni zaadoptowali małego chłopca. / Oni zaadoptowali chłopczyka. / Adoptowali małego chłopca. / Adoptowali chłopczyka.
+Mon beau-père cuisine très bien. | Mój teść bardzo dobrze gotuje. / Mój teść gotuje bardzo dobrze. / Mój ojczym bardzo dobrze gotuje. / Mój ojczym gotuje bardzo dobrze.
+Nous avions déjà vu cette photo. | Widzieliśmy już to zdjęcie. / My widzieliśmy już to zdjęcie. / Widziałyśmy już to zdjęcie. / My widziałyśmy już to zdjęcie. / Już widzieliśmy to zdjęcie. / My już widzieliśmy to zdjęcie. / Już widziałyśmy to zdjęcie. / My już widziałyśmy to zdjęcie.
+
+## Les regrets
+= faire au conditionnel passé | zrobiłbym / zrobiłabym, zrobiłbyś / zrobiłabyś, zrobiłby, zrobilibyśmy / zrobiłybyśmy, zrobilibyście / zrobiłybyście, zrobiliby
+regretter | żałować
+échec | porażka / klęska
+échouer | ponieść porażkę / nie udać się
+honte | wstyd
+déçu | rozczarowany / zawiedziony
+conséquence | konsekwencja / skutek
+occasion | okazja
+promesse | obietnica
+corriger | poprawić / poprawiać
+abandonner | poddać się / zrezygnować / porzucić
+À ta place, j'aurais fait la même chose. | Na twoim miejscu zrobiłbym to samo. / Na twoim miejscu zrobiłabym to samo.
+Je regrette ma décision. | Żałuję mojej decyzji. / Ja żałuję mojej decyzji. / Żałuję swojej decyzji. / Ja żałuję swojej decyzji.
+N'abandonne pas maintenant ! | Nie poddawaj się teraz! / Teraz się nie poddawaj!
+Elle est déçue du résultat. | Ona jest rozczarowana wynikiem. / Ona jest rozczarowana rezultatem. / Ona jest zawiedziona wynikiem. / Ona jest zawiedziona rezultatem. / Jest rozczarowana wynikiem. / Jest rozczarowana rezultatem. / Jest zawiedziona wynikiem. / Jest zawiedziona rezultatem.
+Qu'auriez-vous fait à notre place ? | Co byście zrobili na naszym miejscu? / Co byście zrobiły na naszym miejscu? / Co zrobilibyście na naszym miejscu? / Co zrobiłybyście na naszym miejscu? / Co by pan zrobił na naszym miejscu? / Co by pani zrobiła na naszym miejscu? / Co by państwo zrobili na naszym miejscu?
+Tu as tenu ta promesse. | Dotrzymałeś obietnicy. / Ty dotrzymałeś obietnicy. / Dotrzymałeś swojej obietnicy. / Ty dotrzymałeś swojej obietnicy. / Dotrzymałeś słowa. / Ty dotrzymałeś słowa. / Dotrzymałaś obietnicy. / Ty dotrzymałaś obietnicy. / Dotrzymałaś swojej obietnicy. / Ty dotrzymałaś swojej obietnicy. / Dotrzymałaś słowa. / Ty dotrzymałaś słowa.
+
+## Sur scène
+= chanter au conditionnel passé | zaśpiewałbym / zaśpiewałabym, zaśpiewałbyś / zaśpiewałabyś, zaśpiewałby, zaśpiewalibyśmy / zaśpiewałybyśmy, zaśpiewalibyście / zaśpiewałybyście, zaśpiewaliby
+scène | scena
+public | publiczność
+rôle | rola
+applaudir | klaskać / bić brawo
+danseur | tancerz
+orchestre | orkiestra
+rideau | kurtyna / zasłona
+talent | talent
+costume de scène | kostium sceniczny / kostium
+micro | mikrofon
+Le public applaudit longtemps. | Publiczność długo klaszcze. / Publiczność długo bije brawo. / Publiczność klaszcze długo.
+Elle joue le rôle principal. | Ona gra główną rolę. / Gra główną rolę.
+Le rideau se lève à huit heures. | Kurtyna podnosi się o ósmej. / Kurtyna idzie w górę o ósmej. / O ósmej podnosi się kurtyna.
+Ce danseur a beaucoup de talent. | Ten tancerz ma duży talent. / Ten tancerz ma wielki talent. / Ten tancerz ma dużo talentu.
+Sans micro, j'aurais chanté plus fort. | Bez mikrofonu zaśpiewałbym głośniej. / Bez mikrofonu zaśpiewałabym głośniej. / Bez mikrofonu śpiewałbym głośniej. / Bez mikrofonu śpiewałabym głośniej.
+L'orchestre répète depuis ce matin. | Orkiestra ćwiczy od rana. / Orkiestra ćwiczy od dzisiejszego ranka. / Orkiestra ma próbę od rana. / Orkiestra ma próbę od dzisiejszego ranka.
+
+## Le commerce
+= acheter au conditionnel passé | kupiłbym / kupiłabym, kupiłbyś / kupiłabyś, kupiłby, kupilibyśmy / kupiłybyśmy, kupilibyście / kupiłybyście, kupiliby
+commande | zamówienie
+livraison | dostawa
+facture | faktura / rachunek
+fournisseur | dostawca
+entrepôt | magazyn
+marque | marka
+bénéfice | zysk
+concurrent | konkurent
+investir | inwestować / zainwestować
+négocier | negocjować
+J'aurais acheté une autre marque. | Kupiłbym inną markę. / Ja kupiłbym inną markę. / Kupiłabym inną markę. / Ja kupiłabym inną markę.
+La livraison est gratuite. | Dostawa jest darmowa. / Dostawa jest bezpłatna. / Dostawa jest za darmo.
+Nous avons reçu votre commande. | Otrzymaliśmy państwa zamówienie. / My otrzymaliśmy państwa zamówienie. / Otrzymaliśmy wasze zamówienie. / My otrzymaliśmy wasze zamówienie. / Otrzymaliśmy pana zamówienie. / My otrzymaliśmy pana zamówienie. / Otrzymaliśmy pani zamówienie. / My otrzymaliśmy pani zamówienie. / Dostaliśmy państwa zamówienie. / My dostaliśmy państwa zamówienie. / Dostaliśmy wasze zamówienie. / My dostaliśmy wasze zamówienie. / Dostaliśmy pana zamówienie. / My dostaliśmy pana zamówienie. / Dostaliśmy pani zamówienie. / My dostaliśmy pani zamówienie.
+Le fournisseur a envoyé la facture. | Dostawca wysłał fakturę. / Dostawca wysłał rachunek. / Dostawca przysłał fakturę. / Dostawca przysłał rachunek.
+Aurais-tu acheté cette voiture ? | Kupiłbyś ten samochód? / Kupiłbyś to auto? / Kupiłabyś ten samochód? / Kupiłabyś to auto? / Czy kupiłbyś ten samochód? / Czy kupiłbyś to auto? / Czy kupiłabyś ten samochód? / Czy kupiłabyś to auto?
+Il faut toujours négocier le prix. | Zawsze trzeba negocjować cenę. / Trzeba zawsze negocjować cenę.
+
+## Les grandes questions
+= être au conditionnel passé | byłbym / byłabym, byłbyś / byłabyś, byłby, bylibyśmy / byłybyśmy, bylibyście / byłybyście, byliby
+vie | życie
+mort | śmierć
+âme | dusza
+réalité | rzeczywistość
+hasard | przypadek
+sagesse | mądrość
+égalité | równość
+justice | sprawiedliwość
+philosophie | filozofia
+exister | istnieć
+Sans musique, la vie aurait été triste. | Bez muzyki życie byłoby smutne.
+Je ne crois pas au hasard. | Nie wierzę w przypadek. / Ja nie wierzę w przypadek. / Nie wierzę w przypadki. / Ja nie wierzę w przypadki.
+Tout le monde cherche le bonheur. | Każdy szuka szczęścia. / Wszyscy szukają szczęścia.
+La justice devrait être la même pour tous. | Sprawiedliwość powinna być taka sama dla wszystkich. / Sprawiedliwość powinna być jednakowa dla wszystkich.
+Cela aurait été plus simple. | To byłoby prostsze. / To byłoby łatwiejsze. / Tak byłoby prościej.
+La vie est pleine de surprises. | Życie jest pełne niespodzianek.
+
+## Dans la cuisine
+= boire au présent | piję, pijesz, pije, pijemy, pijecie, piją
+casserole | garnek
+poêle à frire | patelnia
+four | piekarnik
+réfrigérateur | lodówka
+farine | mąka
+bol | miska
+glaçon | kostka lodu
+mélanger | mieszać / wymieszać
+bouillir | gotować się / wrzeć
+éplucher | obierać / obrać
+Je bois un verre d'eau avant le souper. | Piję szklankę wody przed kolacją. / Ja piję szklankę wody przed kolacją. / Wypijam szklankę wody przed kolacją. / Ja wypijam szklankę wody przed kolacją. / Przed kolacją piję szklankę wody. / Ja przed kolacją piję szklankę wody.
+Le gâteau est encore au four. | Ciasto jest jeszcze w piekarniku. / Ciasto jeszcze jest w piekarniku. / Ciasto jest nadal w piekarniku. / Ciasto nadal jest w piekarniku.
+Mélange la farine et les œufs. | Wymieszaj mąkę i jajka. / Wymieszaj mąkę z jajkami.
+L'eau bout déjà. | Woda już się gotuje. / Woda już wrze.
+Il n'y a rien dans le réfrigérateur. | W lodówce nic nie ma. / W lodówce nie ma nic. / Nic nie ma w lodówce. / Nie ma nic w lodówce.
+Tu bois trop de café. | Pijesz za dużo kawy. / Ty pijesz za dużo kawy. / Pijesz zbyt dużo kawy. / Ty pijesz zbyt dużo kawy.
+
+## À la poste
+= attendre au présent | czekam, czekasz, czeka, czekamy, czekacie, czekają
+timbre | znaczek
+enveloppe | koperta
+colis | paczka
+facteur | listonosz
+boîte aux lettres | skrzynka pocztowa / skrzynka na listy
+code postal | kod pocztowy
+file d'attente | kolejka
+guichet | okienko
+signature | podpis
+peser | ważyć / zważyć
+J'attends un colis important. | Czekam na ważną paczkę. / Ja czekam na ważną paczkę.
+Le facteur passe tous les matins. | Listonosz przychodzi codziennie rano. / Listonosz przychodzi każdego ranka. / Listonosz przychodzi co rano.
+Combien pèse ce colis ? | Ile waży ta paczka?
+Écrivez votre adresse sur l'enveloppe. | Proszę napisać adres na kopercie. / Proszę napisać swój adres na kopercie. / Napisz adres na kopercie. / Napisz swój adres na kopercie. / Napiszcie adres na kopercie. / Napiszcie swój adres na kopercie.
+Nous attendons depuis une heure. | Czekamy od godziny. / My czekamy od godziny. / Czekamy już godzinę. / My czekamy już godzinę. / Czekamy już od godziny. / My czekamy już od godziny.
+J'ai besoin de deux timbres pour le Canada. | Potrzebuję dwóch znaczków do Kanady. / Ja potrzebuję dwóch znaczków do Kanady.
+
+## Au verger et au potager
+= acheter au présent | kupuję, kupujesz, kupuje, kupujemy, kupujecie, kupują
+poire | gruszka
+pêche | brzoskwinia
+cerise | wiśnia / czereśnia
+ananas | ananas
+pastèque | arbuz
+noix | orzech włoski / orzech
+concombre | ogórek
+poivron | papryka
+chou | kapusta
+citrouille | dynia
+J'achète des légumes frais chaque samedi. | W każdą sobotę kupuję świeże warzywa. / Ja w każdą sobotę kupuję świeże warzywa. / Kupuję w każdą sobotę świeże warzywa. / Ja kupuję w każdą sobotę świeże warzywa. / Co sobotę kupuję świeże warzywa. / Ja co sobotę kupuję świeże warzywa.
+Les cerises sont chères cette année. | Wiśnie są w tym roku drogie. / Wiśnie są drogie w tym roku. / Czereśnie są w tym roku drogie. / Czereśnie są drogie w tym roku.
+Cette pastèque pèse cinq kilos. | Ten arbuz waży pięć kilogramów. / Ten arbuz waży pięć kilo.
+Achètes-tu parfois de l'ananas ? | Kupujesz czasem ananasa? / Kupujesz czasami ananasa? / Czy kupujesz czasem ananasa? / Czy kupujesz czasami ananasa?
+Ma grand-mère fait une soupe à la citrouille. | Moja babcia robi zupę z dyni. / Moja babcia robi zupę dyniową. / Moja babcia gotuje zupę z dyni. / Moja babcia gotuje zupę dyniową.
+Coupe le concombre en petits morceaux. | Pokrój ogórek na małe kawałki. / Pokrój ogórek na małe kawałeczki. / Potnij ogórek na małe kawałki. / Potnij ogórek na małe kawałeczki.
+
+## Les pièces de la maison
+= ouvrir au présent | otwieram, otwierasz, otwiera, otwieramy, otwieracie, otwierają
+couloir | korytarz
+grenier | strych
+sous-sol | piwnica
+plafond | sufit
+tapis | dywan
+étagère | półka
+tiroir | szuflada
+canapé | kanapa / sofa
+chauffage | ogrzewanie
+serrure | zamek
+J'ouvre la fenêtre quand il fait chaud. | Otwieram okno, kiedy jest gorąco. / Ja otwieram okno, kiedy jest gorąco. / Otwieram okno, kiedy jest ciepło. / Ja otwieram okno, kiedy jest ciepło. / Otwieram okno, gdy jest gorąco. / Ja otwieram okno, gdy jest gorąco. / Otwieram okno, gdy jest ciepło. / Ja otwieram okno, gdy jest ciepło.
+Le chat dort sur le canapé. | Kot śpi na kanapie. / Kot śpi na sofie.
+Le chauffage ne fonctionne plus. | Ogrzewanie już nie działa.
+Les vieux jouets sont au grenier. | Stare zabawki są na strychu.
+Pourquoi ouvres-tu ce tiroir ? | Dlaczego otwierasz tę szufladę? / Czemu otwierasz tę szufladę?
+La lampe est accrochée au plafond. | Lampa wisi na suficie. / Lampa wisi u sufitu. / Lampa wisi pod sufitem.
+
+## Les pays du monde
+= aller à l'imparfait | chodziłem / chodziłam / jeździłem / jeździłam, chodziłeś / chodziłaś / jeździłeś / jeździłaś, chodził / jeździł, chodziliśmy / chodziłyśmy / jeździliśmy / jeździłyśmy, chodziliście / chodziłyście / jeździliście / jeździłyście, chodzili / jeździli
+France | Francja
+Espagne | Hiszpania
+Allemagne | Niemcy
+Italie | Włochy
+Angleterre | Anglia
+Brésil | Brazylia
+États-Unis | Stany Zjednoczone / USA
+Mexique | Meksyk
+Chine | Chiny
+Japon | Japonia
+Nous allions en Italie chaque été. | Jeździliśmy do Włoch każdego lata. / My jeździliśmy do Włoch każdego lata. / Jeździliśmy do Włoch co lato. / My jeździliśmy do Włoch co lato. / Jeździliśmy do Włoch w każde lato. / My jeździliśmy do Włoch w każde lato. / Jeździłyśmy do Włoch każdego lata. / My jeździłyśmy do Włoch każdego lata. / Jeździłyśmy do Włoch co lato. / My jeździłyśmy do Włoch co lato. / Jeździłyśmy do Włoch w każde lato. / My jeździłyśmy do Włoch w każde lato. / Każdego lata jeździliśmy do Włoch. / My każdego lata jeździliśmy do Włoch. / Każdego lata jeździłyśmy do Włoch. / My każdego lata jeździłyśmy do Włoch.
+Le Japon est un pays magnifique. | Japonia to wspaniały kraj. / Japonia to piękny kraj. / Japonia jest wspaniałym krajem. / Japonia jest pięknym krajem.
+Il allait à l'école à pied. | Chodził do szkoły pieszo. / Chodził pieszo do szkoły. / Chodził na piechotę do szkoły. / Chodził do szkoły na piechotę. / On chodził do szkoły pieszo. / On chodził pieszo do szkoły. / On chodził na piechotę do szkoły. / On chodził do szkoły na piechotę.
+Mon cousin vit en Allemagne. | Mój kuzyn mieszka w Niemczech. / Mój kuzyn żyje w Niemczech.
+Le Brésil est plus grand que le Mexique. | Brazylia jest większa od Meksyku. / Brazylia jest większa niż Meksyk.
+As-tu déjà visité la Chine ? | Byłeś już w Chinach? / Byłeś kiedyś w Chinach? / Byłaś już w Chinach? / Byłaś kiedyś w Chinach? / Czy byłeś już w Chinach? / Czy byłeś kiedyś w Chinach? / Czy byłaś już w Chinach? / Czy byłaś kiedyś w Chinach?
+
+## Les métiers
+= travailler à l'imparfait | pracowałem / pracowałam, pracowałeś / pracowałaś, pracował, pracowaliśmy / pracowałyśmy, pracowaliście / pracowałyście, pracowali
+boulanger | piekarz
+boucher | rzeźnik
+coiffeur | fryzjer
+plombier | hydraulik
+électricien | elektryk
+menuisier | stolarz
+agriculteur | rolnik
+pilote | pilot
+cuisinier | kucharz
+journaliste | dziennikarz
+Mon grand-père travaillait à la ferme. | Mój dziadek pracował w gospodarstwie. / Mój dziadek pracował na farmie. / Mój dziadek pracował na gospodarstwie.
+Le boulanger se lève très tôt. | Piekarz wstaje bardzo wcześnie. / Piekarz bardzo wcześnie wstaje.
+Il faut appeler un plombier. | Trzeba wezwać hydraulika. / Trzeba zadzwonić po hydraulika. / Musimy wezwać hydraulika. / Musimy zadzwonić po hydraulika.
+Elle rêve de devenir pilote. | Ona marzy o tym, żeby zostać pilotem. / Ona marzy o tym, żeby zostać pilotką. / Ona marzy o zostaniu pilotem. / Ona marzy o zostaniu pilotką. / Marzy o tym, żeby zostać pilotem. / Marzy o tym, żeby zostać pilotką. / Marzy o zostaniu pilotem. / Marzy o zostaniu pilotką.
+Nous travaillions dans le même bureau. | Pracowaliśmy w tym samym biurze. / My pracowaliśmy w tym samym biurze. / Pracowałyśmy w tym samym biurze. / My pracowałyśmy w tym samym biurze.
+Mon coiffeur parle sans arrêt. | Mój fryzjer mówi bez przerwy. / Mój fryzjer gada bez przerwy. / Moja fryzjerka mówi bez przerwy. / Moja fryzjerka gada bez przerwy. / Mój fryzjer bez przerwy mówi. / Mój fryzjer bez przerwy gada. / Moja fryzjerka bez przerwy mówi. / Moja fryzjerka bez przerwy gada.
+
+## Les animaux marins
+= nager à l'imparfait | pływałem / pływałam, pływałeś / pływałaś, pływał, pływaliśmy / pływałyśmy, pływaliście / pływałyście, pływali
+requin | rekin
+baleine | wieloryb
+dauphin | delfin
+pieuvre | ośmiornica
+crabe | krab
+méduse | meduza
+homard | homar
+phoque | foka
+coquillage | muszla / muszelka
+océan | ocean
+Les dauphins nageaient près du bateau. | Delfiny pływały blisko statku. / Delfiny pływały blisko łodzi. / Delfiny pływały obok statku. / Delfiny pływały obok łodzi. / Delfiny pływały koło statku. / Delfiny pływały koło łodzi. / Delfiny pływały w pobliżu statku. / Delfiny pływały w pobliżu łodzi.
+La baleine est le plus gros animal du monde. | Wieloryb to największe zwierzę na świecie. / Wieloryb to największe zwierzę świata. / Wieloryb jest największym zwierzęciem na świecie. / Wieloryb jest największym zwierzęciem świata.
+Une pieuvre a trois cœurs. | Ośmiornica ma trzy serca.
+Les enfants ramassent des coquillages. | Dzieci zbierają muszle. / Dzieci zbierają muszelki.
+As-tu déjà vu un requin ? | Widziałeś już rekina? / Widziałeś kiedyś rekina? / Widziałeś kiedykolwiek rekina? / Widziałaś już rekina? / Widziałaś kiedyś rekina? / Widziałaś kiedykolwiek rekina? / Czy widziałeś już rekina? / Czy widziałeś kiedyś rekina? / Czy widziałeś kiedykolwiek rekina? / Czy widziałaś już rekina? / Czy widziałaś kiedyś rekina? / Czy widziałaś kiedykolwiek rekina?
+Je nageais mieux quand j'étais jeune. | Pływałem lepiej, kiedy byłem młody. / Ja pływałem lepiej, kiedy byłem młody. / Pływałem lepiej, gdy byłem młody. / Ja pływałem lepiej, gdy byłem młody. / Lepiej pływałem, kiedy byłem młody. / Ja lepiej pływałem, kiedy byłem młody. / Lepiej pływałem, gdy byłem młody. / Ja lepiej pływałem, gdy byłem młody. / Pływałam lepiej, kiedy byłam młoda. / Ja pływałam lepiej, kiedy byłam młoda. / Pływałam lepiej, gdy byłam młoda. / Ja pływałam lepiej, gdy byłam młoda. / Lepiej pływałam, kiedy byłam młoda. / Ja lepiej pływałam, kiedy byłam młoda. / Lepiej pływałam, gdy byłam młoda. / Ja lepiej pływałam, gdy byłam młoda.
+
+## Au stade
+= jouer au présent | gram / bawię się, grasz / bawisz się, gra / bawi się, gramy / bawimy się, gracie / bawicie się, grają / bawią się
+tennis | tenis
+basketball | koszykówka
+ski | narciarstwo
+patinage | łyżwiarstwo
+natation | pływanie
+boxe | boks
+médaille | medal
+arbitre | sędzia
+entraîneur | trener
+athlète | sportowiec / lekkoatleta
+Je joue au tennis deux fois par semaine. | Gram w tenisa dwa razy w tygodniu. / Ja gram w tenisa dwa razy w tygodniu. / Dwa razy w tygodniu gram w tenisa. / Ja dwa razy w tygodniu gram w tenisa.
+L'arbitre a fait une erreur. | Sędzia popełnił błąd. / Sędzia się pomylił.
+Elle a gagné une médaille d'or. | Zdobyła złoty medal. / Ona zdobyła złoty medal. / Wygrała złoty medal. / Ona wygrała złoty medal.
+Notre équipe a changé d'entraîneur. | Nasza drużyna zmieniła trenera. / Nasza drużyna ma nowego trenera.
+À quoi jouez-vous le dimanche ? | W co gracie w niedziele? / W co gracie w niedzielę?
+Le ski est un sport cher. | Narciarstwo to drogi sport. / Narty to drogi sport. / Narciarstwo jest drogim sportem.
+
+## Le barbecue
+= être en train de cuisiner | właśnie gotuję / gotuję, właśnie gotujesz / gotujesz, właśnie gotuje / gotuje, właśnie gotujemy / gotujemy, właśnie gotujecie / gotujecie, właśnie gotują / gotują
+saucisse | kiełbasa / kiełbaska
+hamburger | hamburger
+moutarde | musztarda
+sauce | sos
+épice | przyprawa
+maïs | kukurydza
+fumée | dym
+charbon | węgiel / węgiel drzewny
+allumette | zapałka
+grillé | grillowany / z grilla
+Mon père est en train de cuisiner dehors. | Mój tata właśnie gotuje na dworze. / Mój tata właśnie gotuje na zewnątrz. / Mój tata właśnie gotuje na podwórku. / Mój tata gotuje na dworze. / Mój tata gotuje na zewnątrz. / Mój tata gotuje na podwórku. / Mój ojciec właśnie gotuje na dworze. / Mój ojciec właśnie gotuje na zewnątrz. / Mój ojciec właśnie gotuje na podwórku. / Mój ojciec gotuje na dworze. / Mój ojciec gotuje na zewnątrz. / Mój ojciec gotuje na podwórku.
+Veux-tu de la moutarde sur ta saucisse ? | Chcesz musztardę do kiełbasy? / Chcesz musztardę do kiełbaski? / Chcesz musztardy do kiełbasy? / Chcesz musztardy do kiełbaski? / Chcesz trochę musztardy do kiełbasy? / Chcesz trochę musztardy do kiełbaski? / Czy chcesz musztardę do kiełbasy? / Czy chcesz musztardę do kiełbaski? / Czy chcesz musztardy do kiełbasy? / Czy chcesz musztardy do kiełbaski? / Czy chcesz trochę musztardy do kiełbasy? / Czy chcesz trochę musztardy do kiełbaski?
+Il y a trop de fumée ici. | Tu jest za dużo dymu. / Tu jest zbyt dużo dymu. / Jest tu za dużo dymu. / Jest tu zbyt dużo dymu. / Tutaj jest za dużo dymu. / Tutaj jest zbyt dużo dymu. / Jest tutaj za dużo dymu. / Jest tutaj zbyt dużo dymu.
+Cette sauce est vraiment piquante. | Ten sos jest naprawdę ostry. / Ten sos jest naprawdę pikantny.
+Nous préférons le poisson grillé. | Wolimy rybę z grilla. / My wolimy rybę z grilla. / Wolimy grillowaną rybę. / My wolimy grillowaną rybę.
+Qui a mangé le dernier hamburger ? | Kto zjadł ostatniego hamburgera?
+
+## L'arrivée du bébé
+= être en train de dormir | właśnie śpię / śpię, właśnie śpisz / śpisz, właśnie śpi / śpi, właśnie śpimy / śpimy, właśnie śpicie / śpicie, właśnie śpią / śpią
+enceinte | w ciąży / ciężarna
+biberon | butelka ze smoczkiem / butelka
+couche | pielucha / pieluszka
+poussette | wózek / wózek dziecięcy
+berceau | kołyska
+garderie | żłobek / przedszkole
+sourire | uśmiech
+nourrir | karmić / nakarmić
+bercer | kołysać
+petit-fils | wnuk
+Chut, le bébé est en train de dormir. | Cicho, dziecko śpi. / Cicho, dziecko właśnie śpi. / Cicho, niemowlę śpi. / Cicho, niemowlę właśnie śpi. / Ćśś, dziecko śpi. / Ćśś, dziecko właśnie śpi. / Ćśś, niemowlę śpi. / Ćśś, niemowlę właśnie śpi.
+Ma cousine est enceinte de six mois. | Moja kuzynka jest w szóstym miesiącu ciąży.
+Il faut changer sa couche. | Trzeba mu zmienić pieluchę. / Trzeba mu zmienić pieluszkę. / Trzeba jej zmienić pieluchę. / Trzeba jej zmienić pieluszkę. / Trzeba zmienić mu pieluchę. / Trzeba zmienić mu pieluszkę. / Trzeba zmienić jej pieluchę. / Trzeba zmienić jej pieluszkę.
+Son premier sourire était pour moi. | Jego pierwszy uśmiech był dla mnie. / Jej pierwszy uśmiech był dla mnie.
+La garderie ouvre à sept heures. | Żłobek otwiera się o siódmej. / Przedszkole otwiera się o siódmej.
+Elle a les yeux de sa mère. | Ma oczy po mamie. / Ma oczy po matce. / Ma oczy swojej mamy. / Ma oczy swojej matki. / Ona ma oczy po mamie. / Ona ma oczy po matce. / Ona ma oczy swojej mamy. / Ona ma oczy swojej matki.
+
+## La vie en ligne
+= être en train d'écrire | właśnie piszę / piszę, właśnie piszesz / piszesz, właśnie pisze / pisze, właśnie piszemy / piszemy, właśnie piszecie / piszecie, właśnie piszą / piszą
+réseau social | sieć społecznościowa / portal społecznościowy
+application | aplikacja
+compte | konto
+lien | link
+vidéo | filmik / film / wideo
+commentaire | komentarz
+partager | udostępniać / udostępnić
+effacer | usuwać / usunąć / kasować / skasować
+sauvegarder | zapisywać / zapisać
+virus | wirus
+Elle est en train d'écrire un commentaire. | Ona właśnie pisze komentarz. / Właśnie pisze komentarz. / Ona pisze komentarz. / Pisze komentarz.
+N'ouvre pas ce lien ! | Nie otwieraj tego linku! / Nie otwieraj tego linka!
+J'ai effacé la photo par erreur. | Usunąłem zdjęcie przez pomyłkę. / Ja usunąłem zdjęcie przez pomyłkę. / Usunąłem zdjęcie przez przypadek. / Ja usunąłem zdjęcie przez przypadek. / Usunęłam zdjęcie przez pomyłkę. / Ja usunęłam zdjęcie przez pomyłkę. / Usunęłam zdjęcie przez przypadek. / Ja usunęłam zdjęcie przez przypadek. / Skasowałem zdjęcie przez pomyłkę. / Ja skasowałem zdjęcie przez pomyłkę. / Skasowałem zdjęcie przez przypadek. / Ja skasowałem zdjęcie przez przypadek. / Skasowałam zdjęcie przez pomyłkę. / Ja skasowałam zdjęcie przez pomyłkę. / Skasowałam zdjęcie przez przypadek. / Ja skasowałam zdjęcie przez przypadek.
+As-tu sauvegardé ton travail ? | Zapisałeś swoją pracę? / Zapisałaś swoją pracę? / Czy zapisałeś swoją pracę? / Czy zapisałaś swoją pracę?
+Cette application est gratuite. | Ta aplikacja jest darmowa. / Ta aplikacja jest bezpłatna. / Ta aplikacja jest za darmo.
+Tout le monde a partagé cette vidéo. | Wszyscy udostępnili ten filmik. / Wszyscy udostępnili ten film.
+
+## Quand la nature se fâche
+= courir au passé composé | pobiegłem / pobiegłam / biegłem / biegłam, pobiegłeś / pobiegłaś / biegłeś / biegłaś, pobiegł / biegł, pobiegliśmy / pobiegłyśmy / biegliśmy / biegłyśmy, pobiegliście / pobiegłyście / biegliście / biegłyście, pobiegli / biegli
+tremblement de terre | trzęsienie ziemi
+inondation | powódź
+incendie | pożar
+ouragan | huragan
+volcan | wulkan
+sécheresse | susza
+secours | ratunek / pomoc
+abri | schronienie / schron
+détruire | niszczyć / zniszczyć
+sauver | ratować / uratować
+Nous avons couru vers la sortie. | Pobiegliśmy do wyjścia. / My pobiegliśmy do wyjścia. / Pobiegliśmy w stronę wyjścia. / My pobiegliśmy w stronę wyjścia. / Pobiegłyśmy do wyjścia. / My pobiegłyśmy do wyjścia. / Pobiegłyśmy w stronę wyjścia. / My pobiegłyśmy w stronę wyjścia. / Biegliśmy do wyjścia. / My biegliśmy do wyjścia. / Biegliśmy w stronę wyjścia. / My biegliśmy w stronę wyjścia. / Biegłyśmy do wyjścia. / My biegłyśmy do wyjścia. / Biegłyśmy w stronę wyjścia. / My biegłyśmy w stronę wyjścia.
+L'ouragan a détruit le toit. | Huragan zniszczył dach.
+Les pompiers ont sauvé tout le monde. | Strażacy uratowali wszystkich.
+Ce volcan est encore actif. | Ten wulkan jest nadal aktywny. / Ten wulkan jest nadal czynny. / Ten wulkan nadal jest aktywny. / Ten wulkan nadal jest czynny. / Ten wulkan jest wciąż aktywny. / Ten wulkan jest wciąż czynny. / Ten wulkan wciąż jest aktywny. / Ten wulkan wciąż jest czynny. / Ten wulkan jest jeszcze aktywny. / Ten wulkan jest jeszcze czynny.
+Il n'a pas plu depuis trois mois. | Nie padało od trzech miesięcy. / Nie pada od trzech miesięcy. / Od trzech miesięcy nie padało. / Od trzech miesięcy nie pada.
+As-tu senti le tremblement de terre ? | Poczułeś trzęsienie ziemi? / Poczułaś trzęsienie ziemi? / Czy poczułeś trzęsienie ziemi? / Czy poczułaś trzęsienie ziemi?
+
+## Donner un coup de main
+= aider au passé composé | pomogłem / pomogłam, pomogłeś / pomogłaś, pomógł, pomogliśmy / pomogłyśmy, pomogliście / pomogłyście, pomogli
+bénévole | wolontariusz / ochotnik
+association | stowarzyszenie / organizacja
+don | darowizna / dar
+sans-abri | bezdomny
+communauté | społeczność / wspólnota
+réfugié | uchodźca
+soutenir | wspierać / wesprzeć
+organiser | organizować / zorganizować
+distribuer | rozdawać / rozdać
+vêtements usagés | używane ubrania / używana odzież
+J'ai aidé ma voisine à déménager. | Pomogłem mojej sąsiadce w przeprowadzce. / Ja pomogłem mojej sąsiadce w przeprowadzce. / Pomogłem mojej sąsiadce się przeprowadzić. / Ja pomogłem mojej sąsiadce się przeprowadzić. / Pomogłem sąsiadce w przeprowadzce. / Ja pomogłem sąsiadce w przeprowadzce. / Pomogłem sąsiadce się przeprowadzić. / Ja pomogłem sąsiadce się przeprowadzić. / Pomogłem swojej sąsiadce w przeprowadzce. / Ja pomogłem swojej sąsiadce w przeprowadzce. / Pomogłem swojej sąsiadce się przeprowadzić. / Ja pomogłem swojej sąsiadce się przeprowadzić. / Pomogłam mojej sąsiadce w przeprowadzce. / Ja pomogłam mojej sąsiadce w przeprowadzce. / Pomogłam mojej sąsiadce się przeprowadzić. / Ja pomogłam mojej sąsiadce się przeprowadzić. / Pomogłam sąsiadce w przeprowadzce. / Ja pomogłam sąsiadce w przeprowadzce. / Pomogłam sąsiadce się przeprowadzić. / Ja pomogłam sąsiadce się przeprowadzić. / Pomogłam swojej sąsiadce w przeprowadzce. / Ja pomogłam swojej sąsiadce w przeprowadzce. / Pomogłam swojej sąsiadce się przeprowadzić. / Ja pomogłam swojej sąsiadce się przeprowadzić.
+Les bénévoles distribuent des repas chauds. | Wolontariusze rozdają ciepłe posiłki. / Wolontariusze rozdają gorące posiłki. / Ochotnicy rozdają ciepłe posiłki. / Ochotnicy rozdają gorące posiłki.
+Cette association a besoin de dons. | To stowarzyszenie potrzebuje darowizn. / To stowarzyszenie potrzebuje datków. / Ta organizacja potrzebuje darowizn. / Ta organizacja potrzebuje datków.
+Nous donnons nos vieux vêtements. | Oddajemy swoje stare ubrania. / My oddajemy swoje stare ubrania. / Oddajemy nasze stare ubrania. / My oddajemy nasze stare ubrania.
+Merci, tu m'as beaucoup aidé. | Dziękuję, bardzo mi pomogłeś. / Dziękuję, bardzo mi pomogłaś. / Dzięki, bardzo mi pomogłeś. / Dzięki, bardzo mi pomogłaś.
+Qui organise la fête du quartier ? | Kto organizuje święto dzielnicy? / Kto organizuje festyn dzielnicowy?
+
+## Les grandes émotions
+= comprendre au présent | rozumiem, rozumiesz, rozumie, rozumiemy, rozumiecie, rozumieją
+joie | radość
+tristesse | smutek
+colère | złość / gniew
+fierté | duma
+solitude | samotność
+nostalgie | nostalgia / tęsknota
+soulagé | pełen ulgi / czujący ulgę
+gêné | zakłopotany / zażenowany / skrępowany
+stressé | zestresowany
+ému | wzruszony
+Je comprends ta colère. | Rozumiem twoją złość. / Ja rozumiem twoją złość. / Rozumiem twój gniew. / Ja rozumiem twój gniew.
+Elle a pleuré de joie. | Płakała z radości. / Płakała ze szczęścia. / Ona płakała z radości. / Ona płakała ze szczęścia. / Popłakała się z radości. / Popłakała się ze szczęścia. / Rozpłakała się z radości. / Rozpłakała się ze szczęścia.
+Je suis soulagé, l'examen est fini. | Czuję ulgę, egzamin się skończył. / Ja czuję ulgę, egzamin się skończył. / Czuję ulgę, egzamin już się skończył. / Ja czuję ulgę, egzamin już się skończył. / Ulżyło mi, egzamin się skończył. / Ulżyło mi, egzamin już się skończył.
+Ils ne comprennent pas ma blague. | Nie rozumieją mojego żartu. / Nie rozumieją mojego dowcipu. / Oni nie rozumieją mojego żartu. / Oni nie rozumieją mojego dowcipu.
+Pourquoi es-tu si stressé ? | Dlaczego jesteś taki zestresowany? / Dlaczego jesteś taka zestresowana? / Dlaczego jesteś tak zestresowany? / Dlaczego jesteś tak zestresowana? / Czemu jesteś taki zestresowany? / Czemu jesteś taka zestresowana? / Czemu jesteś tak zestresowany? / Czemu jesteś tak zestresowana?
+Sa lettre m'a beaucoup ému. | Jego list bardzo mnie wzruszył. / Jej list bardzo mnie wzruszył.
+
+## L'art de discuter
+= répondre au présent | odpowiadam, odpowiadasz, odpowiada, odpowiadamy, odpowiadacie, odpowiadają
+conversation | rozmowa
+désaccord | różnica zdań / niezgoda / spór
+argument | argument
+point de vue | punkt widzenia
+malentendu | nieporozumienie
+respect | szacunek
+convaincre | przekonywać / przekonać
+interrompre | przerywać / przerwać
+critiquer | krytykować / skrytykować
+s'excuser | przepraszać / przeprosić
+Tu ne réponds jamais à mes questions. | Nigdy nie odpowiadasz na moje pytania. / Ty nigdy nie odpowiadasz na moje pytania.
+Ne m'interromps pas, s'il te plaît. | Nie przerywaj mi, proszę. / Proszę, nie przerywaj mi.
+C'était seulement un malentendu. | To było tylko nieporozumienie.
+Je respecte ton point de vue. | Szanuję twój punkt widzenia. / Ja szanuję twój punkt widzenia.
+Il a réussi à me convaincre. | Udało mu się mnie przekonać. / Zdołał mnie przekonać.
+Elle s'est excusée après la dispute. | Przeprosiła po kłótni. / Ona przeprosiła po kłótni.
+
+## Se faire beau
+= dire au conditionnel | powiedziałbym / powiedziałabym, powiedziałbyś / powiedziałabyś, powiedziałby, powiedzielibyśmy / powiedziałybyśmy, powiedzielibyście / powiedziałybyście, powiedzieliby
+barbe | broda
+moustache | wąsy / wąs
+frange | grzywka
+maquillage | makijaż
+ongle | paznokieć
+boucle d'oreille | kolczyk
+collier | naszyjnik
+bracelet | bransoletka
+élégant | elegancki
+se raser | golić się / ogolić się
+Je dirais que cette robe te va bien. | Powiedziałbym, że dobrze ci w tej sukience. / Ja powiedziałbym, że dobrze ci w tej sukience. / Powiedziałbym, że ta sukienka ci pasuje. / Ja powiedziałbym, że ta sukienka ci pasuje. / Powiedziałbym, że do twarzy ci w tej sukience. / Ja powiedziałbym, że do twarzy ci w tej sukience. / Powiedziałbym, że w tej sukience ci do twarzy. / Ja powiedziałbym, że w tej sukience ci do twarzy. / Powiedziałabym, że dobrze ci w tej sukience. / Ja powiedziałabym, że dobrze ci w tej sukience. / Powiedziałabym, że ta sukienka ci pasuje. / Ja powiedziałabym, że ta sukienka ci pasuje. / Powiedziałabym, że do twarzy ci w tej sukience. / Ja powiedziałabym, że do twarzy ci w tej sukience. / Powiedziałabym, że w tej sukience ci do twarzy. / Ja powiedziałabym, że w tej sukience ci do twarzy.
+Que dirais-tu d'une nouvelle coiffure ? | Co powiedziałbyś na nową fryzurę? / Co powiedziałabyś na nową fryzurę? / Co byś powiedział na nową fryzurę? / Co byś powiedziała na nową fryzurę?
+Il se rase tous les deux jours. | Goli się co dwa dni. / Goli się co drugi dzień. / On goli się co dwa dni. / On goli się co drugi dzień. / On się goli co dwa dni. / On się goli co drugi dzień.
+Tu as une feuille dans la barbe. | Masz liść w brodzie. / Ty masz liść w brodzie. / Masz liść na brodzie. / Ty masz liść na brodzie. / Masz listek w brodzie. / Ty masz listek w brodzie. / Masz listek na brodzie. / Ty masz listek na brodzie.
+Ce collier appartenait à ma grand-mère. | Ten naszyjnik należał do mojej babci.
+Vous êtes très élégante ce soir. | Jest pani bardzo elegancka dziś wieczorem. / Jest pani bardzo elegancka dzisiaj wieczorem. / Wygląda pani bardzo elegancko dziś wieczorem. / Wygląda pani bardzo elegancko dzisiaj wieczorem.
+
+## Les étoiles
+= aller au conditionnel | poszedłbym / poszłabym / pojechałbym / pojechałabym, poszedłbyś / poszłabyś / pojechałbyś / pojechałabyś, poszedłby / pojechałby, poszlibyśmy / poszłybyśmy / pojechalibyśmy / pojechałybyśmy, poszlibyście / poszłybyście / pojechalibyście / pojechałybyście, poszliby / pojechaliby
+univers | wszechświat
+galaxie | galaktyka
+fusée | rakieta
+astronaute | astronauta / kosmonauta
+télescope | teleskop
+satellite | satelita
+extraterrestre | kosmita / obcy
+gravité | grawitacja / ciążenie
+infini | nieskończony
+observer | obserwować / zaobserwować
+Irais-tu sur la Lune ? | Poleciałbyś na Księżyc? / Poleciałabyś na Księżyc? / Czy poleciałbyś na Księżyc? / Czy poleciałabyś na Księżyc?
+La fusée part dans dix secondes. | Rakieta startuje za dziesięć sekund. / Rakieta wystartuje za dziesięć sekund. / Rakieta odlatuje za dziesięć sekund.
+Nous observons les étoiles avec un télescope. | Obserwujemy gwiazdy przez teleskop. / My obserwujemy gwiazdy przez teleskop.
+Les extraterrestres existent-ils ? | Czy kosmici istnieją? / Czy istnieją kosmici? / Kosmici istnieją?
+Sans gravité, tout flotterait. | Bez grawitacji wszystko by się unosiło. / Bez grawitacji wszystko unosiłoby się.
+J'irais plus loin si je pouvais. | Poszedłbym dalej, gdybym mógł. / Ja poszedłbym dalej, gdybym mógł. / Pojechałbym dalej, gdybym mógł. / Ja pojechałbym dalej, gdybym mógł. / Poleciałbym dalej, gdybym mógł. / Ja poleciałbym dalej, gdybym mógł. / Poszłabym dalej, gdybym mogła. / Ja poszłabym dalej, gdybym mogła. / Pojechałabym dalej, gdybym mogła. / Ja pojechałabym dalej, gdybym mogła. / Poleciałabym dalej, gdybym mogła. / Ja poleciałabym dalej, gdybym mogła.
+
+## En mer
+= arriver au futur antérieur | dotrę, dotrzesz, dotrze, dotrzemy, dotrzecie, dotrą
+capitaine | kapitan
+équipage | załoga
+port | port
+ancre | kotwica
+voile | żagiel
+phare | latarnia morska
+tempête | sztorm / burza
+marée | przypływ / pływ
+naviguer | żeglować / nawigować
+gilet de sauvetage | kamizelka ratunkowa
+Demain à midi, nous serons arrivés. | Jutro w południe dotrzemy na miejsce. / Jutro w południe będziemy na miejscu. / Jutro w południe już będziemy na miejscu.
+La tempête a duré toute la nuit. | Sztorm trwał całą noc. / Sztorm trwał przez całą noc. / Burza trwała całą noc. / Burza trwała przez całą noc.
+Le capitaine connaît bien ce port. | Kapitan dobrze zna ten port. / Kapitan zna dobrze ten port.
+On voit le phare de très loin. | Latarnię morską widać z bardzo daleka. / Latarnię widać z bardzo daleka.
+Mettez vos gilets de sauvetage ! | Załóżcie kamizelki ratunkowe! / Włóżcie kamizelki ratunkowe! / Proszę założyć kamizelki ratunkowe!
+La marée monte vite. | Przypływ szybko nadchodzi. / Przypływ nadchodzi szybko. / Woda szybko się podnosi.
+
+## Le chantier
+= finir au futur antérieur | skończę, skończysz, skończy, skończymy, skończycie, skończą
+construire | budować / zbudować
+démolir | burzyć / zburzyć
+brique | cegła
+ciment | cement
+grue | dźwig / żuraw
+casque | kask
+architecte | architekt
+ouvrier | robotnik
+tunnel | tunel
+solide | solidny / mocny
+Ils auront fini le pont en juin. | Skończą most w czerwcu. / Skończą budowę mostu w czerwcu. / Skończą budować most w czerwcu. / Oni skończą most w czerwcu. / Oni skończą budowę mostu w czerwcu. / Oni skończą budować most w czerwcu. / W czerwcu skończą most. / W czerwcu skończą budowę mostu.
+Le casque est obligatoire ici. | Kask jest tu obowiązkowy. / Kask jest tutaj obowiązkowy. / Tu kask jest obowiązkowy. / Tutaj kask jest obowiązkowy.
+L'architecte a dessiné une maison ronde. | Architekt narysował okrągły dom. / Architekt zaprojektował okrągły dom.
+On construit une école près de chez nous. | Budują szkołę niedaleko nas. / Budują szkołę blisko nas. / Budują szkołę koło nas. / Budują szkołę niedaleko naszego domu. / Budują szkołę blisko naszego domu. / Buduje się szkołę niedaleko nas. / Buduje się szkołę blisko nas. / Buduje się szkołę koło nas. / Buduje się szkołę niedaleko naszego domu. / Buduje się szkołę blisko naszego domu.
+Ce mur n'est pas assez solide. | Ta ściana nie jest wystarczająco solidna. / Ta ściana nie jest wystarczająco mocna. / Ta ściana nie jest dość solidna. / Ta ściana nie jest dość mocna. / Ten mur nie jest wystarczająco solidny. / Ten mur nie jest wystarczająco mocny. / Ten mur nie jest dość solidny. / Ten mur nie jest dość mocny.
+Quand auras-tu fini les travaux ? | Kiedy skończysz prace? / Kiedy skończysz roboty? / Kiedy skończysz remont?
+
+## Les mots de liaison
+= faire à l'imparfait | robiłem / robiłam, robiłeś / robiłaś, robił, robiliśmy / robiłyśmy, robiliście / robiłyście, robili
+parce que | ponieważ / bo / dlatego że
+donc | więc / dlatego
+cependant | jednak
+malgré | mimo / pomimo
+pendant | podczas / w czasie
+d'abord | najpierw
+ensuite | potem / następnie
+enfin | wreszcie / w końcu / nareszcie
+sinon | inaczej / w przeciwnym razie
+surtout | zwłaszcza / przede wszystkim / szczególnie
+Je reste ici parce qu'il pleut. | Zostaję tu, bo pada. / Ja zostaję tu, bo pada. / Zostaję tu, bo pada deszcz. / Ja zostaję tu, bo pada deszcz. / Zostaję tu, ponieważ pada. / Ja zostaję tu, ponieważ pada. / Zostaję tu, ponieważ pada deszcz. / Ja zostaję tu, ponieważ pada deszcz. / Zostaję tu, dlatego że pada. / Ja zostaję tu, dlatego że pada. / Zostaję tu, dlatego że pada deszcz. / Ja zostaję tu, dlatego że pada deszcz. / Zostaję tutaj, bo pada. / Ja zostaję tutaj, bo pada. / Zostaję tutaj, bo pada deszcz. / Ja zostaję tutaj, bo pada deszcz. / Zostaję tutaj, ponieważ pada. / Ja zostaję tutaj, ponieważ pada. / Zostaję tutaj, ponieważ pada deszcz. / Ja zostaję tutaj, ponieważ pada deszcz. / Zostaję tutaj, dlatego że pada. / Ja zostaję tutaj, dlatego że pada. / Zostaję tutaj, dlatego że pada deszcz. / Ja zostaję tutaj, dlatego że pada deszcz.
+Que faisiez-vous pendant l'orage ? | Co robiliście podczas burzy? / Co robiliście w czasie burzy? / Co robiłyście podczas burzy? / Co robiłyście w czasie burzy?
+Nous sommes sortis malgré le froid. | Wyszliśmy mimo zimna. / My wyszliśmy mimo zimna. / Wyszliśmy mimo mrozu. / My wyszliśmy mimo mrozu. / Wyszliśmy pomimo zimna. / My wyszliśmy pomimo zimna. / Wyszliśmy pomimo mrozu. / My wyszliśmy pomimo mrozu. / Wyszłyśmy mimo zimna. / My wyszłyśmy mimo zimna. / Wyszłyśmy mimo mrozu. / My wyszłyśmy mimo mrozu. / Wyszłyśmy pomimo zimna. / My wyszłyśmy pomimo zimna. / Wyszłyśmy pomimo mrozu. / My wyszłyśmy pomimo mrozu.
+D'abord on mange, ensuite on discute. | Najpierw jemy, potem rozmawiamy. / Najpierw jemy, potem dyskutujemy. / Najpierw jemy, a potem rozmawiamy. / Najpierw jemy, a potem dyskutujemy.
+Dépêche-toi, sinon nous serons en retard. | Pospiesz się, inaczej się spóźnimy. / Pospiesz się, bo się spóźnimy. / Pośpiesz się, inaczej się spóźnimy. / Pośpiesz się, bo się spóźnimy.
+J'aime les langues, surtout celle-ci. | Lubię języki, zwłaszcza ten. / Ja lubię języki, zwłaszcza ten. / Lubię języki, szczególnie ten. / Ja lubię języki, szczególnie ten. / Kocham języki, zwłaszcza ten. / Ja kocham języki, zwłaszcza ten. / Kocham języki, szczególnie ten. / Ja kocham języki, szczególnie ten. / Uwielbiam języki, zwłaszcza ten. / Ja uwielbiam języki, zwłaszcza ten. / Uwielbiam języki, szczególnie ten. / Ja uwielbiam języki, szczególnie ten.

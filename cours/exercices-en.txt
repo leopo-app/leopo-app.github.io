@@ -1,0 +1,279 @@
+## Saluer
+es | ¿Cómo [estás/está/están], Ana? = How are you, Ana? | ¿Cómo está [usted/tú/ustedes], señora? = How are you, ma'am? | ¿Cómo están [ustedes/usted/tú]? = How are you both? | ¿Y [tú/usted/ustedes], Luis? = And you, Luis?
+fr | Comment [vas-tu/allez-tu/va-tu], Anna ? = How are you, Anna? | Comment [allez-vous/vas-vous/allons-vous], madame ? = How are you, ma'am? | Et [toi/vous/tu], Paul ? = And you, Paul? | D'où [venez-vous/viens-vous/venons-vous], monsieur ? = Where are you from, sir?
+de | Wie geht es [dir/Ihnen/euch], Anna? = How are you, Anna? | Wie geht es [Ihnen/dir/Sie], Frau Braun? = How are you, Mrs. Braun? | Und [du/Sie/ihr], Paul? = And you, Paul? | Woher kommen [Sie/du/ihr], Herr Braun? = Where are you from, Mr. Braun?
+it | Come [stai/sta/state], Anna? = How are you, Anna? | Come [sta/stai/stanno], signora? = How are you, ma'am? | E [tu/Lei/voi], Paolo? = And you, Paolo? | [Buongiorno/Ciao/Grazie], signore. = Good morning, sir.
+pt | Como [você/o senhor/vocês] está, Ana? = How are you, Ana? | Como vai [a senhora/o senhor/vocês], dona Maria? = How are you, Mrs. Maria? | Como [vocês/você/a senhora] estão? = How are you both? | E [você/o senhor/a senhora], Pedro? = And you, Pedro?
+
+## Se présenter
+es | [Ella/Él/Yo] es mi hermana. = She is my sister. | [Nosotros/Ellos/Ustedes] somos amigos. = We are friends. | [Yo/Él/Tú] soy de Quebec. = I am from Quebec. | [Él/Tú/Ellos] es mi profesor. = He is my teacher.
+fr | [Elle/Il/Je] est ma sœur. = She is my sister. | [Nous/Vous/Ils] sommes amis. = We are friends. | [Je/Il/Tu] viens du Québec. = I come from Quebec. | On [habite/habitons/habitent] ici. = We live here.
+de | [Sie/Er/Es] ist meine Schwester. = She is my sister. | [Wir/Ihr/Ich] sind Freunde. = We are friends. | [Ich/Er/Du] komme aus Quebec. = I come from Quebec. | [Er/Sie/Du] ist mein Lehrer. = He is my teacher.
+it | [Lei/Lui/Io] è mia sorella. = She is my sister. | [Noi/Voi/Tu] siamo amici. = We are friends. | [Io/Tu/Lui] vengo dal Quebec. = I come from Quebec. | [Lui/Lei/Tu] è mio fratello. = He is my brother.
+pt | [Ela/Ele/Eu] é minha irmã. = She is my sister. | [Nós/Eles/A gente] somos amigos. = We are friends. | A gente [mora/moramos/moram] aqui. = We live here. | [Ele/Ela/Eu] é meu irmão. = He is my brother.
+
+## La politesse
+es | ¿[Hablas/Hablo/Hablan] inglés? = Do you speak English? | ¿[Puedes/Puedo/Pueden] venir? = Can you come? | ¿[Tienes/Tengo/Tiene] una pregunta? = Do you have a question? | ¿[Quieres/Quiero/Quieren] agua? = Do you want water?
+fr | [Parles-tu/Tu parles-tu/Fais-tu parler] français ? = Do you speak French? | [Peux-tu/Peut-tu/Tu peux-tu] répéter ? = Can you repeat? | [As-tu/A-tu/Es-tu] une question ? = Do you have a question? | [Est-ce qu'elle/Est-ce que elle/Fait-elle] habite ici ? = Does she live here?
+de | [Sprichst du/Du sprichst/Sprechen du] Englisch? = Do you speak English? | [Kannst du/Du kannst/Können du] das wiederholen? = Can you repeat that? | [Hast du/Du hast/Habe du] eine Frage? = Do you have a question? | [Wohnt sie/Sie wohnt/Wohnst sie] hier? = Does she live here?
+it | [Parli/Parlo/Parlano] inglese? = Do you speak English? | [Puoi/Posso/Possono] venire? = Can you come? | [Hai/Ho/Hanno] una domanda? = Do you have a question? | [Vuoi/Voglio/Vogliono] dell'acqua? = Do you want some water?
+pt | [Você fala/Fala você/Você falo] inglês? = Do you speak English? | [Você pode/Pode você/Você posso] vir? = Can you come? | [Você tem/Tem você/Você tenho] uma pergunta? = Do you have a question? | [Ela mora/Mora ela/Ela moro] aqui? = Does she live here?
+
+## Au café
+es | Quiero [un/una/unas] té. = I want a tea. | Hay [una/un/unos] taza en la mesa. = There is a cup on the table. | Tengo [un/una/unas] libro. = I have a book. | Es [una/un/unos] casa grande. = It is a big house.
+fr | Je voudrais [un/une/des] café. = I would like a coffee. | C'est [une/un/des] tasse. = It is a cup. | J'ai [un/une/des] livre. = I have a book. | C'est [une/un/des] grande maison. = It is a big house.
+de | Ich möchte [einen/ein/eine] Kaffee. = I would like a coffee. | Das ist [eine/ein/einen] Tasse. = That is a cup. | Ich habe [ein/einen/eine] Buch. = I have a book. | Das ist [ein/eine/einen] Hund. = That is a dog.
+it | Vorrei [un/una/uno] caffè. = I would like a coffee. | È [una/un/uno] tazza. = It is a cup. | Lui è [uno/un/una] studente. = He is a student. | Mangio [un'arancia/una arancia/uno arancia]. = I am eating an orange.
+pt | Eu quero [um/uma/umas] chá. = I want a tea. | É [uma/um/uns] xícara. = It is a cup. | Eu tenho [um/uma/umas] livro. = I have a book. | É [uma/um/uns] casa grande. = It is a big house.
+
+## La famille
+es | [Mi/Mis/Tu] hermano es joven. = My brother is young. | [Mis/Mi/Tus] padres trabajan. = My parents work. | ¿Dónde está [tu/tus/mi] madre? = Where is your mother? | Ana vive con [sus/su/mis] hijos. = Ana lives with her children.
+fr | [Ma/Mon/Mes] sœur est jeune. = My sister is young. | [Mes/Mon/Ma] parents travaillent. = My parents work. | [Mon/Ma/Mes] amie s'appelle Anna. = My friend's name is Anna. | Voici Tom et [sa/son/ses] mère. = Here are Tom and his mother.
+de | [Meine/Mein/Meinen] Schwester ist jung. = My sister is young. | [Mein/Meine/Meinen] Vater arbeitet. = My father works. | Das ist Anna und das ist [ihr/sein/ihre] Bruder. = This is Anna and this is her brother. | Das ist Tom und das ist [seine/ihre/sein] Mutter. = This is Tom and this is his mother.
+it | [Mia/La mia/Mio] sorella è giovane. = My sister is young. | [I miei/Miei/Le mie] genitori lavorano. = My parents work. | [Mio/Il mio/Mia] padre lavora. = My father works. | [La mia/Mia/Il mio] casa è piccola. = My house is small.
+pt | [Minha/Meu/Minhas] irmã é jovem. = My sister is young. | [Meus/Meu/Minhas] pais trabalham. = My parents work. | A Ana e o irmão [dela/dele/deles]. = Ana and her brother. | O João e a mãe [dele/dela/delas]. = João and his mother.
+
+## Les nombres
+es | Tengo [veintidós/veinte dos/dos y veinte] años. = I am twenty-two years old. | Hay [treinta y dos/treintidós/treinta dos] sillas. = There are thirty-two chairs. | Tiene [veintiún/veintiuno/veintiuna] libros. = He has twenty-one books. | Son [cuarenta y cinco/cinco y cuarenta/cuarenta cinco] personas. = They are forty-five people.
+fr | J'ai [vingt-deux/deux-vingt/vingt et deux] ans. = I am twenty-two years old. | Ça coûte [soixante-dix/sept-dix/soixante et sept] dollars. = It costs seventy dollars. | Il a [quatre-vingts/huit-dix/quatre-dix] ans. = He is eighty years old. | Il y a [vingt et une/vingt et un/vingt-une] chaises. = There are twenty-one chairs.
+de | Ich bin [zweiundzwanzig/zwanzigzwei/zwanzigundzwei] Jahre alt. = I am twenty-two years old. | Er ist [vierundfünfzig/fünfundvierzig/fünfzigvier]. = He is fifty-four. | Es kostet [fünfunddreißig/dreiundfünfzig/dreißigfünf] Euro. = It costs thirty-five euros. | Hier sind [einundzwanzig/zwölf/zwanzigeins] Stühle. = Here are twenty-one chairs.
+it | Ho [ventidue/venti e due/dueventi] anni. = I am twenty-two years old. | Ci sono [ventotto/ventiotto/ottoventi] sedie. = There are twenty-eight chairs. | Mia madre ha [cinquantuno/cinquantauno/quindici] anni. = My mother is fifty-one years old. | Costa [trentacinque/cinquantatré/tredici] euro. = It costs thirty-five euros.
+pt | Tenho [vinte e dois/vinte dois/dois e vinte] anos. = I am twenty-two years old. | Há [duas/dois/dos] cadeiras. = There are two chairs. | Tenho [dois/duas/dos] carros. = I have two cars. | Custa [trinta e cinco/trinta cinco/cinco e trinta] reais. = It costs thirty-five reais.
+
+## Au restaurant
+es | Bebo [agua/de agua/un poco agua] con la comida. = I drink water with the meal. | Comemos [pan/de pan/una pan] con queso. = We eat bread with cheese. | ¿Quieres [sopa/de sopa/un sopa]? = Do you want some soup? | No como [pescado/de pescado/una pescado]. = I don't eat fish.
+fr | Je bois [de l'eau/du eau/de la eau]. = I drink water. | Nous mangeons [du/de la/des] pain avec du fromage. = We eat bread with cheese. | Je ne mange pas [de/du/le] poisson. = I don't eat fish. | Veux-tu [de la/du/des] soupe ? = Do you want some soup?
+de | Ich trinke gern [Wasser/von Wasser/ein Wasser von]. = I like to drink water. | Wir essen [Brot/von Brot/des Brot] mit Käse. = We eat bread with cheese. | Ich esse [keinen/nicht/keine] Fisch. = I don't eat fish. | Möchtest du [etwas/viele/eine] Suppe? = Would you like a little soup?
+it | Vorrei [dell'acqua/della acqua/di acqua]. = I would like some water. | Mangiamo [del/di/della] pane con formaggio. = We eat bread with cheese. | Non mangio [pesce/di pesce/dello pesce]. = I don't eat fish. | Vuoi [della/del/di] zuppa? = Do you want some soup?
+pt | Eu bebo [água/de água/um água] no almoço. = I drink water at lunch. | Nós comemos [pão/de pão/uma pão] com queijo. = We eat bread with cheese. | Você quer [sopa/de sopa/um sopa]? = Do you want some soup? | Eu não como [peixe/de peixe/uma peixe]. = I don't eat fish.
+
+## Dire ce qu'on aime
+es | Me [gusta/gustan/gusto] la música. = I like music. | Me [gustan/gusta/gusto] los perros. = I like dogs. | ¿[Te/Tú/Me] gusta el té? = Do you like tea? | No me [gusta/gustan/gusto] el frío. = I don't like the cold.
+fr | J'aime [la/de la/de] musique. = I like music. | J'aime [les/des/de] chiens. = I like dogs. | Il aime [lire/de lire/à lire]. = He likes to read. | Je n'aime pas [le/de/du] froid. = I don't like the cold.
+de | Ich [mag/gern/möge] Musik. = I like music. | Er liest [gern/mag/gut gern]. = He likes to read. | Ich koche [nicht gern/kein gern/nicht mag]. = I don't like to cook. | [Magst/Mag/Mögen] du Hunde? = Do you like dogs?
+it | Mi [piace/piacciono/piaccio] la musica. = I like music. | Mi [piacciono/piace/piaccio] i cani. = I like dogs. | [Ti/Tu/Mi] piace il tè? = Do you like tea? | Non mi [piace/piacciono/piaccio] il freddo. = I don't like the cold.
+pt | Eu gosto [de/a/com] música. = I like music. | Eu gosto [dos/de o/nos] seus cachorros. = I like your dogs. | Você [gosta de/gosta/gosto de] chá? = Do you like tea? | Ela gosta [da/de a/na] cidade. = She likes the city.
+
+## La maison
+es | [La/El/Los] puerta está abierta. = The door is open. | [Las/Los/La] ventanas son grandes. = The windows are big. | Voy [al/a el/a la] jardín. = I am going to the garden. | La llave [del/de el/de la] coche. = The key to the car.
+fr | [La/Le/Les] porte est ouverte. = The door is open. | [Les/Le/La] fenêtres sont grandes. = The windows are big. | [L'hôtel/Le hôtel/La hôtel] est petit. = The hotel is small. | [Le/La/Les] lit est confortable. = The bed is comfortable.
+de | [Die/Der/Das] Tür ist offen. = The door is open. | [Das/Der/Die] Haus ist alt. = The house is old. | [Der/Die/Das] Tisch ist neu. = The table is new. | [Die/Der/Das] Fenster sind groß. = The windows are big.
+it | [La/Il/Lo] porta è aperta. = The door is open. | [Le/Gli/I] finestre sono grandi. = The windows are big. | [Lo/Il/La] specchio è nuovo. = The mirror is new. | [I/Gli/Le] letti sono comodi. = The beds are comfortable.
+pt | [A/O/Os] porta está aberta. = The door is open. | [As/Os/A] janelas são grandes. = The windows are big. | Ele está [no/em o/na] jardim. = He is in the garden. | A chave [do/de o/da] carro. = The key to the car.
+
+## Les couleurs
+es | La casa es [blanca/blanco/blancas]. = The house is white. | Tengo dos gatos [negros/negro/negras]. = I have two black cats. | Las flores son [azules/azul/azulas]. = The flowers are blue. | Es un [coche rojo/rojo coche/coche roja]. = It is a red car.
+fr | La maison est [blanche/blanc/blanches]. = The house is white. | J'ai deux chats [noirs/noir/noires]. = I have two black cats. | C'est une [voiture rouge/rouge voiture/voiture rouges]. = It is a red car. | Les feuilles sont [vertes/verts/verte]. = The leaves are green.
+de | Das Haus ist [weiß/weißes/weiße]. = The house is white. | Das ist ein [schwarzer/schwarz/schwarze] Hund. = That is a black dog. | Das ist eine [rote/rot/roter] Blume. = That is a red flower. | Die Blumen sind [blau/blaue/blauen]. = The flowers are blue.
+it | La casa è [bianca/bianco/bianche]. = The house is white. | Ho due gatti [neri/nero/nere]. = I have two black cats. | Le foglie sono [verdi/verde/verdo]. = The leaves are green. | I fiori sono [blu/blui/bli]. = The flowers are blue.
+pt | A casa é [branca/branco/brancas]. = The house is white. | Tenho dois gatos [pretos/preto/pretas]. = I have two black cats. | As folhas são [verdes/verde/verdas]. = The leaves are green. | É um [carro vermelho/vermelho carro/carro vermelha]. = It is a red car.
+
+## Les animaux
+es | Tengo tres [perros/perro/perroes]. = I have three dogs. | Los [animales/animals/animal] duermen. = The animals are sleeping. | Veo dos [peces/pez/pezs]. = I see two fish. | Hay muchas [vacas/vaca/vacaes]. = There are a lot of cows.
+fr | J'ai trois [chiens/chien/chienes]. = I have three dogs. | Les [animaux/animals/animal] dorment. = The animals are sleeping. | Je vois deux [oiseaux/oiseau/oiseaus]. = I see two birds. | Les [chevaux/chevals/cheval] courent. = The horses are running.
+de | Ich habe drei [Hunde/Hund/Hunden]. = I have three dogs. | Die [Katzen/Katze/Katzes] schlafen. = The cats are sleeping. | Dort sind zwei [Vögel/Vögels/Vogeln]. = There are two birds over there. | Die [Pferde/Pferd/Pferds] laufen. = The horses are running.
+it | Ho tre [cani/cane/canes]. = I have three dogs. | Le [mucche/mucca/mucci] mangiano. = The cows are eating. | Vedo due [pesci/pesce/pesche]. = I see two fish. | I [cavalli/cavallo/cavalle] corrono. = The horses are running.
+pt | Tenho três [cachorros/cachorro/cachorres]. = I have three dogs. | Os [animais/animales/animal] dormem. = The animals are sleeping. | Vejo dois [leões/leãos/leão]. = I see two lions. | As [vacas/vaca/vacais] comem. = The cows are eating.
+
+## En ville
+es | [Hay/Están/Es] un parque cerca. = There is a park nearby. | El museo [está/hay/son] allí. = The museum is over there. | [Hay/Está/Son] tres hoteles. = There are three hotels. | Las tiendas [están/hay/está] cerradas. = The stores are closed.
+fr | [Il y a/Il est/Ils sont] trois hôtels. = There are three hotels. | Il y a [une/un/la] gare ici. = There is a train station here. | [Y a-t-il/Il y a-t/Est-il y a] une pharmacie ? = Is there a pharmacy? | Le musée [est/il y a/sont] là-bas. = The museum is over there.
+de | [Es gibt/Es ist/Es gebt] drei Hotels. = There are three hotels. | Es gibt [einen/ein/der] Bahnhof. = There is a train station. | [Gibt es/Es gibt/Ist es] hier eine Bank? = Is there a bank here? | Das Museum [ist/gibt/sind] dort. = The museum is over there.
+it | [C'è/Ci sono/È] un parco qui vicino. = There is a park nearby. | [Ci sono/C'è/Sono] tre alberghi. = There are three hotels. | Il museo [è/c'è/sono] lì. = The museum is over there. | [C'è/Ci sono/È] una farmacia? = Is there a pharmacy?
+pt | [Tem/Está/É] um parque aqui perto. = There is a park nearby. | [Há/Hão/São] três hotéis. = There are three hotels. | O museu [fica/tem/há] ali. = The museum is over there. | [Tem/Está/É] uma farmácia aqui? = Is there a pharmacy here?
+
+## Se déplacer
+es | Viajamos [en/con/a] tren. = We travel by train. | Voy al trabajo [a/en/de] pie. = I walk to work. | Ella va [en/con/a] coche. = She goes by car. | Llegan [en/a/de] avión. = They arrive by plane.
+fr | Nous voyageons [en/à/par le] train. = We travel by train. | Je vais au travail [à/en/par] pied. = I go to work on foot. | Elle y va [en/à/sur] voiture. = She goes there by car. | Il vient [à/dans/avec] vélo. = He comes by bike.
+de | Wir fahren [mit dem/mit der/in] Zug. = We go by train. | Ich gehe [zu/mit/am] Fuß zur Arbeit. = I go to work on foot. | Sie fährt [mit dem/mit der/mit das] Auto. = She goes by car. | Ich fahre [mit der/mit dem/mit die] Straßenbahn. = I go by tram.
+it | Viaggiamo [in/a/con] treno. = We travel by train. | Vado al lavoro [a/in/con] piedi. = I go to work on foot. | Lei va [in/a/di] macchina. = She goes by car. | Arrivano [in/a/di] aereo. = They arrive by plane.
+pt | Nós viajamos [de/em/a] trem. = We travel by train. | Eu vou ao trabalho [a/de/em] pé. = I go to work on foot. | Ela vai [de/a/com] carro. = She goes by car. | Eles chegam [de/a/com] avião. = They arrive by plane.
+
+## Le temps qui passe
+es | [Es/Son/Está] la una. = It is one o'clock. | [Son/Es/Están] las cinco. = It is five o'clock. | Son las cuatro y [media/medio/mitad]. = It is half past four. | Son las seis [menos/y/sin] diez. = It is ten to six.
+fr | Il est cinq [heures/heure/temps]. = It is five o'clock. | Il est [une heure/un heure/une heures]. = It is one o'clock. | Il est quatre heures et [demie/demi heure/moitié]. = It is half past four. | Il est six heures [moins/avant/sans] dix. = It is ten to six.
+de | Es ist fünf [Uhr/Stunden/Zeit]. = It is five o'clock. | Es ist halb [fünf/vier/sechs]. = It is half past four. | Es ist zehn [vor/nach/ohne] sechs. = It is ten to six. | [Es ist/Es sind/Es hat] früh. = It is early.
+it | [È/Sono/Sta] l'una. = It is one o'clock. | [Sono/È/Stanno] le cinque. = It is five o'clock. | Sono le quattro e [mezza/mezzi/metà]. = It is half past four. | Sono le sei [meno/e/senza] dieci. = It is ten to six.
+pt | [É/São/Está] uma hora. = It is one o'clock. | [São/É/Estão] cinco horas. = It is five o'clock. | São quatro e [meia/meio/metade]. = It is half past four. | São três [e/com/a] dez. = It is ten past three.
+
+## La semaine
+es | Tengo clase [el/en/los] lunes. = I have a class on Monday. | Descanso [los/en/las] domingos. = I rest on Sundays. | Viajo [el/en/los] viernes. = I am traveling on Friday. | Ella cocina [los/en/las] sábados. = She cooks on Saturdays.
+fr | Nous partons [vendredi/sur vendredi/en vendredi]. = We leave on Friday. | Je me repose [le/les/en] dimanche. = I rest on Sundays. | Elle cuisine toujours [le/au/sur] samedi. = She always cooks on Saturdays. | J'ai un cours [lundi/au lundi/sur lundi]. = I have a class on Monday.
+de | [Am/Im/Um] Montag habe ich Unterricht. = On Monday, I have a class. | Ich schlafe [sonntags/am sonntags/im Sonntag] lange. = I sleep late on Sundays. | Wir fahren [am/im/um] Freitag. = We leave on Friday. | Sie kocht [samstags/im Samstag/um Samstag]. = She cooks on Saturdays.
+it | Partiamo [venerdì/in venerdì/al venerdì]. = We leave on Friday. | Riposo sempre [la/il/in] domenica. = I always rest on Sundays. | Lei cucina sempre [il/la/in] sabato. = She always cooks on Saturdays. | Ho lezione [lunedì prossimo/in lunedì prossimo/la lunedì prossimo]. = I have a class next Monday.
+pt | Tenho aula [na/no/em a] segunda. = I have a class on Monday. | Eu descanso [aos/as/nas] domingos. = I rest on Sundays. | Nós viajamos [no/na/em o] sábado. = We are traveling on Saturday. | Ela cozinha [às/aos/os] sextas. = She cooks on Fridays.
+
+## La météo
+es | [Hace/Es/Está] calor hoy. = It is hot today. | [Hace/Es/Tiene] viento. = It is windy. | [Nieva/Hace nieva/Es nieve] en invierno. = It snows in winter. | [Hace/Está/Es] sol. = It is sunny.
+fr | [Il fait/Il est/Il a] chaud aujourd'hui. = It is hot today. | Il y a [du/le/un] soleil. = It is sunny. | En hiver, il [neige/fait neige/est neige]. = In winter, it snows. | [Il fait/Il est/Il a] beau. = The weather is nice.
+de | [Es ist/Es macht/Es hat] heute heiß. = It is very hot today. | [Es ist/Es macht/Es hat] windig. = It is windy. | Es [schneit/schneien/ist schneit] im Winter. = It snows in winter. | [Es ist/Es macht/Es hat] sonnig. = It is sunny.
+it | [Fa/Ha/Dà] caldo oggi. = It is hot today. | [C'è/Fa/È] vento. = It is windy. | D'inverno [nevica/fa nevica/è neve]. = In winter, it snows. | [C'è/Fa/È] il sole. = It is sunny.
+pt | [Está/É/Tem] muito quente hoje. = It is very hot today. | Está [nevando/neva/nevar] agora. = It is snowing now. | [Está/É/Tem] nublado. = It is cloudy. | No verão [faz/é/tem] calor. = In summer, it is hot.
+
+## Les vêtements
+es | La falda es [corta/corto/cortas]. = The skirt is short. | Compro zapatos [nuevos/nuevo/nuevas]. = I am buying new shoes. | Las camisas son [caras/caros/cara]. = The shirts are expensive. | Los pantalones son [verdes/verde/verdos]. = The pants are green.
+fr | La jupe est [courte/court/courtes]. = The skirt is short. | J'achète des chaussures [neuves/neufs/neuve]. = I am buying new shoes. | Les chemises sont [chères/chers/chère]. = The shirts are expensive. | C'est un [petit manteau/manteau petit/petite manteau]. = It is a small coat.
+de | Der Rock ist [kurz/kurzer/kurze]. = The skirt is short. | Ich kaufe [neue/neu/neuer] Schuhe. = I am buying new shoes. | Die Hemden sind [teuer/teure/teuren]. = The shirts are expensive. | Das ist ein [neuer/neu/neue] Mantel. = That is a new coat.
+it | La gonna è [corta/corto/corte]. = The skirt is short. | Compro scarpe [nuove/nuovi/nuova]. = I am buying new shoes. | Le camicie sono [care/cari/cara]. = The shirts are expensive. | I pantaloni sono [verdi/verde/verdo]. = The pants are green.
+pt | A saia é [curta/curto/curtas]. = The skirt is short. | Compro sapatos [novos/novo/novas]. = I am buying new shoes. | As camisas são [caras/caros/cara]. = The shirts are expensive. | Os vestidos são [verdes/verde/verdos]. = The dresses are green.
+
+## Le corps
+es | Me [duele/duelen/duelo] la espalda. = My back hurts. | Me [duelen/duele/duelo] los ojos. = My eyes hurt. | ¿Te duele [la/las/el] mano? = Does your hand hurt? | A Tom le [duelen/duele/duelo] las piernas. = Tom's legs hurt.
+fr | J'ai mal [au/à le/à la] dos. = My back hurts. | Elle a mal [aux/à les/au] yeux. = Her eyes hurt. | As-tu mal [à la/au/à ta] main ? = Does your hand hurt? | Il [a/est/fait] mal à la tête. = He has a headache.
+de | Mein Rücken [tut weh/tun weh/tue weh]. = My back hurts. | Meine Augen [tun weh/tut weh/tust weh]. = My eyes hurt. | Er hat [Kopfschmerzen/Kopf weh tun/Schmerzkopf]. = He has a headache. | Tut [deine/dein/deinen] Hand weh? = Does your hand hurt?
+it | Mi [fa/fanno/faccio] male la schiena. = My back hurts. | Mi [fanno/fa/faccio] male gli occhi. = My eyes hurt. | Ti [fa/fanno/fai] male la mano? = Does your hand hurt? | Ha [mal di/male/mal la] testa. = He has a headache.
+pt | Estou [com/de/em] dor nas costas. = My back hurts. | Minha perna está [doendo/dói/doer]. = My leg hurts. | Ele está [com/de/tem] dor de cabeça. = He has a headache. | Meus olhos [estão/está/estou] doendo. = My eyes hurt.
+
+## Chez le médecin
+es | [No tengo/Tengo no/No soy] fiebre. = I don't have a fever. | No fumo [nunca/siempre/algo]. = I never smoke. | Ella no come [nada/algo/todo]. = She doesn't eat anything. | [No quiero/Quiero no/Nada quiero] medicinas. = I don't want any medicine.
+fr | Je [ne suis pas/suis ne pas/ne pas suis] fatigué. = I am not tired. | Elle [ne fume pas/fume ne pas/ne pas fume]. = She doesn't smoke. | Je n'ai pas [de/une/la] fièvre. = I don't have a fever. | Il [n'a pas/ne a pas/a n'pas] de rendez-vous. = He doesn't have an appointment.
+de | Ich habe [keine/nicht/kein] Schmerzen. = I don't have any pain. | Sie raucht [nicht/kein/keine]. = She doesn't smoke. | Wir sind [nicht/kein/keine] müde. = We are not tired. | Er hat [keinen/nicht/keine] Termin. = He doesn't have an appointment.
+it | [Non ho/Ho non/Non sono] la febbre. = I don't have a fever. | Non fumo [mai/sempre/niente]. = I never smoke. | Lei non mangia [niente/tutto/qualcosa]. = She doesn't eat anything. | [Non voglio/Voglio non/Niente voglio] medicine. = I don't want any medicine.
+pt | Eu [não tenho/tenho não/não sou] febre. = I don't have a fever. | Ela não come [nada/algo/tudo]. = She doesn't eat anything. | Nós [não estamos/estamos não/nada estamos] cansados. = We are not tired. | Ele [não pode/pode não/nunca não pode] dormir. = He can't sleep.
+
+## Les émotions
+es | Hoy [estoy/soy/tengo] contento. = Today I am happy. | [Tengo/Estoy/Soy] miedo del perro. = I am afraid of the dog. | Ana está [cansada/cansado/cansadas]. = Ana is tired. | Ellos [están/son/tienen] enojados. = They are angry.
+fr | [J'ai/Je suis/Je fais] peur du chien. = I am afraid of the dog. | Elle est [contente/content/contentes]. = She is happy. | Ils [sont/ont/est] fâchés. = They are angry. | Nous [avons/sommes/faisons] faim. = We are hungry.
+de | Ich habe [Angst/ängstlich/Angsten] vor dem Hund. = I am afraid of the dog. | Er [ist/hat/bist] glücklich. = He is happy. | Sie [sind/haben/ist] wütend. = They are angry. | Anna ist [müde/müdes/müden]. = Anna is tired.
+it | [Ho/Sono/Sto] paura del cane. = I am afraid of the dog. | Paolo è [contento/contenta/contenti]. = Paolo is happy. | Loro [sono/hanno/è] arrabbiati. = They are angry. | Anna è [stanca/stanco/stanche]. = Anna is tired.
+pt | Estou [com/de/em] medo do cachorro. = I am afraid of the dog. | Ela [está/é/tem] com fome. = She is hungry. | Eles [estão/são/têm] cansados hoje. = They are tired today. | A Ana está [cansada/cansado/cansadas]. = Ana is tired.
+
+## Ma journée
+es | [Me/Te/Se] ducho por la mañana. = I shower in the morning. | Él [se/me/te] acuesta tarde. = He goes to bed late. | ¿A qué hora [te/me/se] levantas? = What time do you get up? | Nosotros [nos/se/me] vestimos. = We get dressed.
+fr | Je [me/te/se] lève à huit heures. = I get up at eight o'clock. | Il [se/me/te] lave. = He washes himself. | Quand [te/se/me] réveilles-tu ? = When do you wake up? | Nous [nous/se/vous] habillons. = We get dressed.
+de | Ich [stehe/aufstehe/stehen] um acht Uhr auf. = I get up at eight o'clock. | Er wäscht [sich/mich/dich]. = He washes himself. | Wann stehst du [auf/an/aus]? = When do you get up? | Ich ziehe [mich/sich/dich] an. = I get dressed.
+it | [Mi/Ti/Si] lavo la mattina. = I wash in the morning. | Lui [si/mi/ti] alza tardi. = He gets up late. | A che ora [ti/mi/si] svegli? = What time do you wake up? | Noi [ci/si/vi] vestiamo. = We get dressed.
+pt | Eu [me/se/te] levanto às oito. = I get up at eight o'clock. | Ela [se/me/nos] veste. = She gets dressed. | Você [acorda/acordo/acordam] tarde. = You wake up late. | Nós [nos/se/me] sentamos aqui. = We sit here.
+
+## Le travail
+es | Ella [es/está/tiene] enfermera. = She is a nurse. | [Soy/Estoy/Tengo] cocinero. = I am a cook. | Tom es [un buen/un bueno/una buena] profesor. = Tom is a good teacher. | ¿[Eres/Estás/Tienes] abogado? = Are you a lawyer?
+fr | Elle est [infirmière/une infirmière/infirmier]. = She is a nurse. | Je suis [cuisinier/un cuisinier/le cuisinier]. = I am a cook. | C'est [un bon/bon/une bon] professeur. = He is a good teacher. | [Es-tu/As-tu/Fais-tu] avocat ? = Are you a lawyer?
+de | Sie ist [Ärztin/Ärzte/ein Arzt]. = She is a doctor. | Er ist [Koch/Köchin/eine Koch]. = He is a cook. | Anna ist [Lehrerin/Lehrerinnen/ein Lehrerin]. = Anna is a teacher. | Ich [bin/habe/mache] Anwalt. = I am a lawyer.
+it | Lei [è/è un/sta] infermiera. = She is a nurse. | Faccio [il/un/di] cuoco. = I am a cook. | Lui fa [l'avvocato/il avvocato/lo avvocato]. = He is a lawyer. | Paolo è [un bravo/uno bravo/una brava] insegnante. = Paolo is a good teacher.
+pt | Ela [é/está/tem] enfermeira. = She is a nurse. | Eu [sou/estou/tenho] cozinheiro. = I am a cook. | O Pedro é [um bom/um boa/uma boa] professor. = Pedro is a good teacher. | Você [é/está/tem] advogado? = Are you a lawyer?
+
+## À l'école
+es | [Esta/Este/Estos] mesa es nueva. = This table is new. | [Estos/Este/Estas] libros son míos. = These books are mine. | [Esa/Ese/Esos] chica es mi amiga. = That girl is my friend. | [Este/Esta/Estas] ejercicio es fácil. = This exercise is easy.
+fr | [Cette/Ce/Ces] table est neuve. = This table is new. | [Ces/Ce/Cette] livres sont vieux. = These books are old. | [Cet/Ce/Cette] exercice est facile. = This exercise is easy. | [Ce/Cette/Cet] livre est bon. = This book is good.
+de | [Dieser/Diese/Dieses] Tisch ist neu. = This table is new. | [Diese/Dieser/Dieses] Bücher sind alt. = These books are old. | [Dieses/Dieser/Diese] Buch ist gut. = This book is good. | [Diese/Dieser/Dieses] Frage ist schwer. = This question is difficult.
+it | [Questa/Questo/Questi] lezione è facile. = This lesson is easy. | [Questi/Questo/Queste] libri sono miei. = These books are mine. | [Quella/Quel/Quei] ragazza è una mia amica. = That girl is my friend. | [Quei/Quel/Quelle] ragazzi sono alti. = Those boys are tall.
+pt | [Esta/Este/Estes] mesa é nova. = This table is new. | [Esses/Esse/Essas] livros são meus. = These books are mine. | [Aquela/Aquele/Aqueles] menina é minha amiga. = That girl over there is my friend. | [Este/Esta/Estas] exercício é fácil. = This exercise is easy.
+
+## Faire des achats
+es | ¿[Cuánto/Cuántos/Cuánta] cuesta el pan? = How much does the bread cost? | ¿[Cuántos/Cuánto/Cuántas] huevos quieres? = How many eggs do you want? | ¿[Cuántas/Cuántos/Cuánta] botellas hay? = How many bottles are there? | ¿[Cuánta/Cuánto/Cuántas] leche compras? = How much milk are you buying?
+fr | [Combien/Combien de/Comment] coûte le pain ? = How much is the bread? | Combien [d'œufs/des œufs/œufs] veux-tu ? = How many eggs do you want? | Combien [de/des/les] bouteilles y a-t-il ? = How many bottles are there? | Combien [de/du/le] lait achètes-tu ? = How much milk are you buying?
+de | [Wie viel/Wie viele/Wie] kostet das Brot? = How much is the bread? | [Wie viele/Wie viel/Wie] Eier möchtest du? = How many eggs would you like? | [Wie viele/Wie viel/Wie] Flaschen gibt es? = How many bottles are there? | [Wie viel/Wie viele/Wie] Milch kaufst du? = How much milk are you buying?
+it | [Quanto/Quanti/Quanta] costa il pane? = How much is the bread? | [Quante/Quanti/Quanto] uova vuoi? = How many eggs do you want? | [Quante/Quanti/Quanta] bottiglie ci sono? = How many bottles are there? | [Quanto/Quanta/Quanti] latte compri? = How much milk are you buying?
+pt | [Quanto/Quantos/Quanta] custa o pão? = How much is the bread? | [Quantos/Quanto/Quantas] ovos você quer? = How many eggs do you want? | [Quantas/Quantos/Quanta] garrafas tem? = How many bottles are there? | [Quanto/Quanta/Quantos] leite você compra? = How much milk are you buying?
+
+## Cuisiner
+es | [Abre/Abres/Abro] la botella. = Open the bottle. | [Lava/Lavas/Lavo] los platos. = Wash the plates. | [Pon/Pone/Pones] sal en la sopa. = Put some salt in the soup. | [Haz/Hace/Haces] un pastel. = Make a cake.
+fr | [Ouvre/Ouvres/Ouvrent] la bouteille ! = Open the bottle! | [Lave/Laves/Lavent] les assiettes ! = Wash the plates! | Les enfants, [mélangez/mélange/mélangent] la soupe ! = Children, stir the soup! | [Fais/Fait/Font] un gâteau ! = Make a cake!
+de | [Öffne/Öffnest/Öffnen] die Flasche! = Open the bottle! | [Wasch/Wäscht/Wäschst] die Teller! = Wash the plates! | [Kochen Sie/Sie kochst/Koch Sie] die Suppe! = Cook the soup, sir! | [Mach/Machst/Macht du] einen Kuchen! = Make a cake!
+it | [Apri/Apre/Apro] la bottiglia! = Open the bottle! | [Lava/Lavano/Lavo] i piatti! = Wash the plates! | Ragazzi, [mescolate/mescola/mescolare voi] la zuppa! = Children, stir the soup! | [Prendi/Prende/Prendo] il sale! = Take the salt!
+pt | [Abra/Abro/Abriu] a garrafa. = Open the bottle. | [Lave/Lavo/Lavou] os pratos. = Wash the plates. | [Misture/Misturo/Misturou] a sopa. = Stir the soup. | [Faça/Faço/Fez] um bolo. = Make a cake.
+
+## Fruits et légumes
+es | Como [muchas/mucho/muy] naranjas. = I eat a lot of oranges. | La sopa está [muy/mucho/mucha] caliente. = The soup is very hot. | Tenemos [pocos/poco/pocas] tomates. = We have few tomatoes. | Hay [demasiada/demasiado/muy] sal. = There is too much salt.
+fr | Je mange beaucoup [d'oranges/des oranges/les oranges]. = I eat a lot of oranges. | La soupe est [très/beaucoup/beaucoup de] chaude. = The soup is very hot. | Il y a trop [de/du/le] sel. = There is too much salt. | Nous avons [peu de/peu des/peu] tomates. = We have few tomatoes.
+de | Ich esse [viele/viel/sehr] Orangen. = I eat a lot of oranges. | Die Suppe ist [sehr/viel/viele] heiß. = The soup is very hot. | Das ist [zu viel/zu viele/sehr viele] Salz. = That is too much salt. | Hier sind [zu viele/zu viel/zu sehr] Leute. = There are too many people here.
+it | Mangio [molte/molto/molti] arance. = I eat a lot of oranges. | La zuppa è [molto/molta/molte] calda. = The soup is very hot. | Abbiamo [pochi/poco/poche] pomodori. = We have few tomatoes. | C'è [troppo/troppa/troppi] sale. = There is too much salt.
+pt | Eu como [muitas/muito/muitos] laranjas. = I eat a lot of oranges. | A sopa está [muito/muita/muitas] quente. = The soup is very hot. | Temos [poucos/pouco/poucas] tomates. = We have few tomatoes. | Bebo [muita/muito/muitas] água. = I drink a lot of water.
+
+## Partir en voyage
+es | Vamos [a/en/de] México. = We are going to Mexico. | Mi tía vive [en/a/al] París. = My aunt lives in Paris. | Ella va [a/en/con] Italia mañana. = She is going to Italy tomorrow. | Estoy [en/a/al] Canadá. = I am in Canada.
+fr | Nous allons [en/à/au] Espagne. = We are going to Spain. | Ma tante habite [à/en/au] Paris. = My aunt lives in Paris. | Je suis [au/en/à] Canada. = I am in Canada. | Il va [aux/en/au] États-Unis. = He is going to the United States.
+de | Wir reisen [nach/in/zu] Mexiko. = We travel to Mexico. | Meine Tante wohnt [in/nach/zu] Paris. = My aunt lives in Paris. | Er fährt [in die/nach/nach die] Schweiz. = He is going to Switzerland. | Ich bin [in/nach/zu] Kanada. = I am in Canada.
+it | Andiamo [in/a/al] Spagna. = We are going to Spain. | Mia zia abita [a/in/al] Parigi. = My aunt lives in Paris. | Lei va [a/in/nel] Milano domani. = She is going to Milan tomorrow. | Viviamo [in/a/alla] Svizzera. = We live in Switzerland.
+pt | Nós vamos [para a/em a/ao] Espanha. = We are going to Spain. | Minha tia mora [em/a/para] Paris. = My aunt lives in Paris. | Eu estou [no/em o/ao] Canadá. = I am in Canada. | Eles moram [na/em a/à] França. = They live in France.
+
+## À l'hôtel
+es | [Quisiera/Quisieras/Querer] una llave, por favor. = I would like a key, please. | Me [gustaría/gusta/gustan] cambiar de habitación. = I would like to change rooms. | ¿[Podría/Puedo/Poder] ayudarme? = Could you help me? | Una toalla, [por favor/de nada/por nada]. = A towel, please.
+fr | Je [voudrais/vouloir/voudrait] une clé, s'il vous plaît. = I would like a key, please. | Je voudrais [changer/de changer/à changer] de chambre. = I would like to change rooms. | [Pourriez-vous/Pouvoir vous/Pourrais-vous] m'aider ? = Could you help me? | Une serviette, [s'il vous plaît/de rien/merci pas]. = A towel, please.
+de | Ich [möchte/mögen/möchtest] einen Schlüssel, bitte. = I would like a key, please. | Ich [hätte/habe/hast] gern ein Handtuch. = I would like to have a towel. | [Könnten/Kann/Könntest] Sie mir helfen? = Could you help me? | Zwei Kissen, [bitte/danke/gern]. = Two pillows, please.
+it | [Vorrei/Volere/Vorresti] una chiave, per favore. = I would like a key, please. | Vorrei [cambiare/cambio/di cambiare] camera. = I would like to change rooms. | [Potrebbe/Posso/Potere] aiutarmi? = Could you help me? | Un asciugamano, [per favore/prego/di niente]. = A towel, please.
+pt | Eu [queria/querer/quer] uma chave, por favor. = I would like a key, please. | Eu gostaria [de/a/para] mudar de quarto. = I would like to change rooms. | O senhor [poderia/posso/poder] me ajudar? = Could you help me, sir? | Uma toalha, [por favor/de nada/por nada]. = A towel, please.
+
+## À l'aéroport
+es | ¿[Dónde/Cuándo/Cómo] está mi maleta? = Where is my suitcase? | ¿[Cuándo/Dónde/Quién] sale el vuelo? = When does the flight leave? | ¿[Por qué/Porque/Qué] esperamos? = Why are we waiting? | Corro [porque/por qué/cuándo] es tarde. = I am running because it is late.
+fr | [Où/Qui/Quand] est ma valise ? = Where is my suitcase? | [Quand/Où/Qui] part le vol ? = When does the flight leave? | [Pourquoi/Parce que/Qui] attendons-nous ? = Why are we waiting? | Je cours [parce qu'il/pourquoi il/parce que il] est tard. = I am running because it is late.
+de | [Wo/Wohin/Wann] ist mein Koffer? = Where is my suitcase? | [Wohin/Wo/Woher] fliegen Sie? = Where are you flying to? | [Woher/Wohin/Wo] kommen Sie heute? = Where are you coming from today? | [Warum/Weil/Wer] warten wir? = Why are we waiting?
+it | [Dov'è/Dove/Quando] la mia valigia? = Where is my suitcase? | [Quando/Dove/Chi] parte il volo? = When does the flight leave? | [Perché/Chi/Che] aspettiamo ancora? = Why are we still waiting? | [Come/Dove/Quando] stanno i bambini? = How are the children?
+pt | [Onde/Quando/Como] está minha mala? = Where is my suitcase? | [Quando/Onde/Quem] sai o voo? = When does the flight leave? | [Por que/Porque/Quem] estamos esperando? = Why are we waiting? | Eu corro [porque/por que/quando] é tarde. = I am running because it is late.
+
+## La nature
+es | El río es más largo [que/de/como] la calle. = The river is longer than the street. | Hoy hace [menos/mucho/menor] frío que ayer. = Today it is less cold than yesterday. | El lago es tan bonito [como/que/de] el mar. = The lake is as pretty as the sea. | Esta playa es [mejor/más buena de/más bien] que la otra. = This beach is better than the other one.
+fr | La rivière est plus longue [que/de/comme] la rue. = The river is longer than the street. | Cette plage est [meilleure/plus bonne/mieux] que l'autre. = This beach is better than the other one. | Il fait [moins/mieux/peu] froid qu'hier. = It is less cold than yesterday. | Tu es [aussi/comme/plus] grand que moi. = You are as tall as me.
+de | Der Fluss ist [länger/mehr lang/lang] als die Straße. = The river is longer than the street. | Das Meer ist schöner [als/dass/wenn] der See. = The sea is more beautiful than the lake. | Dieser Strand ist [besser/guter/mehr gut] als der andere. = This beach is better than the other one. | Heute ist es [kälter/mehr kalt/kalt] als gestern. = Today it is colder than yesterday.
+it | Il fiume è più lungo [della/che la/come la] strada. = The river is longer than the street. | Il mare è più bello [del/che il/di il] lago. = The sea is more beautiful than the lake. | Oggi è [meno/meglio/molto] freddo di ieri. = Today it is less cold than yesterday. | Tu sei più alto [di/che/da] me. = You are taller than me.
+pt | O rio é mais longo [do que/de que/como] a rua. = The river is longer than the street. | Minha casa é [maior/mais grande/grande] que a sua. = My house is bigger than yours. | Esta praia é [melhor/mais boa/mais bem] que a outra. = This beach is better than the other one. | Hoje está [menos/menor/tão] frio que ontem. = Today it is less cold than yesterday.
+
+## Le sport
+es | [Nunca/Siempre/No nunca] juego al tenis. = I never play tennis. | [No juego/Juego/Nada juego] nunca los lunes. = I never play on Mondays. | Ella [siempre/nunca/nada] gana. = She always wins. | [A menudo/Nunca/Nada] nadamos juntos. = We often swim together.
+fr | Je ne joue [jamais/toujours/pas jamais] au tennis. = I never play tennis. | Elle [gagne toujours/toujours gagne/ne gagne toujours]. = She always wins. | Nous [nageons souvent/souvent nageons/nageons jamais] ensemble. = We often swim together. | Il [n'est jamais/n'est pas jamais/jamais est] fatigué. = He is never tired.
+de | Ich spiele [nie/immer/nichts] Tennis. = I never play tennis. | Sie [gewinnt immer/immer gewinnt/gewinnt nie]. = She always wins. | Wir [schwimmen oft/oft schwimmen/schwimmt oft] zusammen. = We often swim together. | Er ist [nie/nicht nie/kein nie] müde. = He is never tired.
+it | [Non gioco/Gioco/Niente gioco] mai a tennis. = I never play tennis. | Lei vince [sempre/mai/niente]. = She always wins. | Nuotiamo [spesso/mai/niente] insieme. = We often swim together. | Lui non è [mai/niente/nessuno] stanco. = He is never tired.
+pt | Eu [nunca/sempre/não nunca] jogo tênis. = I never play tennis. | Ela [sempre/nunca/nada] ganha. = She always wins. | Nós [sempre/nunca/nada] nadamos juntos. = We always swim together. | Ele [nunca/nada/ninguém] está cansado. = He is never tired.
+
+## Musique et cinéma
+es | ¿La canción? [La/Lo/Las] conozco. = The song? I know it. | ¿Los boletos? [Los/Las/Lo] tengo. = The tickets? I have them. | ¿La película? Quiero [verla/verlo/la ver]. = The movie? I want to see it. | ¿Tom? No [lo/la/él] veo. = Tom? I don't see him.
+fr | La chanson ? Je [la/le/les] connais. = The song? I know it. | Les billets ? Je [les/le/leur] achète. = The tickets? I am buying them. | Le film ? Je veux [le voir/voir le/la voir]. = The movie? I want to see it. | Paul ? Je ne [le/la/lui] vois pas. = Paul? I don't see him.
+de | Der Film? Ich kenne [ihn/er/es]. = The movie? I know it. | Die Karten? Ich habe [sie/ihn/es]. = The tickets? I have them. | Das Lied? Ich mag [es/ihn/sie]. = The song? I like it. | Tom? Ich sehe [ihn/er/sie] nicht. = Tom? I don't see him.
+it | La canzone? [La/Lo/Le] conosco. = The song? I know it. | I biglietti? [Li/Le/Lo] compro io. = The tickets? I am buying them. | Il film? Voglio [vederlo/vederla/lo vedere]. = The movie? I want to see it. | Paolo? Non [lo/la/lui] vedo. = Paolo? I don't see him.
+pt | A Ana? Eu vejo [ela/ele/elas]. = Ana? I see her. | Os músicos? Eu conheço [eles/ele/elas]. = The musicians? I know them. | O Pedro? Eu não vejo [ele/ela/eles]. = Pedro? I don't see him. | As cantoras? Eu conheço [elas/ela/eles]. = The singers? I know them.
+
+## Téléphone et internet
+es | Estoy [llamando/llamar/llamo] a Ana. = I am calling Ana. | Ella está [escribiendo/escribir/escribando]. = She is writing. | [Estamos/Somos/Tenemos] hablando. = We are talking. | ¿Qué estás [haciendo/hacer/haces]? = What are you doing right now?
+fr | Je suis en train [d'appeler/de appeler/appelant] Anna. = I am calling Anna right now. | Elle [est/a/fait] en train d'écrire. = She is writing right now. | Nous [parlons/sommes parlant/sommes parler]. = We are talking. | Que [fais-tu/es-tu faisant/es-tu faire] ? = What are you doing?
+de | Ich [rufe gerade/gerade rufe/bin rufen] Anna an. = I am calling Anna right now. | Sie [schreibt gerade/ist schreiben/gerade schreibt] eine Nachricht. = She is writing a message right now. | Wir [sprechen gerade/sind sprechen/gerade sprechen]. = We are talking right now. | Was [machst/bist/machen] du gerade? = What are you doing right now?
+it | Sto [chiamando/chiamare/chiamo] Anna. = I am calling Anna. | Lei sta [scrivendo/scrivere/scrivando]. = She is writing. | [Stiamo/Siamo/Abbiamo] parlando. = We are talking. | Che cosa stai [facendo/fare/fai]? = What are you doing?
+pt | Estou [ligando/ligar/ligo] para a Ana. = I am calling Ana. | Ela está [escrevendo/escrever/escrevando]. = She is writing. | Nós [estamos/somos/temos] falando. = We are talking. | O que você está [fazendo/fazer/faz]? = What are you doing?
+
+## Décrire quelqu'un
+es | Ana es [la más/el más/más] joven de la familia. = Ana is the youngest in the family. | Tom es el más alto [de/que/a] la clase. = Tom is the tallest in the class. | Es [el mejor/el más mejor/mejor el] amigo del mundo. = He is the best friend in the world. | Mi abuela es [simpatiquísima/simpatiquísimo/muy simpatiquísimas]. = My grandmother is very, very nice.
+fr | Anna est [la plus/le plus/plus] jeune de la famille. = Anna is the youngest in the family. | Tom est le plus grand [de/que/dans] la classe. = Tom is the tallest in the class. | C'est mon [meilleur/plus bon/mieux] ami. = He is my best friend. | C'est le plus [petit/petite/petits] chien. = It is the smallest dog.
+de | Anna ist die [jüngste/jung/jüngere als] in der Familie. = Anna is the youngest in the family. | Tom ist am [größten/größer/groß]. = Tom is the tallest. | Er ist mein [bester/besser/guter als] Freund. = He is my best friend. | Das ist der [kleinste/kleiner/am kleinsten] Hund. = That is the smallest dog.
+it | Anna è [la più/il più/più di] giovane della famiglia. = Anna is the youngest in the family. | Paolo è il più alto [della/che la/per la] classe. = Paolo is the tallest in the class. | È [il migliore/il più migliore/migliore il] amico del mondo. = He is the best friend in the world. | Mia nonna è [simpaticissima/simpaticissimo/simpaticissime]. = My grandmother is very, very nice.
+pt | A Ana é [a mais/o mais/mais a] jovem da família. = Ana is the youngest in the family. | O Pedro é o mais alto [da/que a/para a] turma. = Pedro is the tallest in the class. | É [o melhor/o mais bom/melhor o] amigo do mundo. = He is the best friend in the world. | Esta é a [maior/mais grande/mais maior] casa. = This is the biggest house.
+
+## Entre amis
+es | Este regalo es para [ti/tú/te]. = This present is for you. | ¿Vienes [conmigo/con mí/con yo]? = Are you coming with me? | Ceno [contigo/con ti/con tú]. = I am having dinner with you. | Él habla de [mí/yo/me]. = He is talking about me.
+fr | Le cadeau est pour [toi/tu/te]. = The present is for you. | Viens-tu avec [moi/je/me] ? = Are you coming with me? | Je mange avec [lui/il/le]. = I eat with him. | Elle parle de [moi/je/me]. = She talks about me.
+de | Das Geschenk ist für [dich/dir/du]. = The present is for you. | Kommst du mit [mir/mich/ich]? = Are you coming with me? | Ich esse mit [dir/dich/du]. = I eat with you. | Das ist für [mich/mir/ich]. = That is for me.
+it | Questo regalo è per [te/tu/ti]. = This present is for you. | Vieni con [me/io/mi]? = Are you coming with me? | Ceno con [te/tu/ti]. = I am having dinner with you. | Lui parla di [me/io/mi]. = He talks about me.
+pt | Este presente é para [mim/eu/me]. = This present is for me. | Você vem [comigo/com mim/com eu]? = Are you coming with me? | Eles moram [conosco/com nos/com a nós]. = They live with us. | Ele fala de [mim/eu/me]. = He talks about me.
+
+## Faire la fête
+es | ¡[Vamos a/Vamos/Voy a] cantar! = Let's sing! | ¡Vamos a [comer/comemos/comiendo]! = Let's eat! | ¿Por qué no [bailamos/bailar/bailando]? = Why don't we dance? | ¿Por qué no [jugamos/jugar/jugando]? = Why don't we play?
+fr | [Chantons/Chanter/Chantez-nous] ! = Let's sing! | [Mangeons/Mangent/Manger nous] ensemble ! = Let's eat together! | On [danse/dansons/danser] ? = Shall we dance? | [Jouons/Jouer/Jouent] dehors ! = Let's play outside!
+de | [Singen wir/Wir gesungen/Singt wir]! = Let's sing! | Lass uns [essen/isst/gegessen]! = Let's eat! | [Lass uns/Lass wir/Lassen uns wir] spielen! = Let's play! | [Gehen wir/Geht wir/Gehe wir] nach Hause! = Let's go home!
+it | [Cantiamo/Cantare noi/Cantano]! = Let's sing! | [Mangiamo/Mangiate/Mangiano] insieme! = Let's eat together! | Perché non [balliamo/ballare noi/ballando]? = Why don't we dance? | Perché non [giochiamo/giocano noi/giocando]? = Why don't we play?
+pt | [Vamos/Vou/Vão] cantar! = Let's sing! | Vamos [comer/comemos/comendo]! = Let's eat! | Vamos [jogar/jogamos/a jogando]? = Shall we play? | Vamos [sair/saímos/saindo] hoje? = Shall we go out today?
+
+## Raconter le passé
+es | Ayer [hablé/hablo/hablaré] con Ana. = Yesterday I talked with Ana. | Él [comió/come/comí] una manzana. = He ate an apple. | Anoche [dormí/duermo/durmió] bien. = Last night I slept well. | Ella [compró/compra/compré] un libro. = She bought a book.
+fr | Hier, j'ai [parlé/parler/parlais] avec Anna. = Yesterday, I spoke with Anna. | Il [a/est/ai] mangé une pomme. = He ate an apple. | Elle est [allée/allé/allées] à la maison. = She went home. | Nous [avons/sommes/ont] joué aux cartes. = We played cards.
+de | Gestern habe ich mit Anna [gesprochen/sprechen/spreche]. = Yesterday, I spoke with Anna. | Er [hat/ist/haben] einen Apfel gegessen. = He ate an apple. | Sie [ist/hat/sind] nach Hause gegangen. = She went home. | Wir haben Karten [gespielt/spielen/gespielen]. = We played cards.
+it | Ieri ho [parlato/parlare/parlo] con Anna. = Yesterday, I spoke with Anna. | Lui [ha/è/ho] mangiato una mela. = He ate an apple. | Anna è [andata/andato/andare] a casa. = Anna went home. | Ho [dormito/dormuto/dormire] bene. = I slept well.
+pt | Ontem [falei/falo/falou] com a Ana. = Yesterday, I spoke with Ana. | Ele [comeu/come/comi] uma maçã. = He ate an apple. | Eu [dormi/durmo/dormiu] bem. = I slept well. | Ela [comprou/compra/comprei] um livro. = She bought a book.
+
+## Parler de l'avenir
+es | Mañana voy [a/de/en] trabajar. = Tomorrow I am going to work. | Ella va a [viajar/viaja/viajando]. = She is going to travel. | [Vamos/Van/Va] a comprar una casa. = We are going to buy a house. | ¿Qué [vas/voy/van] a hacer? = What are you going to do?
+fr | Demain, je vais [travailler/travaille/travaillé]. = Tomorrow, I am going to work. | Elle [voyagera/voyagerai/voyageait]. = She will travel. | Nous [allons/vont/avons] acheter une maison. = We are going to buy a house. | Que vas-tu [faire/fais/fait] ? = What are you going to do?
+de | Ich [werde/wird/habe] morgen arbeiten. = I will work tomorrow. | Sie wird [reisen/reist/gereist]. = She will travel. | Wir [werden/wird/haben] ein Haus kaufen. = We will buy a house. | Er [kommt/kam/gekommen] morgen. = He is coming tomorrow.
+it | Domani [lavorerò/lavoravo/ho lavorato]. = I will work tomorrow. | Lei [viaggerà/viaggiava/viaggerò] molto. = She will travel a lot. | [Compreremo/Abbiamo comprato/Compreranno] una casa. = We will buy a house. | Ti [aiuterò/aiutavo/aiuterà], promesso. = I will help you, I promise.
+pt | Amanhã vou [trabalhar/trabalho/a trabalhando]. = Tomorrow, I am going to work. | Ela vai [viajar/viaja/viajando]. = She is going to travel. | Nós [vamos/vão/vai] comprar uma casa. = We are going to buy a house. | O que você vai [fazer/faz/fazendo]? = What are you going to do?
+
+## Donner son avis
+es | Creo [que/de/si] es tarde. = I think it is late. | [Tienes/Eres/Estás] razón, es difícil. = You are right, it is difficult. | Pienso [que/de/como] es una buena idea. = I think it is a good idea. | No creo que [sea/es/ser] verdad. = I don't think it is true.
+fr | Je crois [qu'il/que il/il] est tard. = I think it is late. | Tu [as/es/fais] raison, Tom. = You are right, Tom. | Je pense [que/de/comme] c'est une bonne idée. = I think it is a good idea. | Je pense que [non/ne pas/pas]. = I don't think so.
+de | Ich glaube, [es ist/ist es/dass es ist] spät. = I think it is late. | Du [hast/bist/habst] recht, Tom. = You are right, Tom. | Ich denke, dass die Idee gut [ist/sein/bist]. = I think that the idea is good. | Ich glaube, dass sie [morgen kommt/kommt morgen/kommen morgen]. = I think that she is coming tomorrow.
+it | Penso che [sia/essere/siamo] tardi. = I think it is late. | [Hai/Sei/Stai] ragione, è difficile. = You are right, it is difficult. | Credo [che/di/come] sia una buona idea. = I think it is a good idea. | Penso [di/che/per] no. = I don't think so.
+pt | Eu acho [que/de/como] é tarde. = I think it is late. | Você [tem/é/está] razão, Pedro. = You are right, Pedro. | Acho que [não/nada/nunca não]. = I don't think so. | Eu acho que [é/ser/são] uma boa ideia. = I think it is a good idea.
+
+## En cas d'urgence
+es | ¡No [abras/abre/abrir tú] la puerta! = Don't open the door! | ¡No [hables/habla/hablas]! = Don't talk! | ¡No [comas/come/comes] eso! = Don't eat that! | ¡[No entres/No entras/Entres no]! = Don't come in!
+fr | [N'ouvre pas/Ne ouvre pas/Ouvre ne pas] la porte ! = Don't open the door! | [Ne parle pas/Ne parler pas/Pas ne parle] ! = Don't talk! | Ne [mange/manges/manger] pas ça ! = Don't eat that! | Les enfants, [n'entrez pas/n'entrer pas/n'entre pas] ! = Children, don't go in!
+de | Öffne die Tür [nicht/kein/nie nicht]! = Don't open the door! | [Geh/Gehst/Gehen] nicht weg! = Don't go away! | Iss das [nicht/kein/keine]! = Don't eat that! | Mach [keinen/nicht/keine] Lärm! = Don't make any noise!
+it | Non [aprire/apri/apre] la porta! = Don't open the door! | Non [parlare/parla/parli tu]! = Don't talk! | Non [mangiare/mangia/mangiato] quello! = Don't eat that! | Ragazzi, non [entrate/entrare voi/entra]! = Children, don't go in!
+pt | Não [abra/abro/abrir] a porta! = Don't open the door! | Não [fale/falo/falar você]! = Don't talk! | Não [coma/como/comer você] isso! = Don't eat that! | Não [entre/entro/entrar você]! = Don't go in!

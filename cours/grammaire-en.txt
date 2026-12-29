@@ -1,0 +1,846 @@
+## Saluer | Informal or formal “you”
+es | Say *tú* to someone close and *usted* to someone you don't know. To several people, Latin America uses *ustedes*. In Spain, friends say *vosotros*. | ¿Cómo estás? = How are you? | ¿Cómo está usted? = How are you, sir?
+fr | Say *tu* to one person you know well and *vous* to someone you don't know. To several people, always say *vous*, even to friends. | Comment vas-tu ? = How are you? | Comment allez-vous, monsieur ? = How are you, sir?
+de | Say *du* to someone close and *Sie*, with a capital letter, to someone you don't know. To several friends, say *ihr*. | Wie geht es dir? = How are you? | Wie geht es Ihnen, Frau Braun? = How are you, Mrs. Braun?
+it | Say *tu* to someone close and *Lei* to someone you don't know. *Ciao* is informal; if in doubt, say *buongiorno*. | Come stai? = How are you? | Come sta, signora? = How are you, ma'am?
+pt | In Brazil, *você* works almost everywhere. To show respect, say *o senhor* to a man and *a senhora* to a woman. | Como você está? = How are you? | Como vai o senhor? = How are you, sir?
+
+## Se présenter | I, you, he, she
+es | The pronouns are *yo*, *tú*, *él*, *ella*, *nosotros*, *ustedes*, *ellos*. They are often dropped, because the verb ending already shows who is acting. | Soy Ana. = I am Ana. | Ella es canadiense. = She is Canadian.
+fr | The pronouns are *je*, *tu*, *il*, *elle*, *nous*, *vous*, *ils*, *elles*. Never drop them. In speech, *on* often replaces *nous* and takes the *il* form. | Je suis Anna. = I am Anna. | On habite ici. = We live here.
+de | The pronouns are *ich*, *du*, *er*, *sie*, *es*, *wir*, *ihr*, *sie*. Never drop them. Unlike “I”, *ich* only takes a capital letter at the start of a sentence. | Ich bin Anna. = I am Anna. | Er kommt aus Kanada. = He comes from Canada.
+it | The pronouns are *io*, *tu*, *lui*, *lei*, *noi*, *voi*, *loro*. They are often dropped, because the verb ending shows the person. Keep them to insist. | Sono Anna. = I am Anna. | Io sono canadese, lui no. = I am Canadian, he isn't.
+pt | The pronouns are *eu*, *você*, *ele*, *ela*, *nós*, *vocês*, *eles*, *elas*. In speech, *a gente* often replaces *nós*, with the verb in the singular. | Eu sou a Ana. = I am Ana. | A gente mora aqui. = We live here.
+
+## La politesse | Asking a question
+es | There is no word for “do” in questions: your tone does the work. In writing, add *¿* at the beginning and *?* at the end. | ¿Hablas francés? = Do you speak French? | ¿Puedes ayudarme? = Can you help me?
+fr | There is no word for “do”. Swap the verb and the pronoun: *parles-tu*. You can also put *est-ce que* in front of a normal sentence, or just raise your voice. | Parles-tu anglais ? = Do you speak English? | Est-ce que tu viens ? = Are you coming?
+de | There is no word for “do” in questions. Put the verb first, then the person: *du sprichst* becomes *sprichst du*. | Sprichst du Französisch? = Do you speak French? | Kannst du mir helfen? = Can you help me?
+it | There is no word for “do” in questions. *Parli francese* is a statement; your voice going up at the end makes it a question. | Parli francese? = Do you speak French? | Puoi aiutarmi? = Can you help me?
+pt | There is no word for “do” in questions. The word order doesn't change: *você* stays before the verb and your voice goes up at the end. | Você fala francês? = Do you speak French? | Você pode me ajudar? = Can you help me?
+
+## Au café | A and an
+es | Every noun is masculine or feminine. Use *un* with masculine nouns, often ending in *-o*, and *una* with feminine nouns, often ending in *-a*. | un vaso = a glass | una mesa = a table
+fr | Every noun is masculine or feminine, even things. Use *un* with masculine nouns and *une* with feminine nouns. Learn each noun with its little word. | un café = a coffee | une tasse = a cup
+de | German has three genders. Use *ein* for masculine and neuter, *eine* for feminine. As an object, the masculine becomes *einen*. All nouns take a capital letter. | eine Tasse = a cup | Ich möchte einen Kaffee. = I would like a coffee.
+it | Use *un* with masculine nouns and *una* with feminine nouns. Before *z* or *s* + consonant, *un* becomes *uno*. Before a vowel, *una* becomes *un'*. | un caffè = a coffee | uno zucchero = a sugar
+pt | Every noun is masculine or feminine. Use *um* for masculine nouns, often in *-o*, and *uma* for feminine nouns, often in *-a*. | um copo = a glass | uma mesa = a table
+
+## La famille | My, your, his
+es | *Mi*, *tu* and *su* work for masculine and feminine nouns. Add *-s* when the noun is plural. *Su* can mean “his”, “her”, “their” or a formal “your”. | mi hermana = my sister | mis padres = my parents
+fr | *Mon*, *ma*, *mes* match the thing owned, not the owner: *son frère* is “his brother” or “her brother”. Before a vowel, *ma* becomes *mon*: *mon amie*. | ma sœur = my sister | mes parents = my parents
+de | Use *mein* for masculine and neuter, *meine* for feminine and plural. As in English, the owner matters: “his” is *sein* and “her” is *ihr*. | mein Bruder = my brother | meine Eltern = my parents
+it | Put “the” in front: *il mio*, *la mia*. But drop it before a single family member, except with *loro*. The word matches the thing owned, not the owner. | mia sorella = my sister | i miei genitori = my parents
+pt | *Meu* goes with masculine nouns, *minha* with feminine ones; add *-s* for the plural. For “his” and “her”, say *dele* or *dela* after the noun, because *seu* often means “your”. | minha irmã = my sister | o irmão dela = her brother
+
+## Les nombres | Counting
+es | Up to thirty, numbers are one word: *veintidós*. After that, add *y*: *treinta y dos*. *Uno* becomes *un* before a masculine noun. | veintiún días = twenty-one days | treinta y dos = thirty-two
+fr | From 70 on, French adds up: 70 is “sixty-ten”, *soixante-dix*; 80 is “four twenties”, *quatre-vingts*; 90 is *quatre-vingt-dix*. | vingt-deux = twenty-two | soixante-quinze = seventy-five
+de | Say the ones before the tens, in a single word. 22 is “two and twenty”: *zwei* + *und* + *zwanzig*. | zweiundzwanzig = twenty-two | fünfunddreißig = thirty-five
+it | Join the tens and the ones in one word. The tens lose their final vowel before *uno* and *otto*. | ventidue = twenty-two | ventotto = twenty-eight
+pt | Put *e*, “and”, between the tens and the ones. One and two have a feminine: *um* or *uma*, *dois* or *duas*. | vinte e dois = twenty-two | duas casas = two houses
+
+## Au restaurant | Some and any
+es | “Some” and “any” are usually not translated: the noun is enough. *Unos* and *unas* mean “a few”. | Quiero agua. = I want some water. | Como pan. = I eat bread.
+fr | “Some” is required in French: *du* for masculine, *de la* for feminine, *de l'* before a vowel, *des* for the plural. After *pas*, they usually become *de* or *d'*. | Je mange du pain. = I eat bread. | Je ne bois pas de vin. = I don't drink wine.
+de | “Some” and “any” are usually not translated: the noun is enough. For “a little”, add *etwas*. | Ich trinke Wasser. = I drink water. | Ich esse Brot. = I eat bread.
+it | For “some”, say *del*, *della*, *dei*, or just the noun. In a negative sentence, use the noun alone. | Vorrei del pane. = I would like some bread. | Non bevo vino. = I don't drink wine.
+pt | “Some” and “any” are usually not translated: the noun is enough. *Uns* and *umas* mean “a few”. | Eu quero água. = I want some water. | Eu como pão. = I eat bread.
+
+## Dire ce qu'on aime | Saying “I like”
+es | *Gustar* works backwards: you say “coffee is pleasing to me”. Use *gusta* for one thing and *gustan* for several. Keep the article before the noun. | Me gusta el café. = I like coffee. | Me gustan los gatos. = I like cats.
+fr | *Aimer* means both “to like” and “to love”. Keep *le*, *la* or *les* before the noun, even in general. Before a verb, add nothing: *j'aime lire*. | J'aime le café. = I like coffee. | J'aime les chats. = I like cats.
+de | Say *mögen* for a thing. For an activity, add *gern* after the verb: “I read gladly”. The opposite of *gern* is *nicht gern*. | Ich mag Kaffee. = I like coffee. | Ich lese gern. = I like to read.
+it | *Piacere* works backwards: you say “coffee is pleasing to me”. Use *piace* for one thing and *piacciono* for several. Keep “the” before the noun. | Mi piace il caffè. = I like coffee. | Mi piacciono i gatti. = I like cats.
+pt | “To like” is *gostar de*: never forget *de*. With an article, *de* merges: *do*, *da*, *dos*, *das*. | Eu gosto de café. = I like coffee. | Eu gosto da casa. = I like the house.
+
+## La maison | The
+es | “The” has four forms: *el*, *la*, and in the plural *los*, *las*. *El* merges with *a* and *de*: *al*, *del*. | la cocina = the kitchen | las puertas = the doors
+fr | “The” is *le* for masculine, *la* for feminine and *les* for the plural. Before a vowel or a silent *h*, *le* and *la* become *l'*. | la cuisine = the kitchen | l'hôtel = the hotel
+de | “The” is *der* for masculine, *die* for feminine and *das* for neuter. In the plural, it is always *die*. Learn each noun with its article. | die Küche = the kitchen | das Haus = the house
+it | “The” is *il*, plural *i*; or *lo*, plural *gli*, before *z* or *s* + consonant. In the feminine, it is *la*, plural *le*. Before a vowel, say *l'*. | la cucina = the kitchen | le porte = the doors
+pt | “The” is *o* or *a*, and *os* or *as* in the plural. It merges with *em*, “in”, and *de*, “of”: *no*, *na*, *do*, *da*. | a cozinha = the kitchen | na cozinha = in the kitchen
+
+## Les couleurs | Where the color goes
+es | Unlike in English, the color comes after the noun and matches it. Colors in *-o* change in the feminine; *verde* and *azul* only change in the plural. | un gato negro = a black cat | una casa blanca = a white house
+fr | The color comes after the noun and matches it: add *-e* for the feminine and *-s* for the plural. *Blanc* becomes *blanche*. *Orange* and *marron* never change. | un chat noir = a black cat | une maison blanche = a white house
+de | As in English, the color comes before the noun, but it takes an ending: *schwarz* becomes *schwarzer* or *schwarze*. After *sein*, “to be”, it doesn't change. | ein schwarzer Hund = a black dog | Das Haus ist weiß. = The house is white.
+it | Unlike in English, the color comes after the noun and matches it. *Verde* only changes in the plural. *Blu*, *rosa* and *viola* never change. | un gatto nero = a black cat | una casa bianca = a white house
+pt | Unlike in English, the color comes after the noun and matches it. Colors in *-o* change in the feminine; *verde* and *azul* only change in the plural. | um gato preto = a black cat | uma casa branca = a white house
+
+## Les animaux | The plural
+es | Add *-s* after a vowel and *-es* after a consonant. The article and the adjective become plural too. | dos gatos = two cats | tres animales = three animals
+fr | Add *-s*, but don't pronounce it: you hear the plural in *les* or *des*. Nouns in *-eau* take *-x*, and many in *-al* become *-aux*. | deux chiens = two dogs | trois animaux = three animals
+de | There are several plurals: *-e*, *-er*, *-n*, *-en*, *-s*, sometimes with an umlaut or with no change at all. Learn it with each noun. | zwei Hunde = two dogs | zwei Vögel = two birds
+it | Don't add *-s*: change the last vowel. *-o* and *-e* become *-i*, and *-a* usually becomes *-e*. | due gatti = two cats | due mucche = two cows
+pt | Add *-s* after a vowel and *-es* after *r* or *z*. Nouns in *-ão* often take *-ões*, and those in *-al* take *-ais*. | dois gatos = two cats | três animais = three animals
+
+## En ville | There is, there are
+es | *Hay* means both “there is” and “there are”. To say where a specific thing is, use *está* or *están*. | Hay un banco aquí. = There is a bank here. | El banco está aquí. = The bank is here.
+fr | *Il y a* means both “there is” and “there are”. For a question, say *y a-t-il*, or *est-ce qu'il y a*. | Il y a une banque ici. = There is a bank here. | Il y a deux magasins. = There are two stores.
+de | *Es gibt* means both “there is” and “there are”. The noun that follows is an object, so the masculine takes *einen*. | Es gibt einen Park. = There is a park. | Gibt es hier ein Hotel? = Is there a hotel here?
+it | Say *c'è* for “there is” and *ci sono* for “there are”. For a question, only your voice changes. | C'è una banca qui. = There is a bank here. | Ci sono due negozi. = There are two stores.
+pt | “There is” and “there are” are the same: *tem* in speech, *há* in writing. | Tem um banco aqui. = There is a bank here. | Há duas lojas. = There are two stores.
+
+## Se déplacer | By car, on foot
+es | Use *en* for a means of transport, with no article. The exception is *a pie*. | Voy en autobús. = I go by bus. | Vamos a pie. = We go on foot.
+fr | Use *en* for a vehicle you sit inside and *à* for walking or riding: *à pied*, *à vélo*. There is no article. | Je vais en autobus. = I go by bus. | Nous allons à pied. = We go on foot.
+de | Use *mit* with the article: *mit dem* for masculine and neuter, *mit der* for feminine. “On foot” is *zu Fuß*. | Ich fahre mit dem Bus. = I go by bus. | Wir gehen zu Fuß. = We go on foot.
+it | Use *in* for a means of transport, with no article. The exception is *a piedi*. | Vado in autobus. = I go by bus. | Andiamo a piedi. = We go on foot.
+pt | Use *de* for a means of transport, with no article. The exception is *a pé*. | Eu vou de ônibus. = I go by bus. | Nós vamos a pé. = We go on foot.
+
+## Le temps qui passe | Telling the time
+es | Say *es la una*, then *son las dos*, *son las tres*… Add minutes with *y* and take them away with *menos*. | Son las tres. = It is three o'clock. | Son las dos y media. = It is half past two.
+fr | Say *il est* + number + *heures*; never leave out *heures*. For “half past”, add *et demie*; for “to”, use *moins*. | Il est trois heures. = It is three o'clock. | Il est deux heures et demie. = It is half past two.
+de | Start with *es ist*. Watch out for the half hour: *halb drei* means half past two, because you are halfway to three. | Es ist drei Uhr. = It is three o'clock. | Es ist halb drei. = It is half past two.
+it | Say *è l'una*, then *sono le due*, *sono le tre*… Add minutes with *e* and take them away with *meno*. | Sono le tre. = It is three o'clock. | Sono le due e mezza. = It is half past two.
+pt | Say *é uma hora*, then *são duas horas*, *são três horas*… Add the minutes with *e*. | São três horas. = It is three o'clock. | São duas e meia. = It is half past two.
+
+## La semaine | On Monday, on Mondays
+es | There is no word for “on”: *el lunes* means “on Monday” and *los lunes* means “on Mondays”. Days have no capital letter. | Trabajo el lunes. = I work on Monday. | Trabajo los lunes. = I work on Mondays.
+fr | There is no word for “on”. *Lundi* means “on Monday” and *le lundi* means “on Mondays”. Days have no capital letter. | Je travaille lundi. = I work on Monday. | Je travaille le lundi. = I work on Mondays.
+de | “On” is *am*. For a habit, add *-s* to the day and drop the capital letter: *montags*, “on Mondays”. | Ich arbeite am Montag. = I work on Monday. | Ich arbeite montags. = I work on Mondays.
+it | There is no word for “on”. *Lunedì* alone means “on that Monday”; *il lunedì* is a habit. In a sentence, days have no capital letter. | Lavoro lunedì. = I work on Monday. | Lavoro il lunedì. = I work on Mondays.
+pt | “On” is *na* before a day in *-feira*, and *às* for a habit. *Sábado* and *domingo* are masculine: *no sábado*, *aos sábados*. | Eu trabalho na segunda. = I work on Monday. | Eu trabalho aos sábados. = I work on Saturdays.
+
+## La météo | Talking about the weather
+es | Spanish often uses *hace*, “it makes”: *hace calor*, *hace viento*. For rain and snow, one verb is enough, with no word for “it”. | Hace frío. = It is cold. | Llueve mucho. = It rains a lot.
+fr | French says “it makes”: *il fait froid*, *il fait beau*. For rain and snow, one verb is enough: *il pleut*, *il neige*. | Il fait froid. = It is cold. | Il y a du vent. = It is windy.
+de | It works as in English: *es ist* + adjective. For rain and snow, German has no “-ing” form: *es regnet* also means “it is raining”. | Es ist kalt. = It is cold. | Es regnet. = It is raining.
+it | Say *fa*, “it makes”, for hot and cold, and *c'è*, “there is”, for sun and wind. For rain, one verb is enough. | Fa freddo. = It is cold. | C'è il sole. = It is sunny.
+pt | Say *está* for the weather right now and *faz* for what is usual. There is no word for “it”. For “-ing”, add *-ndo*. | Está frio. = It is cold. | Está chovendo. = It is raining.
+
+## Les vêtements | Matching the adjective
+es | The adjective takes the gender and number of the noun: *-o*, *-a*, *-os*, *-as*. Those in *-e* only change in the plural. | un abrigo caro = an expensive coat | zapatos caros = expensive shoes
+fr | The adjective matches the noun: *-e* for the feminine, *-s* for the plural. Most follow the noun, but short common ones like *petit*, *grand* and *beau* go before it. | un petit manteau = a small coat | des chaussures neuves = new shoes
+de | After *sein*, “to be”, the adjective doesn't change. Before a noun, it takes an ending, such as *-e* in the plural without an article. | Die Schuhe sind neu. = The shoes are new. | neue Schuhe = new shoes
+it | The adjective matches the noun: *-o*, *-a*, *-i*, *-e*. Those in *-e*, like *verde*, take *-i* in the plural for both genders. | un cappotto nuovo = a new coat | scarpe nuove = new shoes
+pt | The adjective matches the noun in gender and number: *-o*, *-a*, *-os*, *-as*. Those in *-e* only change in the plural. | um casaco caro = an expensive coat | sapatos caros = expensive shoes
+
+## Le corps | Saying it hurts
+es | *Doler* works like *gustar*: *me duele* for one thing, *me duelen* for several. Use “the” with body parts, not “my”. | Me duele la cabeza. = My head hurts. | Me duelen los pies. = My feet hurt.
+fr | Say *avoir mal à*, “to have pain at”, with “the” instead of “my”. *À* + *le* becomes *au*, and *à* + *les* becomes *aux*. | J'ai mal au pied. = My foot hurts. | J'ai mal à la tête. = My head hurts.
+de | The body part “does hurt”: *tut weh* for one, *tun weh* for several. You can also add *-schmerzen*, “pains”, to the noun. | Mein Fuß tut weh. = My foot hurts. | Ich habe Kopfschmerzen. = I have a headache.
+it | The body part “hurts me”: *mi fa male* for one, *mi fanno male* for several. Use “the”, not “my”. You can also say *ho mal di*. | Mi fa male il piede. = My foot hurts. | Ho mal di testa. = I have a headache.
+pt | Say *estou com dor de* + body part, “I am with pain of”. For one body part, you can also say *meu pé está doendo*. | Estou com dor de cabeça. = I have a headache. | Meu pé está doendo. = My foot hurts.
+
+## Chez le médecin | Saying no
+es | Just put *no* before the verb: there is no “don't”. A double negative is correct: with *nada* or *nunca* after the verb, keep *no* in front. | No estoy enfermo. = I am not sick. | No como nada. = I don't eat anything.
+fr | Put *ne* before the verb and *pas* after it. *Ne* becomes *n'* before a vowel. In speech, *ne* often disappears, but *pas* stays. | Je ne suis pas malade. = I am not sick. | Elle n'a pas de fièvre. = She doesn't have a fever.
+de | There is no “don't”. *Nicht* negates a verb or an adjective. *Kein* means “no” or “not a” before a noun, and takes the same endings as *ein*. | Ich bin nicht krank. = I am not sick. | Ich habe kein Fieber. = I don't have a fever.
+it | Just put *non* before the verb: there is no “don't”. A double negative is correct: with *niente* or *mai* after the verb, keep *non* in front. | Non sono malato. = I am not sick. | Non mangio niente. = I don't eat anything.
+pt | Just put *não* before the verb: there is no “don't”. A double negative is correct: with *nada* after the verb, keep *não* in front. | Eu não estou doente. = I am not sick. | Eu não como nada. = I don't eat anything.
+
+## Les émotions | Saying how you feel
+es | For a feeling of the moment, use *estar*, and match the adjective to the person. For fear, Spanish says “to have fear”, with *tener*. | Ella está triste. = She is sad. | Tengo miedo. = I am afraid.
+fr | Use *être* and match the adjective to the person: *content*, *contente*. For fear, hunger and thirst, French says “to have”, with *avoir*. | Elle est contente. = She is happy. | J'ai peur. = I am afraid.
+de | Use *sein* with an adjective that doesn't change. For fear, say “to have fear”: *Angst* is a noun, so it takes a capital letter. | Sie ist traurig. = She is sad. | Ich habe Angst. = I am afraid.
+it | Use *essere*, “to be”, and match the adjective: *contento*, *contenta*. *Triste* is the same for both genders. For fear, say “to have fear”. | Lei è contenta. = She is happy. | Ho paura. = I am afraid.
+pt | For a feeling of the moment, use *estar*. Fear, hunger and sleepiness use *estar com*, “to be with”. | Ela está triste. = She is sad. | Estou com medo. = I am afraid.
+
+## Ma journée | Getting up, washing
+es | These verbs need *me*, *te*, *se*, *nos*, *se* before the verb, like “myself”, “yourself”. In the infinitive, the pronoun joins the end: *levantarse*. | Me levanto temprano. = I get up early. | Quiero ducharme. = I want to take a shower.
+fr | These verbs need *me*, *te*, *se*, *nous*, *vous*, *se* before the verb, like “myself”, “yourself”. Before a vowel, say *m'*, *t'*, *s'*. | Je me lève tôt. = I get up early. | Elle s'habille. = She gets dressed.
+de | Some of these verbs need *mich*, *dich*, *sich*, like “myself”. Others split in two, like “get up”: *aufstehen* gives *ich stehe auf*. | Ich stehe früh auf. = I get up early. | Ich wasche mich. = I wash myself.
+it | These verbs need *mi*, *ti*, *si*, *ci*, *vi*, *si* before the verb, like “myself”, “yourself”. In the infinitive, the pronoun joins the end: *alzarsi*. | Mi alzo presto. = I get up early. | Voglio lavarmi. = I want to wash.
+pt | In speech, many of these verbs have no pronoun. When there is one, like *me* or *se*, Brazilians often put it before the verb. | Eu acordo cedo. = I wake up early. | Eu me levanto cedo. = I get up early.
+
+## Le travail | Saying your job
+es | Unlike in English, there is no “a” before a job. Add *un* or *una* only when there is an adjective. | Soy médico. = I am a doctor. | Es un buen médico. = He is a good doctor.
+fr | There is no “a” before a job, unless you add an adjective. The feminine often changes: *infirmier*, *infirmière*. | Je suis médecin. = I am a doctor. | C'est un bon médecin. = He is a good doctor.
+de | Unlike in English, there is no “a” before a job. For a woman, you often add *-in*. | Ich bin Arzt. = I am a doctor. | Sie ist Lehrerin. = She is a teacher.
+it | With *essere*, there is no “a” before the job. With *fare*, very common too, you need “the”: “I do the doctor”. | Sono medico. = I am a doctor. | Lui fa il medico. = He is a doctor.
+pt | Unlike in English, there is no “a” before a job. Use *ser*, not *estar*. | Eu sou médico. = I am a doctor. | Ela é professora. = She is a teacher.
+
+## À l'école | This, that, these, those
+es | *Este* and *esta* mean “this”, *ese* and *esa* mean “that”. In the plural: *estos*, *estas*, *esos*, *esas*. | este libro = this book | esas chicas = those girls
+fr | *Ce* is masculine, *cette* feminine, *ces* plural. Before a vowel, *ce* becomes *cet*. They mean both “this” and “that”; to be precise, add *-ci* or *-là*. | ce livre = this book | cet hôtel = this hotel
+de | “This” is *dieser* for masculine, *diese* for feminine and plural, *dieses* for neuter. The endings are like those of *der*, *die*, *das*. | dieses Buch = this book | diese Schule = this school
+it | *Questo* means “this” and matches like an adjective. *Quello* means “that” and changes like “the”: *quel*, *quei*, *quella*. | questo libro = this book | quel libro = that book
+pt | *Este* and *esta* mean “this”, *aquele* and *aquela* “that, over there”. In speech, people mostly say *esse* and *essa* for “this” and “that”. | esse livro = this book | aquela escola = that school over there
+
+## Faire des achats | How much, how many
+es | With a verb, *cuánto* never changes. Before a noun, it matches: *cuánta* for “how much”, *cuántos* and *cuántas* for “how many”. | ¿Cuánto cuesta? = How much does it cost? | ¿Cuántas camisas? = How many shirts?
+fr | *Combien* means both “how much” and “how many”. Before a noun, add *de*, or *d'* before a vowel. | Combien ça coûte ? = How much does it cost? | Combien de chemises ? = How many shirts?
+de | As in English, there are two forms: *wie viel* is “how much” and *wie viele* is “how many”. | Wie viel kostet das? = How much does it cost? | Wie viele Hemden? = How many shirts?
+it | With a verb, *quanto* never changes. Before a noun, it matches: *quanta* for “how much”, *quanti* and *quante* for “how many”. | Quanto costa? = How much does it cost? | Quante camicie? = How many shirts?
+pt | With a verb, *quanto* never changes. Before a noun, it matches: *quanta* for “how much”, *quantos* and *quantas* for “how many”. | Quanto custa? = How much does it cost? | Quantas camisas? = How many shirts?
+
+## Cuisiner | Giving instructions
+es | To someone close, you usually use the *él* form of the verb: *corta*. A few verbs are irregular: *pon*, *haz*, *ven*. | Corta el pan. = Cut the bread. | Pon la mesa. = Set the table.
+fr | Use the *tu* or *vous* form without the pronoun. With *-er* verbs, the *tu* form also loses its *-s*: *tu coupes*, but *coupe*. | Coupe le pain. = Cut the bread. | Les enfants, coupez le pain. = Cut the bread, children.
+de | With *du*, drop *du* and *-st*: *du schneidest* gives *schneide*. With *Sie*, put the verb first and keep the pronoun: *schneiden Sie*. | Schneide das Brot. = Cut the bread. | Schneiden Sie das Brot, bitte. = Please cut the bread.
+it | To someone close, *-are* verbs end in *-a* and the others in *-i*. To several people, use the *voi* form. | Taglia il pane. = Cut the bread. | Ragazzi, aprite la porta. = Open the door, children.
+pt | The written form is *corte*, but in speech you often hear *corta*. Both are understood everywhere. | Corte o pão. = Cut the bread. | Lave as maçãs. = Wash the apples.
+
+## Fruits et légumes | A lot, few, very
+es | Before a noun, *mucho* and *poco* match it, with no word for “of”. Before an adjective, “very” is *muy*. | muchas manzanas = a lot of apples | muy dulce = very sweet
+fr | Words of quantity take *de*, never *des*: *beaucoup de*, *peu de*, *trop de*. Before an adjective, “very” is *très* and “too” is *trop*. | beaucoup de pommes = a lot of apples | très sucré = very sweet
+de | *Viel* is “much” and *viele* is “many”. “Too” is *zu*: *zu viel*, *zu viele*. Before an adjective, “very” is *sehr*. | viele Äpfel = many apples | zu viel Zucker = too much sugar
+it | Before a noun, *molto*, *poco* and *troppo* match it, with no word for “of”. Before an adjective, they never change, and *molto* means “very”. | molte mele = a lot of apples | molto dolce = very sweet
+pt | Before a noun, *muito* and *pouco* match it, with no word for “of”. Before an adjective, *muito* means “very” and never changes. | muitas maçãs = a lot of apples | muito doce = very sweet
+
+## Partir en voyage | Cities and countries
+es | With a verb of movement, put *a* before a city or a country. To say where you are, use *en*, for both “in” and “at”. | Voy a España. = I am going to Spain. | Vivo en Madrid. = I live in Madrid.
+fr | “To” and “in” are the same word. Use *à* for a city, *en* for a feminine country, often in *-e*, *au* for a masculine one and *aux* for a plural one. | Je vais en France. = I am going to France. | J'habite à Paris. = I live in Paris.
+de | Use *nach* for where you are going and *in* for where you are. A few countries have an article: *in die Schweiz*. | Ich fahre nach Italien. = I am going to Italy. | Ich wohne in Berlin. = I live in Berlin.
+it | “To” and “in” are the same word here: *a* for a city and *in* for a country. | Vado in Francia. = I am going to France. | Abito a Roma. = I live in Rome.
+pt | Use *para* for where you are going and *em* for where you are. Many countries have an article: *no Brasil*, *na Itália*. | Vou para a Itália. = I am going to Italy. | Moro no Brasil. = I live in Brazil.
+
+## À l'hôtel | Asking politely
+es | *Quiero*, “I want”, is direct. To be more polite, say *quisiera* or *me gustaría*, “I would like”, and add *por favor*. | Quisiera una habitación. = I would like a room. | La llave, por favor. = The key, please.
+fr | *Je veux* can sound rude. Say *je voudrais*, “I would like”, and add *s'il vous plaît*, or *s'il te plaît* to someone close. | Je voudrais une chambre. = I would like a room. | La clé, s'il vous plaît. = The key, please.
+de | *Ich will*, “I want”, can sound rude. Say *ich möchte* or *ich hätte gern*, “I would like”, and add *bitte*. | Ich möchte ein Zimmer. = I would like a room. | Den Schlüssel, bitte. = The key, please.
+it | *Voglio*, “I want”, can sound rude. Say *vorrei*, “I would like”, and add *per favore*. | Vorrei una camera. = I would like a room. | La chiave, per favore. = The key, please.
+pt | *Eu quero*, “I want”, is direct. To be more polite, say *eu queria* or *eu gostaria de*, “I would like”, and add *por favor*. | Eu queria um quarto. = I would like a room. | A chave, por favor. = The key, please.
+
+## À l'aéroport | Where, when, why
+es | Question words have an accent: *dónde*, *cuándo*, *cómo*, *qué*. *Por qué* asks why, *porque* answers because. | ¿Dónde está el avión? = Where is the plane? | ¿Cuándo llega? = When does it arrive?
+fr | The question word comes first: *où*, *quand*, *comment*, *pourquoi*. *Où* has an accent, unlike *ou*, which means “or”. *Parce que* answers *pourquoi*. | Où est l'avion ? = Where is the plane? | Quand partons-nous ? = When do we leave?
+de | The question word comes first and the verb right after. *Wo* asks where you are, *wohin* where you are going, *woher* where you come from. *Wer* means “who”! | Wo ist das Flugzeug? = Where is the plane? | Wann fliegen wir? = When do we fly?
+it | The question word comes first: *dove*, *quando*, *come*. *Perché* means both “why” and “because”. | Dov'è l'aereo? = Where is the plane? | Quando partiamo? = When do we leave?
+pt | Say *onde*, *quando*, *como*. *Por que*, in two words, asks why; *porque*, in one word, means “because”. | Onde está o avião? = Where is the plane? | Quando ele chega? = When does he arrive?
+
+## La nature | More, less, as
+es | There is no ending like “-er”: say *más* or *menos* + adjective + *que*. “As… as” is *tan… como*. Remember *mejor*, better, and *peor*, worse. | más alto que = taller than | tan bonito como = as pretty as
+fr | There is no ending like “-er”: say *plus* or *moins* + adjective + *que*. “As… as” is *aussi… que*. “Better” is *meilleur* for a noun and *mieux* for a verb. | plus grand que = taller than | aussi beau que = as beautiful as
+de | Add *-er*, as in English, but to long words too, sometimes with an umlaut. “Than” is *als*. Remember *besser*, better. | größer als = bigger than | schöner als = more beautiful than
+it | There is no ending like “-er”: say *più* or *meno* + adjective + *di*, “than”. *Di* merges with the article: *del*, *della*. Remember *migliore*, better. | più alto di me = taller than me | meno freddo = less cold
+pt | There is no ending like “-er”: say *mais* or *menos* + adjective + *que* or *do que*. But “bigger” is *maior* and “better” is *melhor*. | mais alto do que = taller than | maior que = bigger than
+
+## Le sport | Always, often, never
+es | *Siempre* and *nunca* go before the verb. If *nunca* comes after, add *no* before the verb. | Siempre corro. = I always run. | Nunca pierdo. = I never lose.
+fr | These words go after the verb, not before it as in English. “Never” is *ne… jamais*, which replaces *pas*. | Je cours souvent. = I often run. | Nous ne perdons jamais. = We never lose.
+de | *Immer*, *oft* and *nie* go after the verb, not before it as in English. With *nie*, “never”, don't add *nicht*. | Ich laufe oft. = I often run. | Wir verlieren nie. = We never lose.
+it | *Sempre* and *spesso* go after the verb, not before it as in English. “Never” is *non… mai*, around the verb. | Corro sempre. = I always run. | Non perdo mai. = I never lose.
+pt | As in English, *sempre* and *nunca* go before the verb. With *nunca* there, don't add *não*. | Eu sempre corro. = I always run. | Eu nunca perco. = I never lose.
+
+## Musique et cinéma | It, him, her, them
+es | *Lo*, *la*, *los*, *las* replace a noun and go before the conjugated verb. With an infinitive, you can attach them to the end. | Lo veo. = I see it. | Quiero escucharla. = I want to listen to it.
+fr | *Le*, *la*, *les* also mean “him”, “her”, “it” and “them”. They go before the verb, and *le* and *la* become *l'* before a vowel. | Je le vois. = I see him. | Nous les écoutons. = We listen to them.
+de | Use *ihn* for masculine, *sie* for feminine and plural, *es* for neuter. Things follow their gender: a movie is *ihn*, not *es*. | Ich sehe ihn. = I see him. | Ich höre sie. = I hear her.
+it | *Lo*, *la*, *li*, *le* mean “it”, “him”, “her” or “them” and go before the verb. With an infinitive, they join the end: *vederlo*. | Lo vedo. = I see him. | Voglio vederlo. = I want to see it.
+pt | In speech, people say *ele* or *ela* after the verb, or nothing at all. In writing, use *o* and *a*. | Eu vejo ele. = I see him. | Você viu o filme? Eu vi. = Did you see the movie? I saw it.
+
+## Téléphone et internet | I am doing
+es | Use *estar* + *-ando* for *-ar* verbs, or *-iendo* for the others. It is only for right now: unlike in English, not for a future plan. | Estoy hablando. = I am talking. | Está escribiendo. = He is writing.
+fr | There is no “-ing” form for this: *je parle* means both “I speak” and “I am speaking”. To insist, say *être en train de* + infinitive. | Je parle. = I am speaking. | Il est en train d'écrire. = He is in the middle of writing.
+de | There is no “-ing” form: *ich schreibe* means both “I write” and “I am writing”. Add *gerade* to stress “right now”. | Ich schreibe gerade. = I am writing right now. | Er telefoniert gerade. = He is on the phone right now.
+it | Use *stare* + *-ando* for *-are* verbs, or *-endo* for the others. It is only for right now, and the simple present is also possible. | Sto parlando. = I am talking. | Sta scrivendo. = He is writing.
+pt | Use *estar* + *-ando*, *-endo* or *-indo*. In Brazil, it works almost exactly like “to be” + “-ing” for what is happening now. | Estou falando. = I am talking. | Ele está escrevendo. = He is writing.
+
+## Décrire quelqu'un | The tallest
+es | Say *el más* or *la más* + adjective, then *de* for the group, not a word for “in”. To say “really very”, you can add *-ísimo*. | la más alta de la clase = the tallest in the class | Es altísimo. = He is very, very tall.
+fr | Say *le plus*, *la plus* or *les plus* + adjective, then *de* for the group, not a word for “in”. “The best” is *le meilleur* or *la meilleure*. | la plus grande de la classe = the tallest in the class | mon meilleur ami = my best friend
+de | Before a noun, add *-ste* with the article: *der schönste*. After the verb “to be”, say *am* + *-sten*. | der kleinste Hund = the smallest dog | Er ist am größten. = He is the tallest.
+it | Say *il più* or *la più* + adjective, then *di* for the group, not a word for “in”. For “really very”, add *-issimo*. | la più alta della classe = the tallest in the class | È altissimo. = He is very, very tall.
+pt | Say *o mais* or *a mais* + adjective, then *de* for the group, not a word for “in”. “The biggest” is *o maior*, “the best” is *o melhor*. | a mais alta da turma = the tallest in the class | o melhor amigo = the best friend
+
+## Entre amis | With me, for you
+es | After a small word like *para*, say *mí*, *ti*, *él*, *ella*. With *con*, there are two special forms: *conmigo* and *contigo*. | para ti = for you | Ven conmigo. = Come with me.
+fr | After a small word like *avec* or *pour*, say *moi*, *toi*, *lui*, *elle*, *nous*, *vous*, *eux*, *elles*. | pour toi = for you | Viens avec moi. = Come with me.
+de | The pronoun depends on the small word: after *mit*, say *mir*, *dir*; after *für*, say *mich*, *dich*. | für dich = for you | Komm mit mir. = Come with me.
+it | After a small word like *con*, *per* or *di*, say *me*, *te*, *lui*, *lei*, *noi*, *voi*, *loro*. | per te = for you | Vieni con me. = Come with me.
+pt | After *para*, say *mim* and *você*. With *com*, there are special forms: *comigo*, “with me”, and *conosco*, “with us”. | para você = for you | Venha comigo. = Come with me.
+
+## Faire la fête | Suggesting something
+es | *Vamos a* + verb means “let's”. You can also ask *¿por qué no?* followed by the “we” form. | ¡Vamos a bailar! = Let's dance! | ¿Por qué no cantamos? = Why don't we sing?
+fr | For “let's”, use the *nous* form without *nous*: *dansons*. In speech, you often hear *on* with a question: *on danse ?* | Dansons ! = Let's dance! | On chante ? = Shall we sing?
+de | For “let's”, put the verb before *wir*, as in a question, but with a firm tone. *Lass uns* also works when you speak to one person. | Tanzen wir! = Let's dance! | Lass uns singen! = Let's sing!
+it | For “let's”, the *noi* form is enough, with nothing to add. You can also ask *perché non*, “why don't we”. | Balliamo! = Let's dance! | Perché non cantiamo? = Why don't we sing?
+pt | *Vamos* + verb means “let's”. In speech, you also hear *bora*, more casual, with the same meaning. | Vamos dançar! = Let's dance! | Vamos cantar? = Shall we sing?
+
+## Raconter le passé | The past in short
+es | For a finished action, there is no “did”: the verb ending changes. With “I”, it ends in *-é* or *-í*; with “he” or “she”, in *-ó* or *-ió*. | Ayer comí pizza. = Yesterday I ate pizza. | Llamó anoche. = He called last night.
+fr | Use *avoir* + participle: *j'ai mangé* means both “I ate” and “I have eaten”. A few verbs, like *aller* and *venir*, take *être*, and the participle then matches the person. | Hier, j'ai dormi. = Yesterday, I slept. | Elle est venue. = She came.
+de | In speech, use *haben* or *sein* with a participle at the end. *Ich habe gespielt* means both “I played” and “I have played”. | Ich habe gestern gespielt. = I played yesterday. | Er ist gekommen. = He came.
+it | Use *avere* or *essere* + participle: *ho dormito* means both “I slept” and “I have slept”. Regular participles end in *-ato*, *-uto*, *-ito*. | Ieri ho dormito. = Yesterday, I slept. | È arrivata. = She arrived.
+pt | For a finished action, the verb is one word: *falei*, *comi*. As in English, there is no “have” to add, but there is no “did” either. | Ontem comi pizza. = Yesterday, I ate pizza. | Ele ligou. = He called.
+
+## Parler de l'avenir | The future in short
+es | The simplest way is *ir a* + infinitive, just like “going to”. Don't forget the *a*. | Voy a llamar. = I am going to call. | Vamos a comer. = We are going to eat.
+fr | The simplest way is *aller* + infinitive, just like “going to”. The other future is an ending: *j'appellerai*, “I will call”. | Je vais appeler. = I am going to call. | J'appellerai demain. = I will call tomorrow.
+de | The present is often enough with a word like *morgen*. Otherwise, use *werden*, “will”, and put the infinitive at the end. | Ich komme morgen. = I am coming tomorrow. | Ich werde anrufen. = I will call.
+it | The present is often enough with a word like *domani*. There is no word for “will”: the future is an ending, *chiamerò*. | Domani lavoro. = I am working tomorrow. | Ti chiamerò. = I will call you.
+pt | The simplest way is *ir* + infinitive, just like “going to”, with nothing between the two. | Eu vou ligar. = I am going to call. | Nós vamos viajar. = We are going to travel.
+
+## Donner son avis | I think that
+es | Say *creo que* or *pienso que*. In English you can drop “that”, but *que* is required. After a negative, the next verb changes: *no creo que sea*. | Creo que es bueno. = I think it is good. | Tienes razón. = You are right.
+fr | Say *je pense que*, *je crois que* or *je trouve que*. You can drop “that” in English, but *que* is required. “To be right” is *avoir raison*. | Je pense que c'est bon. = I think it is good. | Tu as raison. = You are right.
+de | After *dass*, “that”, the verb goes to the end. As in English, you can drop *dass*: the word order then stays normal. | Ich denke, das ist gut. = I think that is good. | Ich glaube, dass er kommt. = I think that he is coming.
+it | In English you can drop “that”, but *che* is required. After *penso che* or *credo che*, the next verb usually takes a special form: *sia* instead of *è*. | Penso che sia vero. = I think it is true. | Hai ragione. = You are right.
+pt | *Acho que* is the most common way to give an opinion. In English you can drop “that”, but *que* is required. | Eu acho que é bom. = I think it is good. | Eu acho que não. = I don't think so.
+
+## En cas d'urgence | Don't do that
+es | To tell someone close not to do something, the vowel changes: *-ar* gives *no… -es*, and *-er* or *-ir* gives *no… -as*. | ¡No corras! = Don't run! | ¡No toques eso! = Don't touch that!
+fr | Put *ne* before the verb and *pas* after it. To someone close, use the *tu* form; to others, the *vous* form. | Ne cours pas ! = Don't run! | Les enfants, ne touchez pas ! = Don't touch, children!
+de | There is no “don't”: put *nicht* after the verb and its object, or *kein* before a noun. | Lauf nicht! = Don't run! | Hab keine Angst! = Don't be afraid!
+it | To someone close, say *non* + infinitive, that's all. To several people, say *non* + the *voi* form. | Non correre! = Don't run! | Ragazzi, non toccate! = Don't touch, children!
+pt | Put *não* before the form in *-e* for *-ar* verbs, or in *-a* for the others. | Não corra! = Don't run! | Não toque nisso! = Don't touch that!
+
+## Parler de soi
+es | Spanish has two verbs for “to be”. *Ser* says what you are: identity, origin, character. *Estar* says how or where you are: mood, health, place. | Soy curioso. = I am curious. | Estoy cansado. = I am tired.
+fr | *Être* is irregular, so learn its six forms by heart. The final *-s* and *-t* are silent: *es* and *est* sound the same. | Je suis fatigué. = I am tired. | Ils sont mariés. = They are married.
+de | *Sein* is irregular, so learn its forms by heart. *Sie ist* is “she is” and *sie sind* is “they are”. With a capital letter, *Sie sind* is the polite “you are”. | Ich bin müde. = I am tired. | Wir sind verheiratet. = We are married.
+it | *Io sono* and *loro sono* share the same form: the context makes the difference. The accent of *è*, “is”, matters, because *e* means “and”. | Sono stanco. = I am tired. | È curioso. = He is curious.
+pt | Portuguese has two verbs for “to be”. *Ser* says what you are; *estar* says how you feel or where you are. *Você* takes the same form as *ele*. | Eu sou curioso. = I am curious. | Eu estou cansado. = I am tired.
+
+## Ce qu'on possède
+es | *Tener* means “to have”, but it is also used for age, hunger and fear, where English uses “to be”. The *e* becomes *ie* in *tienes*, *tiene*, *tienen*. | Tengo diez años. = I am ten years old. | Tenemos hambre. = We are hungry.
+fr | *Avoir* is also used for age, hunger and fear, where English uses “to be”. Link the *s* like a “z” in *ils ont*, or it will sound like *ils sont*. | J'ai dix ans. = I am ten years old. | Nous avons faim. = We are hungry.
+de | *Haben* loses its *b* in *du hast* and *er hat*. Use it for hunger and fear, but say your age with *sein*, as in English. | Ich habe Hunger. = I am hungry. | Er hat ein Auto. = He has a car.
+it | The *h* of *ho*, *hai*, *ha*, *hanno* is silent. *Avere* means “to have”, but it is also used for age and hunger, where English uses “to be”. | Ho fame. = I am hungry. | Hanno due figli. = They have two children.
+pt | *Ele tem* and *eles têm* sound almost the same: in writing, the accent marks the plural. *Ter* is also used for age, where English uses “to be”. | Tenho dez anos. = I am ten years old. | Eles têm um carro. = They have a car.
+
+## Le ménage
+es | *Hacer* means both “to do” and “to make”. Only *yo hago* is irregular. The *h* is never pronounced. | Hago la cama. = I make the bed. | Hace frío. = It is cold.
+fr | *Faire* means both “to do” and “to make”. Watch *vous faites* and *ils font*. In *nous faisons*, *ai* sounds like the *e* in *le*. | Je fais le lit. = I make the bed. | Que fais-tu ? = What are you doing?
+de | *Machen* means “to do” and often “to make”. It is a perfect regular model: drop *-en*, then add *-e*, *-st*, *-t*, *-en*, *-t*, *-en*. | Was machst du? = What are you doing? | Ich mache das Bett. = I make the bed.
+it | *Fare* means both “to do” and “to make”. Double consonants, as in *facciamo* and *fanno*, are held longer. | Che cosa fai? = What are you doing? | Faccio una torta. = I am making a cake.
+pt | *Fazer* means both “to do” and “to make”. *Eu faço* takes a *ç* and *ele faz* has no final *e*. | Eu faço o jantar. = I make dinner. | O que você está fazendo? = What are you doing?
+
+## Sortir en ville
+es | *Ir* is very irregular and looks nothing like its infinitive. Add *a* before the destination; *a* + *el* becomes *al*. | Voy a la playa. = I go to the beach. | Vamos al parque. = We go to the park.
+fr | *Aller* changes completely: *je vais*, but *nous allons*. Say *à* before the destination; *à* + *le* becomes *au*. *Ça va ?* also means “how are you?”. | Je vais à la plage. = I go to the beach. | Nous allons au parc. = We go to the park.
+de | *Gehen* mostly means going on foot. By car, train or bike, say *fahren*; by plane, *fliegen*. | Ich gehe nach Hause. = I am going home. | Wir fahren nach Berlin. = We are going to Berlin.
+it | *Andare* changes its root: *vado*, *vai*, *va*, *vanno*, but *andiamo* and *andate*. Say *a* before a city and *in* before a country. | Vado a Roma. = I am going to Rome. | Andiamo in Italia. = We are going to Italy.
+pt | *Ir* is irregular: *vou*, *vai*, *vamos*, *vão*. *A* + *o* gives *ao*. In speech, you often hear *para* or *no* instead of *ao*. | Vou ao parque. = I go to the park. | Eles vão para casa. = They go home.
+
+## Vouloir et choisir
+es | The *e* of *querer* becomes *ie*, except in *queremos*. A second verb stays in the infinitive. With a person, *querer a* means “to love”. | Quiero dormir. = I want to sleep. | Quiero a mi madre. = I love my mother.
+fr | *Veux* and *veut* sound the same. A second verb follows in the infinitive, with nothing in between. *Je veux bien* is a friendly “yes, please”. | Je veux dormir. = I want to sleep. | Veux-tu un café ? = Do you want a coffee?
+de | Careful: *ich will* means “I want”, not “I will”! *Ich* and *er* share the same form. The other verb goes to the end, in the infinitive. | Ich will schlafen. = I want to sleep. | Er will ein Auto kaufen. = He wants to buy a car.
+it | *Volere* changes a lot: *voglio*, *vuoi*, *vuole*. *Gl* sounds like the “lli” in “million”. A second verb stays in the infinitive. | Voglio dormire. = I want to sleep. | Vuoi un caffè? = Do you want a coffee?
+pt | *Ele quer* has no final *e*. A second verb follows directly, in the infinitive, with no word for “to”. | Eu quero dormir. = I want to sleep. | Você quer um café? = Do you want a coffee?
+
+## Être capable
+es | The *o* of *poder* becomes *ue*, except in *podemos*. For a skill you have learned, like swimming, use *saber* instead. | No puedo venir. = I can't come. | Sé nadar. = I can swim.
+fr | *Pouvoir* means “can” for permission or possibility. For a skill you have learned, like swimming, French uses *savoir* instead. | Je ne peux pas venir. = I can't come. | Je sais nager. = I can swim.
+de | *Ich kann* and *er kann* are the same, and the umlaut appears in the plural: *wir können*. The other verb goes to the end. | Kannst du mir helfen? = Can you help me? | Ich kann schwimmen. = I can swim.
+it | *Potere* is irregular: *posso*, *puoi*, *può*. Don't forget the accent of *può*. For a skill you have learned, use *sapere* instead. | Posso entrare? = Can I come in? | So nuotare. = I can swim.
+pt | *Eu posso* is irregular, then *pode*, *podemos*, *podem*. For a skill you have learned, like swimming, use *saber* instead. | Posso entrar? = Can I come in? | Eu sei nadar. = I can swim.
+
+## Les obligations
+es | *Deber* is regular. In everyday speech, people more often say *tener que* + infinitive, just like “have to”. | Debo estudiar. = I must study. | Tengo que irme. = I have to leave.
+fr | *Devoir* means “must” or “have to”. *Ne pas devoir* means “must not”. You will also hear *il faut* + infinitive, with the same idea for everybody. | Je dois étudier. = I must study. | Il faut partir. = We have to leave.
+de | *Müssen* loses its umlaut in the singular: *ich muss*. Careful: *nicht müssen* means “not have to”. For “must not”, say *nicht dürfen*. | Ich muss arbeiten. = I must work. | Du musst nicht kommen. = You don't have to come.
+it | *Dovere* means “must” or “to have to”. It goes from *dov-* to *dev-*: *devo*, *devi*, *deve*, *devono*. Note the two *b*'s of *dobbiamo*. | Devo studiare. = I must study. | Dobbiamo partire. = We have to leave.
+pt | *Dever* means “must” and is regular. In speech, people more often say *ter que* or *precisar*, “to have to”. | Eu devo estudar. = I must study. | Tenho que ir. = I have to go.
+
+## Conversations
+es | *Hablar* is the model for *-ar* verbs: *-o*, *-as*, *-a*, *-amos*, *-an*. The ending is enough, so the pronoun is often dropped. | Hablo español. = I speak Spanish. | Hablan mucho. = They talk a lot.
+fr | *Parler* is the model for *-er* verbs: *-e*, *-es*, *-e*, *-ons*, *-ez*, *-ent*. *Parle*, *parles* and *parlent* sound exactly the same. | Je parle français. = I speak French. | Ils parlent trop. = They talk too much.
+de | The *e* of *sprechen* becomes *i* with *du* and *er*: *du sprichst*, *er spricht*. The other persons keep the *e*. | Sprichst du Deutsch? = Do you speak German? | Wir sprechen Französisch. = We speak French.
+it | *Parlare* is the model for *-are* verbs: *-o*, *-i*, *-a*, *-iamo*, *-ate*, *-ano*. In *parlano*, stress the beginning of the word. | Parlo italiano. = I speak Italian. | Parlano troppo. = They talk too much.
+pt | *Falar* is the model for *-ar* verbs: *-o*, *-a*, *-amos*, *-am*. *Você* and *ele* share the same ending, so people often keep the pronoun. | Eu falo português. = I speak Portuguese. | Vocês falam muito. = You both talk a lot.
+
+## Bien manger
+es | *Comer* is the model for *-er* verbs: *-o*, *-es*, *-e*, *-emos*, *-en*. *Comer* can also mean “to have lunch”. | Como pan. = I eat bread. | Comemos juntos. = We eat together.
+fr | *Manger* is regular, but keeps an *e* in *nous mangeons* so that the *g* stays soft. All verbs in *-ger* do the same. | Je mange une pomme. = I eat an apple. | Nous mangeons ensemble. = We eat together.
+de | The *e* of *essen* becomes *i* with *du* and *er*, which share the form *isst*. *Er isst*, “he eats”, sounds just like *er ist*, “he is”. | Er isst Brot. = He eats bread. | Esst ihr Fleisch? = Do you eat meat, you two?
+it | *Mangiare* is regular. Its *i* only keeps the *g* soft, as in “gentle”, and it is never doubled: *tu mangi*, *noi mangiamo*. | Mangio una mela. = I eat an apple. | Mangi troppo. = You eat too much.
+pt | *Comer* is the model for *-er* verbs: *-o*, *-e*, *-emos*, *-em*. *Comemos* means both “we eat” and “we ate”. | Eu como carne. = I eat meat. | Eles comem pão. = They eat bread.
+
+## Allées et venues
+es | *Venir* is conjugated almost like *tener*: *vengo*, *vienes*, *viene*. “To have just done” is *acabar de* + infinitive. | Vengo de Canadá. = I come from Canada. | Acabo de llegar. = I have just arrived.
+fr | Say *venir de* for where you come from. *Venir de* + infinitive means “to have just done”: a very handy form. | Je viens du Canada. = I come from Canada. | Il vient de partir. = He has just left.
+de | *Kommen* is regular in the present. Say *aus* for where you come from. “To have just done” is *gerade* with the past. | Ich komme aus Kanada. = I come from Canada. | Er ist gerade gegangen. = He has just left.
+it | *Venire* is irregular: *vengo*, *vieni*, *viene*, *vengono*. “To have just done” is *appena* with the past. | Vengo dal Canada. = I come from Canada. | Sono appena arrivato. = I have just arrived.
+pt | Only the accent separates *ele vem* and *eles vêm*. “To have just done” is *acabar de*, in the past, + infinitive. | Eu venho do Canadá. = I come from Canada. | Acabei de chegar. = I have just arrived.
+
+## Réfléchir
+es | The *e* of *pensar* becomes *ie*, except in *pensamos*. “To think about” is *pensar en*, not a word for “about”. | Pienso en ti. = I think about you. | Pensamos que sí. = We think so.
+fr | *Penser à* is to have someone or something on your mind. *Penser de* asks for an opinion. | Je pense à toi. = I think about you. | Que penses-tu du film ? = What do you think of the movie?
+de | *Denken* is regular in the present. “To think about” is *denken an*. After *dass*, the verb goes to the end. | Ich denke an dich. = I think about you. | Er denkt, dass es gut ist. = He thinks that it is good.
+it | *Pensare* is regular. “To think about” is *pensare a*. After *penso che*, the next verb usually takes a special form, like *sia*. | Penso a te. = I think about you. | Penso che sia facile. = I think it is easy.
+pt | *Pensar* is regular. “To think about” is *pensar em*. To give an opinion, Brazilians prefer *achar*. | Penso em você. = I think about you. | Acho que é fácil. = I think it is easy.
+
+## Les relations
+es | *Amar* is strong and rather solemn. In daily life, people say *te quiero*. Both need *a* before a person. For a thing, say *me gusta* or *me encanta*. | Te quiero. = I love you. | Ama a su hijo. = She loves her son.
+fr | With a person, *aimer* means “to love”; add *bien* and it becomes weaker: *je t'aime bien* is only “I like you”. | Je t'aime. = I love you. | Il aime danser. = He likes to dance.
+de | *Lieben* is only for true love. For “to like”, say *mögen*, and for an activity, add *gern* to the verb. | Ich liebe dich. = I love you. | Ich tanze gern. = I like to dance.
+it | *Ti amo* is for romantic love; to family and friends, say *ti voglio bene*. For a thing, say *mi piace*. | Ti amo. = I love you. | Mi piace la pizza. = I like pizza.
+pt | As with “to love”, Brazilians use *amar* even for things they adore. “To like” is *gostar de*, always with *de*. | Eu te amo. = I love you. | Eu gosto de música. = I like music.
+
+## Lire et s'informer
+es | *Leer* follows the *-er* verbs, with two *e*'s in *lees*, *lee*, *leemos* and *leen*. Pronounce both of them. | Leo un libro. = I read a book. | Ella lee mucho. = She reads a lot.
+fr | The singular forms sound the same: *lis*, *lis*, *lit*. The *s* is heard in the plural: *lisons*, *lisez*, *lisent*. | Je lis un livre. = I read a book. | Ils lisent beaucoup. = They read a lot.
+de | The *e* of *lesen* becomes *ie* with *du* and *er*, which share the form *liest*. *Ie* sounds like “ee”. | Du liest viel. = You read a lot. | Ich lese ein Buch. = I read a book.
+it | In *leggo* and *leggono*, the *g* is hard, as in “go”. In *leggi* and *legge*, it is soft, as in “gentle”. | Leggo un libro. = I read a book. | Leggi molto. = You read a lot.
+pt | Remember *leio*, *lê*, *lemos*, *leem*. The accent sets *lê* apart, and *leem* is now written without one. | Eu leio muito. = I read a lot. | Ele lê um livro. = He reads a book.
+
+## Écrire et créer
+es | *Escribir* is the model for *-ir* verbs: *-o*, *-es*, *-e*, *-imos*, *-en*. Only *-imos* is different from the *-er* verbs. | Escribo una carta. = I write a letter. | Escribimos mucho. = We write a lot.
+fr | The plural of *écrire* gains a *v*: *écrivons*, *écrivez*, *écrivent*. Say *à* before the person you write to. | J'écris une lettre. = I write a letter. | Elle écrit à son frère. = She writes to her brother.
+de | *Schreiben* is regular in the present. *Ei* sounds like “eye”. Say *an* before the person you write to. | Ich schreibe einen Brief. = I write a letter. | Sie schreibt an ihren Bruder. = She writes to her brother.
+it | *Scrivere* is the model for *-ere* verbs: *-o*, *-i*, *-e*, *-iamo*, *-ete*, *-ono*. *Sc* before *r* sounds like “sk”. | Scrivo una lettera. = I write a letter. | Scrivono bene. = They write well.
+pt | *Escrever* follows the *-er* verbs. Say *para* before the person you write to. | Eu escrevo uma carta. = I write a letter. | Ela escreve para o irmão. = She writes to her brother.
+
+## Les sciences
+es | “To know” has two verbs. *Saber* is for a fact or a skill; *conocer* is for a person or a place. *Sé* takes an accent, unlike *se*. | No lo sé. = I don't know. | Sabe cocinar. = He knows how to cook.
+fr | “To know” has two verbs. *Savoir* is for a fact or a skill; *connaître* is for a person, a place or a thing. | Je ne sais pas. = I don't know. | Elle sait cuisiner. = She knows how to cook.
+de | “To know” has two verbs. *Wissen* is for a fact, often followed by a sentence; *kennen* is for a person or a place. For a skill, say *können*. | Ich weiß es nicht. = I don't know. | Weißt du, wo er ist? = Do you know where he is?
+it | “To know” has two verbs. *Sapere* is for a fact or a skill; *conoscere* is for a person or a place. *So* and *sa* have no accent. | Non lo so. = I don't know. | Sa cucinare. = He knows how to cook.
+pt | “To know” has two verbs. *Saber* is for a fact or a skill; *conhecer* is for a person or a place. Only *eu sei* is irregular here. | Eu não sei. = I don't know. | Ela sabe cozinhar. = She knows how to cook.
+
+## La justice
+es | *Yo digo* is irregular and the *e* becomes *i*, except in *decimos*. When you tell someone something, add *me*, *te*, *le*… before the verb. | Digo la verdad. = I tell the truth. | ¿Qué dices? = What are you saying?
+fr | *Dire* means both “to say” and “to tell”. Watch *vous dites*, without *-ez*, like *vous faites* and *vous êtes*. | Je dis la vérité. = I tell the truth. | Que dis-tu ? = What are you saying?
+de | *Sagen* is completely regular. With *dass*, the verb goes to the end of the sentence. | Sie sagt nichts. = She says nothing. | Er sagt, dass er kommt. = He says that he is coming.
+it | *Dire* means both “to say” and “to tell”. It has the root *dic-*, except in *dite*. *C* is hard in *dico*, but sounds like “ch” in *dici*. | Dico la verità. = I tell the truth. | Che cosa dici? = What are you saying?
+pt | *Dizer* means “to say” or “to tell”. *Eu digo* takes a *g*, and *ele diz* has no final *e*. In speech, people often use *falar* instead. | Eu digo a verdade. = I tell the truth. | Ele diz que sim. = He says yes.
+
+## Autour du monde
+es | *Conocer* means to know a person or a place, and also to meet someone for the first time. Only *conozco* is irregular. Add *a* before a person. | Conozco a tu hermano. = I know your brother. | ¿Conoces Madrid? = Do you know Madrid?
+fr | Use *connaître* for a person or a place, never before a whole sentence: for that, say *savoir*. *Il connaît* traditionally takes a circumflex accent. | Je connais ton frère. = I know your brother. | Connais-tu Paris ? = Do you know Paris?
+de | *Kennen* means to know a person, a place or a thing. For a fact, say *wissen*. *Kennen* is never followed by a whole sentence. | Ich kenne deinen Bruder. = I know your brother. | Kennst du Berlin? = Do you know Berlin?
+it | *Conoscere* is for people and places. *Sc* sounds like “sk” in *conosco* and like “sh” in *conosci*. | Conosco tuo fratello. = I know your brother. | Conosci Roma? = Do you know Rome?
+pt | *Conhecer* is to know a person or a place, and also to meet someone for the first time. *Eu conheço* takes a *ç*. *Nh* sounds like the “ny” in “canyon”. | Eu conheço seu irmão. = I know your brother. | Você conhece o Rio? = Do you know Rio?
+
+## Prendre son temps
+es | *Tomar* is regular and means “to take”, but also “to drink”. In Spain, *coger* is common; in Latin America it can be vulgar, so avoid it. | Tomo el autobús. = I take the bus. | ¿Tomas café? = Do you drink coffee?
+fr | *Prendre* means “to take”, but you also use it for food and drink. The *d* disappears in *prenons*, *prenez*, *prennent*. | Je prends l'autobus. = I take the bus. | Prends-tu un café ? = Are you having a coffee?
+de | The *e* of *nehmen* becomes *i* and the *m* doubles: *du nimmst*, *er nimmt*. The other persons are regular. | Ich nehme den Bus. = I take the bus. | Nimmst du Zucker? = Do you take sugar?
+it | *Prendere* means “to take”, but it is also how you order food and drink. “To take a break” uses *fare*: *fare una pausa*. | Prendo il treno. = I take the train. | Prendi un caffè? = Are you having a coffee?
+pt | In Brazil, “to take” is *pegar* for an object or a bus, and *tomar* for a drink, a medicine or a shower. | Eu pego o ônibus. = I take the bus. | Ela toma café. = She drinks coffee.
+
+## La mémoire
+es | You can choose between two verbs. *Acordarse de* takes *me*, *te*, *se* and needs *de*. *Recordar* is used alone, without *de*. | Me acuerdo de ti. = I remember you. | Recuerdo tu nombre. = I remember your name.
+fr | *Se souvenir* is conjugated like *venir*, with a pronoun and *de*. *Se rappeler* has the same meaning, without *de*. | Je me souviens de toi. = I remember you. | Te souviens-tu ? = Do you remember?
+de | *Sich erinnern* needs *mich*, *dich*, *sich*, *uns*, *euch*, *sich*: “I remind myself”. Add *an* before what you remember. | Ich erinnere mich an dich. = I remember you. | Erinnerst du dich? = Do you remember?
+it | *Ricordarsi di* takes *mi*, *ti*, *si*, *ci*, *vi*, *si*. *Ricordare* alone, with no pronoun and no *di*, has the same meaning. | Mi ricordo di te. = I remember you. | Ricordo il suo nome. = I remember his name.
+pt | The full form is *lembrar-se de*, but in speech the pronoun often disappears: *eu lembro de*. In Brazil, it goes before the verb. | Eu me lembro de você. = I remember you. | Você lembra o nome? = Do you remember the name?
+
+## Bien dormir
+es | The *o* of *dormir* becomes *ue*, except in *dormimos*. “To be sleepy” is *tener sueño*, literally “to have sleep”. | Duermo bien. = I sleep well. | Dormimos aquí. = We sleep here.
+fr | *Dormir* loses its *m* in the singular: *je dors*, *il dort*. “To be sleepy” is *avoir sommeil*, literally “to have sleep”. | Je dors bien. = I sleep well. | Ils dorment encore. = They are still sleeping.
+de | The *a* of *schlafen* takes an umlaut with *du* and *er*: *du schläfst*, *er schläft*. But *ihr schlaft* has none. | Ich schlafe gut. = I sleep well. | Er schläft noch. = He is still sleeping.
+it | *Dormire* is the model for *-ire* verbs: *-o*, *-i*, *-e*, *-iamo*, *-ite*, *-ono*. “To be sleepy” is *avere sonno*. | Dormo bene. = I sleep well. | Dormite qui? = Are you both sleeping here?
+pt | Only *eu durmo* changes, with a *u*. The other forms keep the *o*. “To be sleepy” is *estar com sono*. | Eu durmo bem. = I sleep well. | Ele dorme pouco. = He sleeps little.
+
+## Souvenirs de voyage
+es | For *-ar* verbs, the past ends in *-é*, *-aste*, *-ó*, *-amos*, *-aron*. The accent matters: *viajo* is “I travel”, *viajó* is “he traveled”. | Viajé a México. = I traveled to Mexico. | Viajaron juntos. = They traveled together.
+fr | Use *avoir* + participle. For *-er* verbs, the participle ends in *-é*: *voyagé*. It sounds just like the infinitive. | J'ai beaucoup voyagé. = I have traveled a lot. | Ils ont voyagé ensemble. = They traveled together.
+de | Verbs of movement form their past with *sein*, not *haben*: “I am traveled”. The participle, here *gereist*, goes to the end. | Ich bin nach Italien gereist. = I traveled to Italy. | Wir sind viel gereist. = We have traveled a lot.
+it | The everyday past is *avere* + participle. *-are* verbs give *-ato*: *viaggiare*, *viaggiato*. | Ho viaggiato molto. = I have traveled a lot. | Hanno viaggiato insieme. = They traveled together.
+pt | The past is one word. For *-ar* verbs: *-ei*, *-ou*, *-amos*, *-aram*. *Viajamos* means both “we travel” and “we traveled”. | Eu viajei muito. = I traveled a lot. | Eles viajaram juntos. = They traveled together.
+
+## Un repas mémorable
+es | For *-er* and *-ir* verbs, the past ends in *-í*, *-iste*, *-ió*, *-imos*, *-ieron*. So *comimos*, “we ate”, is different from *comemos*, “we eat”. | Comí demasiado. = I ate too much. | Comieron tarde. = They ate late.
+fr | Small words like *trop*, *bien* and *déjà* go between *avoir* and the participle. So does *pas*. | J'ai trop mangé. = I ate too much. | Nous n'avons pas mangé. = We haven't eaten.
+de | Most verbs form their past with *haben*. The participle *gegessen* is irregular and goes to the end. | Ich habe zu viel gegessen. = I ate too much. | Hast du schon gegessen? = Have you eaten yet?
+it | Only *avere* changes; *mangiato* stays the same. Words like *già*, “already”, go between the two. | Ho mangiato troppo. = I ate too much. | Hai già mangiato? = Have you already eaten?
+pt | For *-er* verbs, the past is *-i*, *-eu*, *-emos*, *-eram*. *Comemos* is the same as in the present: the context helps. | Eu comi demais. = I ate too much. | Você já comeu? = Have you already eaten?
+
+## La fin de semaine dernière
+es | *Fui*, *fuiste*, *fue* are the past of *ir*, but also of *ser*! The context tells you which. These forms have no accent. | Fui al cine. = I went to the movies. | La fiesta fue divertida. = The party was fun.
+fr | *Aller* takes *être*, not *avoir*. The participle then matches the person: *allé*, *allée*, *allés*, *allées*. They all sound the same. | Je suis allé au cinéma. = I went to the movies. | Elle est allée à la maison. = She went home.
+de | *Gehen* takes *sein* in the past: *ich bin gegangen* means “I went”. The participle never changes with the person. | Ich bin nach Hause gegangen. = I went home. | Sie ist ins Kino gegangen. = She went to the movies.
+it | *Andare* takes *essere*, not *avere*. The participle then matches the person: *andato*, *andata*, *andati*, *andate*. | Maria è andata a casa. = Maria went home. | Siamo andati al mare. = We went to the sea.
+pt | *Fui*, *foi*, *fomos*, *foram* are the past of *ir*, “to go”, but also of *ser*, “to be”! The context tells you which. | Eu fui à praia. = I went to the beach. | A festa foi ótima. = The party was great.
+
+## Faire des courses
+es | *Comprar* is regular in the past. To ask “Did you buy…?”, the verb is enough: there is no word for “did”. | Compré pan. = I bought bread. | ¿Compraste leche? = Did you buy milk?
+fr | *Acheter* is regular in this tense: *acheté*. To ask a question, swap *avoir* and the pronoun: *as-tu acheté*. | J'ai acheté du pain. = I bought some bread. | As-tu acheté du lait ? = Did you buy milk?
+de | *Kaufen* is regular: *ge-* + *kauf* + *-t* gives *gekauft*. What you bought goes between *habe* and *gekauft*. | Ich habe Brot gekauft. = I bought bread. | Was hast du gekauft? = What did you buy?
+it | *Comprare* is regular: *comprato*. But after *lo* or *la*, the participle matches: *l'ho comprata*. There is no word for “did” in questions. | Ho comprato il pane. = I bought the bread. | La borsa? L'ho comprata. = The bag? I bought it.
+pt | *Comprar* is regular: *comprei*, *comprou*, *compramos*, *compraram*. There is no word for “did” in a question. | Eu comprei pão. = I bought bread. | Você comprou leite? = Did you buy milk?
+
+## Ce que j'ai vu
+es | *Vi* and *vio* are written without an accent, because they have only one syllable. “Seen” is irregular: *visto*. | Vi una película. = I saw a movie. | No he visto nada. = I haven't seen anything.
+fr | “Seen” is *vu*. With *rien*, “nothing”, leave out *pas*; it goes before the participle: *je n'ai rien vu*. | J'ai vu un film. = I saw a movie. | Je l'ai vu hier. = I saw him yesterday.
+de | “Seen” is *gesehen*. “Nothing” and “not anything” are both *nichts*: don't add *nicht*. | Ich habe ihn gesehen. = I saw him. | Wir haben nichts gesehen. = We didn't see anything.
+it | “Seen” is irregular: *visto*. With *niente* after the verb, keep *non* in front. | Ho visto un film. = I saw a movie. | Non ho visto niente. = I didn't see anything.
+pt | Don't mix up *vi*, *viu*, *vimos*, *viram* with the verb “to come”. *Vimos* can mean “we saw” or “we come”. | Eu vi um filme. = I saw a movie. | Ela não viu nada. = She didn't see anything.
+
+## Les études
+es | *Aprender* is a regular *-er* verb: *aprendí*, *aprendió*. Before another verb, add *a*: *aprender a*. | Aprendí a nadar. = I learned to swim. | Aprendimos mucho. = We learned a lot.
+fr | *Apprendre* follows *prendre*: *appris*. Before a verb, add *à*. It means “to learn”, and also “to teach” when you add a person. | J'ai appris à nager. = I learned to swim. | Nous avons beaucoup appris. = We learned a lot.
+de | *Lernen* means both “to learn” and “to study for a class”; its participle is *gelernt*. *Studieren* is to study at university. | Ich habe Deutsch gelernt. = I learned German. | Wir haben viel gelernt. = We learned a lot.
+it | *Imparare* is regular: *imparato*. Before a verb, add *a*: *imparare a*. | Ho imparato a nuotare. = I learned to swim. | Abbiamo imparato molto. = We learned a lot.
+pt | *Aprender* is regular: *aprendi*, *aprendeu*. Before a verb, add *a*: *aprender a*. | Eu aprendi a nadar. = I learned to swim. | Eles aprenderam muito. = They learned a lot.
+
+## Petits malheurs
+es | In the present, *perder* gives *pierdo*, but in the past the *e* does not change: *perdí*. *Perder* also means “to miss” a train. | Perdí las llaves. = I lost the keys. | Perdimos el tren. = We missed the train.
+fr | Many *-re* verbs have a participle in *-u*: *perdu*, *vendu*, *attendu*. To miss a train is *manquer* or *rater*, not *perdre*. | J'ai perdu mes clés. = I lost my keys. | Il a manqué le train. = He missed the train.
+de | Verbs in *ver-* take no *ge-* in the participle: *verloren*, “lost”. To miss a train is *verpassen*. | Ich habe meine Schlüssel verloren. = I lost my keys. | Er hat den Zug verpasst. = He missed the train.
+it | “Lost” is *perso*; *perduto* also exists. *Perdere* also means “to miss” a train. | Ho perso le chiavi. = I lost the keys. | Abbiamo perso il treno. = We missed the train.
+pt | The present is *eu perco*, but the past is regular: *perdi*, *perdeu*. *Perder* also means “to miss” a train. | Eu perdi as chaves. = I lost the keys. | Perdemos o trem. = We missed the train.
+
+## Quand j'étais petit
+es | This past tense describes how things were or what used to happen. *Ser* gives *era* and *estar* gives *estaba*. *Yo* and *él* share the same form. | Era tímido. = I was shy. | Estaba en casa. = I was at home.
+fr | This tense says how things were or what used to happen. The endings are the same for all verbs: *-ais*, *-ais*, *-ait*, *-ions*, *-iez*, *-aient*. | J'étais timide. = I was shy. | Nous étions à la maison. = We were at home.
+de | “Was” and “were” come from *war*, used even in speech. *Ich* and *er* share the same form, with no ending. | Ich war müde. = I was tired. | Wo wart ihr? = Where were you two?
+it | This past tense says how things were or what used to happen. *Essere* is irregular: *ero*, *eri*, *era*, *eravamo*, *eravate*, *erano*. | Ero stanco. = I was tired. | Eravamo a casa. = We were at home.
+pt | This past tense says how things were. *Era* comes from *ser*, *estava* from *estar*. *Eu* and *ele* share the same form, so people often keep the pronoun. | Eu era tímido. = I was shy. | Ele estava em casa. = He was at home.
+
+## Comme avant
+es | For *-er* and *-ir* verbs, “used to” is the ending *-ía*, always with an accent. “There was” and “there were” are both *había*. | Tenía un perro. = I used to have a dog. | Había mucha gente. = There were a lot of people.
+fr | Take the *nous* form and replace *-ons*: *avons* gives *avais*. “There was” and “there were” are both *il y avait*. | J'avais un chien. = I had a dog. | Il y avait un parc ici. = There was a park here.
+de | For *haben*, people mostly say *hatte*, “had”, even in speech. Watch the umlaut: *hätte* means “would have”. | Ich hatte einen Hund. = I had a dog. | Wir hatten Hunger. = We were hungry.
+it | “Used to” is an ending: add *-evo*, *-evi*, *-eva*, *-evamo*, *-evate*, *-evano* to the root. It is very regular. | Avevo un cane. = I used to have a dog. | Avevano fame. = They were hungry.
+pt | *Ter* is irregular here: *tinha*, *tínhamos*, *tinham*. It means “had” or “used to have”. In speech, *tinha* also means “there was” or “there were”. | Eu tinha um cachorro. = I used to have a dog. | Tinha muita gente. = There were a lot of people.
+
+## Jeux d'enfants
+es | For *-ar* verbs, “used to” is the ending *-aba*. The *ue* disappears: *juego*, but *jugaba*. Add *a* before a sport. | Jugaba al fútbol. = I used to play soccer. | Jugábamos afuera. = We used to play outside.
+fr | There is no word for “used to”: the ending says it. Say *jouer à* for a game or a sport; *à* + *le* becomes *au*. | Je jouais au soccer. = I used to play soccer. | Ils jouaient dehors. = They used to play outside.
+de | The regular simple past adds *-te*: *spielte*, “played”. It is mostly written. For “used to”, add a word like *oft* or *früher*. | Er spielte im Garten. = He was playing in the garden. | Früher habe ich oft gespielt. = I used to play often.
+it | For “used to”, *-are* verbs take *-avo*, *-avi*, *-ava*, *-avamo*, *-avate*, *-avano*. Add *a* before a sport. | Giocavo a calcio. = I used to play soccer. | Giocavano fuori. = They used to play outside.
+pt | “To play” is *brincar* for children having fun and *jogar* for a sport or a game with rules. For “used to”, *-ar* verbs take *-ava*. | As crianças brincavam. = The children were playing. | Eu jogava futebol. = I used to play soccer.
+
+## Prochain voyage
+es | There are two futures. The most common in speech is *ir a* + infinitive, “going to”. The other, “will”, adds *-é*, *-ás*, *-á*, *-emos*, *-án* to the full infinitive. | Voy a viajar. = I am going to travel. | Viajaremos en tren. = We will travel by train.
+fr | There is no word for “will”: add *-ai*, *-as*, *-a*, *-ons*, *-ez*, *-ont* to the infinitive. In speech, *aller* + infinitive is more common. | Je voyagerai seul. = I will travel alone. | Nous allons voyager. = We are going to travel.
+de | “Will” is *werden*, and the infinitive goes to the end. When the date is clear, the present is often enough. | Ich werde nach Rom reisen. = I will travel to Rome. | Morgen reisen wir. = We are traveling tomorrow.
+it | There is no word for “will”: add *-ò*, *-ai*, *-à*, *-emo*, *-ete*, *-anno*. In *-are* verbs, the *a* becomes *e*, and *viaggiare* loses its *i*: *viaggerò*. | Viaggerò da solo. = I will travel alone. | Viaggeremo in treno. = We will travel by train.
+pt | In speech, people almost always say *ir* + infinitive: *vou viajar*. The one-word form, *viajarei*, “I will travel”, is mostly written. | Eu vou viajar amanhã. = I am going to travel tomorrow. | Eles vão viajar de trem. = They are going to travel by train.
+
+## La carrière
+es | There is no word for “will”: the ending says it, and it is the same for all verbs. *Trabajar* gives *trabajaré*. Only *-emos* has no accent. | Trabajaré mañana. = I will work tomorrow. | Vas a trabajar aquí. = You are going to work here.
+fr | The future ending goes on the whole infinitive: *travailler* gives *travaillerai*. The *e* before the *r* is almost silent. | Je travaillerai demain. = I will work tomorrow. | Il travaillera ici. = He will work here.
+de | Unlike “will”, *werden* changes with the person: *du wirst*, *er wird*. The main verb stays in the infinitive, at the end. | Er wird hier arbeiten. = He will work here. | Wirst du morgen arbeiten? = Will you work tomorrow?
+it | *Lavorare* gives *lavorerò*: the *a* becomes *e*. The accent of *lavorerò* and *lavorerà* shows where to put the stress. | Lavorerò domani. = I will work tomorrow. | Lavorerà qui. = He will work here.
+pt | With *ir* + infinitive, only *ir* changes. For the negative, *não* goes before *ir*. | Não vou trabalhar amanhã. = I am not going to work tomorrow. | Ela vai trabalhar aqui. = She is going to work here.
+
+## Prévisions
+es | *Ser* and *estar* are regular in the future: *seré*, *estaré*. You choose between them as in the present. “There will be” is *habrá*. | Será difícil. = It will be difficult. | Estaré en casa. = I will be at home.
+fr | *Être* has its own root in the future: *ser-*. The endings are the usual ones. | Ce sera difficile. = It will be difficult. | Je serai à la maison. = I will be at home.
+de | *Werde sein* is “will be”, but the present is common too. On its own, *werden* means “to become” or “to get”. | Es wird schwer sein. = It will be difficult. | Es wird kalt. = It is getting cold.
+it | *Essere* has its own root in the future: *sar-*. “There will be” is *ci sarà*, or *ci saranno* in the plural. | Sarà difficile. = It will be difficult. | Ci sarà la neve. = There will be snow.
+pt | *Ser* gives *serei* and *estar* gives *estarei*. In speech, people say *vai ser* and *vai estar*. | Vai ser difícil. = It is going to be difficult. | Estarei em casa. = I will be at home.
+
+## La technologie
+es | In the future, *tener* loses its *e* and gains a *d*: *tendré*. The endings stay the same. | Tendré más tiempo. = I will have more time. | Vamos a tener un robot. = We are going to have a robot.
+fr | *Avoir* becomes *aur-* in the future: *j'aurai*. “There will be” is *il y aura*. | J'aurai plus de temps. = I will have more time. | Il y aura de la neige. = There will be snow.
+de | *Haben* stays in the infinitive and goes to the end. With a time word like *bald*, “soon”, the present is often enough. | Er wird mehr Zeit haben. = He will have more time. | Bald haben wir einen Roboter. = Soon we will have a robot.
+it | *Avere* loses an *e* in the future: *avrò*, *avrai*, *avrà*. Pronounce the *v* and the *r* together. | Avrò più tempo. = I will have more time. | Avremo un robot. = We will have a robot.
+pt | *Ter* is regular in the future: *terei*, *terá*. In speech, say *vou ter*. “There is going to be” is *vai ter*. | Vou ter mais tempo. = I am going to have more time. | Teremos um robô. = We will have a robot.
+
+## Les rendez-vous
+es | *Venir* follows *tener*: it gains a *d* in the future, *vendré*. Don't confuse it with *venderé*, “I will sell”. | Vendré mañana. = I will come tomorrow. | ¿Vendrás con nosotros? = Will you come with us?
+fr | *Venir* becomes *viendr-* in the future. After *quand*, French also uses the future, where English uses the present. | Je viendrai demain. = I will come tomorrow. | Quand il viendra, nous mangerons. = When he comes, we will eat.
+de | For a set appointment, German uses the present with a time word, a bit like “I'm coming”. *Werde kommen* stresses the intention. | Ich komme morgen. = I am coming tomorrow. | Wirst du kommen? = Will you come?
+it | *Venire* gets a double *r* in the future: *verrò*. *Volere* does the same: *vorrò*. | Verrò domani. = I will come tomorrow. | Verranno più tardi. = They will come later.
+pt | *Vir* gives *virei*, *virá*, *viremos*, *virão*. In speech, the present is common with a time word: *venho amanhã*. | Ele virá mais tarde. = He will come later. | Você vai vir amanhã? = Are you going to come tomorrow?
+
+## Les bonnes résolutions
+es | *Hacer* becomes *har-* in the future: *haré*, *harás*, *hará*. Don't forget the accent, except in *haremos*. | Haré ejercicio. = I will exercise. | ¿Qué vas a hacer? = What are you going to do?
+fr | *Faire* becomes *fer-* in the future: *je ferai*. Many expressions use it: *faire du sport*, *faire la vaisselle*. | Je ferai du sport. = I will exercise. | Que feras-tu ? = What will you do?
+de | *Machen* goes to the end of the sentence. For an action in general, you can also say *tun*. | Ich werde Sport machen. = I will exercise. | Was wirst du machen? = What will you do?
+it | *Fare* keeps its *a* in the future: *farò*. So do *dare*, *darò*, and *stare*, *starò*. | Farò sport. = I will exercise. | Che cosa farai? = What will you do?
+pt | *Fazer* becomes *far-* in the written future: *farei*, *fará*. In speech, say *vou fazer*. | Vou fazer exercício. = I am going to exercise. | O que você fará? = What will you do?
+
+## Trouver un logement
+es | *Quisiera* is the most common way to ask politely. *Querría* also exists. You will often hear *me gustaría*, with the same meaning. | Quisiera un café. = I would like a coffee. | Me gustaría vivir aquí. = I would like to live here.
+fr | “Would” is an ending: the future root + *-ais*, *-ais*, *-ait*, *-ions*, *-iez*, *-aient*. *Je voudrais* is the polite form to know. | Je voudrais un café. = I would like a coffee. | Nous voudrions vivre ici. = We would like to live here.
+de | *Möchte* means “would like”. *Ich* and *er* share the same form. A second verb goes to the end, with no word for “to”. | Ich möchte einen Kaffee. = I would like a coffee. | Wir möchten hier wohnen. = We would like to live here.
+it | *Volere* becomes *vorr-* for “would”. *Vorrei* is the polite form to know, at a café as well as at a hotel. | Vorrei un caffè. = I would like a coffee. | Vorremmo vivere qui. = We would like to live here.
+pt | “Would like” is *gostaria*, from *gostar*, so add *de*: *gostaria de*. In speech, people also say *queria*. | Eu gostaria de um café. = I would like a coffee. | Gostaríamos de morar aqui. = We would like to live here.
+
+## Donner des conseils
+es | “Would” is an ending: add *-ía*, *-ías*, *-ía*, *-íamos*, *-ían* to the infinitive. *Debería*, “should”, gives advice; *debe*, “must”, is firmer. | Deberías descansar. = You should rest. | Deberíamos salir. = We should go out.
+fr | *Je dois* means “I must”; in this form, *je devrais* means “I should”, which is softer and good for advice. | Tu devrais te reposer. = You should rest. | Il devrait arrêter. = He should stop.
+de | “Should” is *sollte*, and it even sounds similar. The other verb goes to the end. | Du solltest mehr schlafen. = You should sleep more. | Wir sollten gehen. = We should go.
+it | *Dovrei* means “I should”. The endings for “would” are *-ei*, *-esti*, *-ebbe*, *-emmo*, *-este*, *-ebbero*. | Dovresti riposare. = You should rest. | Dovrebbe smettere. = He should stop.
+pt | “Would” is an ending: add *-ia*, *-íamos*, *-iam* to the infinitive. *Deveria* means “should”. In speech, people also say *devia*. | Você deveria descansar. = You should rest. | Deveríamos sair. = We should go out.
+
+## L'argent
+es | *Poder* loses its *e* here: *podría*, “could”. It is the polite way to ask for a favor. | ¿Podrías ayudarme? = Could you help me? | Podríamos esperar. = We could wait.
+fr | *Pourrais* means “could” in a polite request or a possibility. For “could” meaning “was able to”, say *pouvais*. | Pourrais-tu m'aider ? = Could you help me? | Nous pourrions attendre. = We could wait.
+de | The umlaut changes everything: *könnte* means “could” in a request or a possibility, *konnte* means “was able to”. | Könntest du mir helfen? = Could you help me? | Wir könnten warten. = We could wait.
+it | *Potere* loses an *e*: *potrei*, “I could”. Use it for a polite request or a possibility. | Potresti aiutarmi? = Could you help me? | Potremmo aspettare. = We could wait.
+pt | “Could” is *poderia*, regular in this form. In speech, a request is often made simply with *pode*, “can”. | Você poderia me ajudar? = Could you help me? | Poderíamos esperar. = We could wait.
+
+## Si seulement
+es | After *si*, “if”, use a special form: *fuera*, *tuviera*. The other half of the sentence takes the “would” form. | Sería perfecto. = It would be perfect. | Si fuera rico, viajaría. = If I were rich, I would travel.
+fr | After *si*, use the past tense in *-ais*, never the “would” form. The other half takes “would”. *Si* becomes *s'* before *il*. | Ce serait parfait. = It would be perfect. | Si j'étais riche, je voyagerais. = If I were rich, I would travel.
+de | *Wäre* means “would be”, and also “were” after *wenn*, “if”. After *wenn*, the verb goes to the end. | Das wäre perfekt. = That would be perfect. | Wenn ich reich wäre, wäre ich froh. = If I were rich, I would be glad.
+it | After *se*, “if”, use a special form: *fossi*, *avessi*. The other half of the sentence takes the “would” form. | Sarebbe perfetto. = It would be perfect. | Se fossi ricco, viaggerei. = If I were rich, I would travel.
+pt | After *se*, “if”, use a special form: *fosse*, *tivesse*. The other half of the sentence takes the “would” form. | Seria perfeito. = It would be perfect. | Se eu fosse rico, viajaria. = If I were rich, I would travel.
+
+## Protéger la planète
+es | The “would” form uses the same root as the future: *haré* gives *haría*. The accent on the *í* is always there. | ¿Qué harías? = What would you do? | Haría más. = I would do more.
+fr | *Je ferai* is “I will do” and *je ferais* is “I would do”. They sound almost the same: the context helps you. | Que ferais-tu ? = What would you do? | Je ferais plus. = I would do more.
+de | For most verbs, “would” is *würde*, with the infinitive at the end. *Sein* and *haben* prefer *wäre* and *hätte*. | Was würdest du machen? = What would you do? | Ich würde mehr machen. = I would do more.
+it | “Would” uses the same root as the future: *farò* gives *farei*. Careful: *faremo* is “we will do”, *faremmo* “we would do”. | Che cosa faresti? = What would you do? | Farei di più. = I would do more.
+pt | “Would” uses the same root as the future: *farei* gives *faria*. *Eu*, *você* and *ele* share the same form. | O que você faria? = What would you do? | Eu faria mais. = I would do more.
+
+## Le bricolage
+es | *Poner* takes a *g* with *yo*: *pongo*. The rest is regular. “To put on” clothes is *ponerse*. | Pongo la mesa. = I set the table. | ¿Dónde pones las llaves? = Where do you put the keys?
+fr | *Mettre* means “to put”, and also “to put on” clothes, with nothing to add. There is one *t* in the singular, two in the plural. | Je mets le livre ici. = I put the book here. | Il met son manteau. = He puts on his coat.
+de | “To put” depends on the position: *legen* to lay something flat, *stellen* to stand it up. The place takes the object form: *auf den Tisch*. | Ich lege das Buch auf den Tisch. = I put the book on the table. | Er stellt die Flasche auf den Tisch. = He puts the bottle on the table.
+it | *Mettere* is regular and follows the *-ere* verbs. Pronounce both *t*'s. “To put on” clothes is *mettersi*. | Metto il libro qui. = I put the book here. | Mi metto il cappotto. = I put on my coat.
+pt | In Brazil, “to put” is mostly *colocar*, which is regular. *Pôr* has the same meaning, but it is irregular: *ponho*, *põe*. | Eu coloco o livro aqui. = I put the book here. | Ela põe a mesa. = She sets the table.
+
+## Les animaux sauvages
+es | *Ver* keeps an *e* with *yo*: *veo*. When you see a person, add *a*: *veo a*. English has nothing like this little word. | Veo el mar. = I see the sea. | ¿Ves a mi hermano? = Do you see my brother?
+fr | The *i* of *voir* becomes *y* in *voyons* and *voyez*. *Se voir* means “to see each other”. | Je vois la mer. = I see the sea. | On se voit demain. = We'll see each other tomorrow.
+de | The *e* of *sehen* becomes *ie* with *du* and *er*: *siehst*, *sieht*. A masculine object takes *den* or *einen*. | Siehst du den Vogel? = Do you see the bird? | Wir sehen das Meer. = We see the sea.
+it | *Vedere* is regular in the present. “To see each other” uses *ci*: *ci vediamo* is also a way to say goodbye. | Vedo il mare. = I see the sea. | Ci vediamo domani. = See you tomorrow.
+pt | *Ele vê* takes an accent, and *eles veem* is written with two *e*'s. For right now, Brazilians say *estou vendo*, “I am seeing”. | Eu vejo o mar. = I see the sea. | Você está vendo o pássaro? = Do you see the bird?
+
+## Les cinq sens
+es | *Oír* is “to hear”; *escuchar* is “to listen to”, with no extra word for “to”. In Latin America, *escuchar* is often used for both. Watch the *y*: *oyes*, *oye*, *oyen*. | Oigo la lluvia. = I hear the rain. | ¿Me oyes? = Do you hear me?
+fr | *Entendre* is “to hear”; *écouter* is “to listen to”, with no extra word for “to”. The *d* is silent in *j'entends* and *il entend*. | J'entends la pluie. = I hear the rain. | J'écoute la radio. = I listen to the radio.
+de | *Hören* is “to hear”, and also “to listen to” music. To listen to a person, say *zuhören*. | Ich höre den Regen. = I hear the rain. | Hörst du mich? = Do you hear me?
+it | *Sentire* has several meanings: to hear, to smell, to feel. The rest of the sentence tells you which. “To listen to” is *ascoltare*. | Sento la pioggia. = I hear the rain. | Senti questo profumo? = Can you smell this perfume?
+pt | “To hear” is *ouvir*. *Eu ouço* takes a *ç*; the other forms keep the *v*. In speech, *escutar* is used for both “to hear” and “to listen to”. | Eu ouço a chuva. = I hear the rain. | Você me ouve? = Do you hear me?
+
+## Le jardinage
+es | *Dar* is irregular with *yo*: *doy*. When you give something to someone, add *le* or *les*, even if you name the person. | Le doy un libro a Ana. = I give a book to Ana. | Damos un paseo. = We take a walk.
+fr | *Donner* is a regular *-er* verb. Say *à* before the person who receives. The pronoun goes before the verb: *je te donne*. | Je te donne un livre. = I give you a book. | Elle donne un livre à Paul. = She gives a book to Paul.
+de | The *e* of *geben* becomes *i* with *du* and *er*: *gibst*, *gibt*. The person who receives takes a special form, the dative: *mir*, *dir*, *dem Kind*. | Ich gebe dir ein Buch. = I give you a book. | Gibst du mir den Schlüssel? = Will you give me the key?
+it | *Dare* is irregular. The accent of *dà*, “gives”, sets it apart from *da*, “from”. | Ti do un libro. = I give you a book. | Mi dai la chiave? = Will you give me the key?
+pt | *Ele dá* takes an accent, and *eles dão* is pronounced through the nose. Say *dar para* before the person who receives. | Eu dou um livro para a Ana. = I give a book to Ana. | Você me dá a chave? = Will you give me the key?
+
+## Sur la route
+es | Latin America often says *manejar*; Spain says *conducir*. *Conducir* takes a *z* with *yo*: *conduzco*. | Manejo muy poco. = I drive very little. | Ella conduce bien. = She drives well.
+fr | The plural of *conduire* gains an *s*: *conduisons*, *conduisent*. To go somewhere by car, say *aller en voiture*. | Je conduis lentement. = I drive slowly. | Sais-tu conduire ? = Do you know how to drive?
+de | *Fahren* means “to drive” and also “to go” in any vehicle. The *a* takes an umlaut with *du* and *er*: *fährst*, *fährt*. | Er fährt sehr gut. = He drives very well. | Wir fahren nach Wien. = We are going to Vienna.
+it | *Guidare* is regular. The *u* is pronounced, a bit like “gw”. “To go by car” is *andare in macchina*. | Guido piano. = I drive slowly. | Sai guidare? = Do you know how to drive?
+pt | In Brazil, “to drive” is *dirigir*. The *g* becomes *j* with *eu*: *dirijo*. The sound stays the same. | Eu dirijo devagar. = I drive slowly. | Você sabe dirigir? = Do you know how to drive?
+
+## Le caractère
+es | There are several ways to say “to become” or “to get”. *Volverse* is a lasting change, *ponerse* a passing state, as in *ponerse triste*. | Se vuelve egoísta. = He is becoming selfish. | Me pongo nervioso. = I get nervous.
+fr | *Devenir* is conjugated like *venir*. The adjective matches the person. In the past, it takes *être*: *il est devenu*. | Je deviens vieux. = I am getting old. | Elle devient célèbre. = She is becoming famous.
+de | On its own, *werden* means “to become” or “to get”. With an infinitive, the same verb means “will”. Careful: *bekommen* means “to receive”, not “to become”! | Er wird Arzt. = He is becoming a doctor. | Ich werde müde. = I am getting tired.
+it | *Diventare* is regular and follows the *-are* verbs. The adjective after it matches the person. | Divento vecchio. = I am getting old. | Lei diventa famosa. = She is becoming famous.
+pt | In speech, “to become” or “to get” is *ficar* before an adjective. *Tornar-se* has the same meaning, but it is more formal. | Ela fica triste. = She gets sad. | Ele se torna famoso. = He becomes famous.
+
+## La mode
+es | For clothes, say *llevar* or *usar*. *Llevar* also means “to carry” or “to take along”. *Llevar puesto* stresses what you have on right now. | Llevo un sombrero. = I am wearing a hat. | Ella usa lentes. = She wears glasses.
+fr | *Porter* means both “to wear” and “to carry”. For the moment you put something on, say *mettre*. | Je porte des lunettes. = I wear glasses. | Elle porte la valise. = She carries the suitcase.
+de | *Tragen* means both “to wear” and “to carry”. The *a* takes an umlaut with *du* and *er*: *trägst*, *trägt*. | Sie trägt einen Hut. = She is wearing a hat. | Ich trage den Koffer. = I carry the suitcase.
+it | *Portare* means both “to wear” and “to carry”. *Indossare* is only for clothes. | Porto gli occhiali. = I wear glasses. | Lei indossa un vestito rosso. = She is wearing a red dress.
+pt | “To wear” is *usar*; *vestir* is for the moment you put something on. “To carry” is *carregar* or *levar*. | Eu uso óculos. = I wear glasses. | Ela está usando um chapéu. = She is wearing a hat.
+
+## La salle de bain
+es | *Me*, *te*, *se*, *nos* show that you do the action to yourself. Before a body part, use *el* or *la*, not “my”. | Me lavo las manos. = I wash my hands. | Se lava la cara. = He washes his face.
+fr | The pronoun changes with the person, even in *nous nous lavons*. Before a body part, use *le*, *la*, *les*, not “my”. | Je me lave les mains. = I wash my hands. | Il se lave. = He washes himself.
+de | Say *ich wasche mich*, but *ich wasche mir die Hände*: with a body part, *mich* becomes *mir*, *dich* becomes *dir*, and “my” becomes “the”. | Ich wasche mir die Hände. = I wash my hands. | Er wäscht sich. = He washes himself.
+it | The pronoun changes with the person: *mi*, *ti*, *si*, *ci*, *vi*, *si*. Before a body part, use “the”, not “my”. | Mi lavo le mani. = I wash my hands. | Si lavano i denti. = They brush their teeth.
+pt | With a body part, the pronoun disappears and “my” becomes “the”: *eu lavo as mãos*. For the whole body, say *tomar banho*. | Eu lavo as mãos. = I wash my hands. | Ele toma banho. = He takes a shower.
+
+## La politique
+es | In *elegir*, the *g* becomes *j* with *yo*, and the *e* becomes *i*: *elijo*, *eliges*. *Escoger* has the same meaning. | Elijo este color. = I choose this color. | Elegimos juntos. = We choose together.
+fr | *Choisir* is the model for regular *-ir* verbs: *-is*, *-is*, *-it*, *-issons*, *-issez*, *-issent*. *Finir* works the same way. | Je choisis le rouge. = I choose the red one. | Nous choisissons ensemble. = We choose together.
+de | *Wählen* means “to choose”, but also “to vote” and “to dial”. For clothes or things, people often say *aussuchen*. | Wir wählen im Mai. = We vote in May. | Ich wähle Rot. = I choose red.
+it | *Scegliere* takes *lg* with *io* and *loro*: *scelgo*, *scelgono*. Elsewhere, *gli* sounds like the “lli” in “million”. | Scelgo questo. = I choose this one. | Che cosa scegli? = What do you choose?
+pt | *Escolher* is regular. *Lh* sounds like the “lli” in “million”. For an election, people also say *eleger*. | Eu escolho este. = I choose this one. | Você escolhe! = You choose!
+
+## Le corps en détail
+es | *Sentirse* needs a pronoun, and the *e* becomes *ie*, except in *nos sentimos*. Add *bien*, *mal* or an adjective. | Me siento bien. = I feel good. | Se siente cansada. = She feels tired.
+fr | *Se sentir* needs a pronoun. Add *bien*, *mal* or an adjective, which matches the person. *Sentir* alone means “to smell”. | Je me sens bien. = I feel good. | Elle se sent fatiguée. = She feels tired.
+de | *Sich fühlen* needs a pronoun: *mich*, *dich*, *sich*, *uns*, *euch*, *sich*. The adjective that follows doesn't change. | Ich fühle mich gut. = I feel good. | Sie fühlt sich müde. = She feels tired.
+it | *Sentirsi* needs a pronoun, and the adjective matches the person. Say *mi sento bene*, with *bene*, not *buono*. | Mi sento bene. = I feel good. | Lei si sente stanca. = She feels tired.
+pt | With *eu*, the *e* becomes *i*: *eu me sinto*. For how you feel right now, people often say *estou me sentindo*. | Eu me sinto bem. = I feel good. | Ela se sente cansada. = She feels tired.
+
+## Rois et chevaliers
+es | *-ir* verbs take *-ía* for “used to”, just like *-er* verbs. *Vivir* means “to live”, both to be alive and to have a home. | Vivía en el campo. = I used to live in the country. | Vivíamos juntos. = We used to live together.
+fr | *Vivre* means “to live” in every sense; *habiter* is only for where your home is. Both work for an address. | Il vivait seul. = He used to live alone. | J'habitais à Montréal. = I used to live in Montreal.
+de | *Leben* is “to be alive” or “to live your life”; *wohnen* is to live at an address. The simple past adds *-te* and is common in stories. | Er lebte allein. = He lived alone. | Wir wohnten in Berlin. = We used to live in Berlin.
+it | *-ere* verbs take *-evo*, *-evi*, *-eva*. *Vivere* is “to live” in every sense; *abitare* is only for where your home is. | Vivevo in campagna. = I used to live in the country. | Vivevano insieme. = They used to live together.
+pt | For “used to”, *-er* verbs take *-ia*. For where your home is, people prefer *morar*: *eu morava*. | Ele vivia sozinho. = He used to live alone. | Eu morava em Lisboa. = I used to live in Lisbon.
+
+## Contes et légendes
+es | *Creer en* is to believe in something; *creer que* is to think that. This past tense always has an accent: *creía*. | Creía en los fantasmas. = I used to believe in ghosts. | Creíamos que sí. = We thought so.
+fr | Say *croire* + a person or a story for “to believe”, and *croire à* or *croire en* for a deep belief. Note the *yi* in *nous croyions*. | Je croyais aux fantômes. = I used to believe in ghosts. | Je te crois. = I believe you.
+de | *Glauben an* is to believe in something. To believe a person, say *glauben* + *mir*, *dir*, *ihm*. | Er glaubte an Geister. = He believed in ghosts. | Ich glaube dir. = I believe you.
+it | Say *credere a* for a story or a person, and *credere in* for a deep belief, like “to believe in”. | Credevo ai fantasmi. = I used to believe in ghosts. | Credevamo in te. = We believed in you.
+pt | *Acreditar em* means “to believe” and “to believe in”. *Em* merges with the article: *no*, *na*, *nos*, *nas*. Watch the accent in the plural: *acreditávamos*. | Eu acreditava em fantasmas. = I used to believe in ghosts. | Você acreditava nele? = Did you believe him?
+
+## Une journée ratée
+es | To say what had already happened, use *había* + participle, like “had” + “eaten”. The participle ends in *-ado* or *-ido* and never changes. | Había olvidado la hora. = I had forgotten the time. | Ya habían comido. = They had already eaten.
+fr | To say what had already happened, use *avais* + participle, just like “had” + “eaten”. *Déjà* and *tout* go between the two. | J'avais tout oublié. = I had forgotten everything. | Ils avaient déjà mangé. = They had already eaten.
+de | As in English, use “had”, *hatte*, but put the participle at the end. Verbs in *ver-*, like *vergessen*, take no *ge-*. | Ich hatte alles vergessen. = I had forgotten everything. | Wir hatten schon gegessen. = We had already eaten.
+it | To say what had already happened, use *avevo* + participle, just like “had” + “eaten”. *Già* and *mai* go between the two. | Avevo dimenticato tutto. = I had forgotten everything. | Avevano già mangiato. = They had already eaten.
+pt | To say what had already happened, use *tinha* + participle, like “had” + “eaten”. In writing, you also see *havia*. | Eu tinha esquecido tudo. = I had forgotten everything. | Eles já tinham comido. = They had already eaten.
+
+## L'enquête
+es | As with “had” in English, one helper is enough for all verbs: *haber*, even with *ir* and *salir*. Never use *tener* here. | Ella se había ido. = She had left. | Habíamos salido temprano. = We had gone out early.
+fr | Verbs of coming and going take *étais* instead of *avais*, and the participle matches: *parti*, *partie*, *partis*, *parties*. | Elle était partie. = She had left. | Nous étions sortis. = We had gone out.
+de | Verbs of movement take *war* instead of *hatte*. “To leave” is *weggehen* for a person and *abfahren* for a train or a bus. | Sie war schon weggegangen. = She had already left. | Der Bus war abgefahren. = The bus had left.
+it | Verbs of movement take *ero* instead of *avevo*, and the participle matches: *partito*, *partita*, *partiti*, *partite*. | Maria era partita. = Maria had left. | Eravamo usciti presto. = We had gone out early.
+pt | As with “had” in English, all verbs take *tinha*, and the participle never changes. “To go away” is *ir embora*. | Ela tinha ido embora. = She had gone away. | O ônibus tinha saído. = The bus had left.
+
+## L'opération
+es | “Said” is irregular: *dicho*. Also remember *hecho*, done, *visto*, seen, *escrito*, written, *abierto*, opened, and *puesto*, put. | Te lo había dicho. = I had told you. | No habían dicho nada. = They hadn't said anything.
+fr | “Said” is *dit*. The pronouns go before *avais*: *je te l'avais dit*, word for word “I to you it had said”. | Je te l'avais dit. = I had told you. | Il n'avait rien dit. = He hadn't said anything.
+de | To report someone's words, say *hatte gesagt, dass*, and put the verb at the end. The person takes the dative: *dir*, *mir*. | Ich hatte es dir gesagt. = I had told you. | Er hatte nichts gesagt. = He hadn't said anything.
+it | “Said” is irregular: *detto*. To tell someone to do something, say *dire di* + infinitive. | Te l'avevo detto. = I had told you. | Aveva detto di aspettare. = He had said to wait.
+pt | “Said” is irregular: *dito*. In speech, people also say *tinha falado*, with the same meaning. | Eu tinha dito não. = I had said no. | Eles não tinham dito nada. = They hadn't said anything.
+
+## Les liens familiaux
+es | “Seen” is *visto*. *Nunca* and *ya* go before *había*. Unlike in English, nothing comes between *había* and the participle. | Nunca había visto la nieve. = I had never seen snow. | Ya lo habíamos visto. = We had already seen it.
+fr | *Jamais* and *déjà* go between *avais* and *vu*. When *la* or *les* comes before, the participle matches it: *je l'avais vue*. | Je n'avais jamais vu la neige. = I had never seen snow. | Nous l'avions déjà vu. = We had already seen it.
+de | *Schon*, “already”, and *noch nie*, “never before”, go before the participle. | Ich hatte noch nie Schnee gesehen. = I had never seen snow. | Sie hatte ihn schon gesehen. = She had already seen him.
+it | “Seen” is *visto*. After *lo* or *la*, it matches: *l'avevo vista*. *Mai* goes in the middle, and *non* stays in front. | Non avevo mai visto la neve. = I had never seen snow. | Maria? L'avevo vista. = Maria? I had seen her.
+pt | “Seen” is *visto*. Unlike in English, *nunca* and *já* go before *tinha*, not after it. | Eu nunca tinha visto neve. = I had never seen snow. | Nós já tínhamos visto. = We had already seen it.
+
+## Les regrets
+es | “Would have done” is *habría* + participle. In speech, you will also hear *hubiera*, with the same meaning. | Habría hecho más. = I would have done more. | ¿Qué habrías hecho? = What would you have done?
+fr | “Would have done” is *aurais* + participle. Don't mix up *j'aurai*, “I will have”, and *j'aurais*, “I would have”. | J'aurais fait plus. = I would have done more. | Qu'aurais-tu fait ? = What would you have done?
+de | “Would have done” is *hätte* + participle at the end, without *würde*. Verbs of movement take *wäre*. | Ich hätte mehr gemacht. = I would have done more. | Was hättest du gemacht? = What would you have done?
+it | “Would have done” is *avrei* + participle. Watch the two *m*'s: *avremmo* is “we would have”, *avremo* is “we will have”. | Avrei fatto di più. = I would have done more. | Che cosa avresti fatto? = What would you have done?
+pt | “Would have done” is *teria* + participle. “Done” is irregular: *feito*. | Eu teria feito mais. = I would have done more. | O que você teria feito? = What would you have done?
+
+## Sur scène
+es | For a regret with *si*, say *si hubiera* + participle, “if I had”, then *habría* + participle in the other half. | Habría cantado mejor. = I would have sung better. | Si hubiera podido, habría venido. = If I could have, I would have come.
+fr | For a regret with *si*, say *si j'avais* + participle, then *j'aurais* or *je serais* + participle in the other half. | J'aurais mieux chanté. = I would have sung better. | Si j'avais su, je serais venu. = If I had known, I would have come.
+de | For a regret with *wenn*, use *hätte* or *wäre* in both halves, unlike in English. After *wenn*, it goes to the end. | Ich hätte gern gesungen. = I would have liked to sing. | Wenn du gefragt hättest, hätte ich geholfen. = If you had asked, I would have helped.
+it | For a regret with *se*, say *se avessi* + participle, “if I had”, then *avrei* or *sarei* + participle. | Avrei cantato meglio. = I would have sung better. | Se avessi saputo, sarei venuto. = If I had known, I would have come.
+pt | For a regret with *se*, say *se eu tivesse* + participle, “if I had”, then *teria* + participle in the other half. | Eu teria cantado melhor. = I would have sung better. | Se eu tivesse sabido, teria vindo. = If I had known, I would have come.
+
+## Le commerce
+es | *Lo*, *la*, *los*, *las* go before *habría*, never after the participle as in English: *lo habría comprado*. | Lo habría comprado. = I would have bought it. | No habríamos comprado nada. = We wouldn't have bought anything.
+fr | The pronoun goes before *aurais*, never after the participle as in English. *Ne* comes before both, and *pas* follows *aurais*. | Je l'aurais acheté. = I would have bought it. | Nous ne l'aurions pas acheté. = We wouldn't have bought it.
+de | The object goes between *hätte* and the participle. *Nicht* goes just before the participle. | Ich hätte es gekauft. = I would have bought it. | Wir hätten es nicht gekauft. = We wouldn't have bought it.
+it | *Lo* and *la* become *l'* and go before *avrei*, not after the participle as in English. The participle matches what they replace. | L'avrei comprato. = I would have bought it. | La casa? L'avrei comprata. = The house? I would have bought it.
+pt | *Não* goes before *teria*. In speech, people often leave out “it” when everyone knows what it is about. | Eu teria comprado. = I would have bought it. | Ela não teria comprado isso. = She wouldn't have bought that.
+
+## Les grandes questions
+es | You still choose between the two verbs for “to be”: *habría sido* for what something is, *habría estado* for a state or a place. | Habría sido difícil. = It would have been difficult. | Habría estado cansado. = I would have been tired.
+fr | “Been” is *été*, which never changes. It also means “summer”! *Être* takes *avoir* here: *aurait été*. | Cela aurait été beau. = That would have been beautiful. | J'aurais été fatigué. = I would have been tired.
+de | *Sein* takes *wäre*, not *hätte*: *wäre gewesen*, “would have been”. *Gewesen* goes to the end. | Das wäre schön gewesen. = That would have been beautiful. | Ich wäre müde gewesen. = I would have been tired.
+it | “Would have been” is *sarei stato*: *essere* takes itself, not *avere*. *Stato* matches: *stato*, *stata*, *stati*, *state*. | Sarebbe stato bello. = It would have been beautiful. | Lei sarebbe stata felice. = She would have been happy.
+pt | For “would have been”, choose *teria sido* for what something is and *teria estado* for a state or a place. The participle never changes. | Teria sido ótimo. = It would have been great. | Ela teria sido feliz. = She would have been happy.
+
+## Dans la cuisine
+es | *Beber* is regular. In Latin America, people more often say *tomar* for a drink: *tomo café*. | Bebo agua. = I drink water. | ¿Qué tomas? = What are you drinking?
+fr | The plural of *boire* changes: *buvons*, *buvez*, but *boivent*. For a drink, people also say *prendre*. | Je bois du thé. = I drink tea. | Que buvez-vous ? = What are you both drinking?
+de | *Trinken* is regular in the present. “Drunk” is *getrunken*. To make a toast, say *Prost!* | Was trinkst du? = What are you drinking? | Wir trinken Tee. = We drink tea.
+it | *Bere* keeps an old root, *bev-*: *bevo*, *bevi*, *beve*. Once you know it, everything is regular. | Bevo un caffè. = I drink a coffee. | Che cosa bevete? = What are you both drinking?
+pt | *Beber* is regular. For coffee, juice or medicine, people often say *tomar*. | Eu bebo água. = I drink water. | Vocês tomam suco? = Do you both drink juice?
+
+## À la poste
+es | *Esperar* means “to wait for”, but also “to hope”. Don't translate “for”; when you wait for a person, add *a*. | Espero el autobús. = I am waiting for the bus. | Espero a Ana. = I am waiting for Ana.
+fr | *Attendre* means “to wait for”: don't translate “for”. It doesn't mean “to attend”, which is *assister à*. | J'attends l'autobus. = I am waiting for the bus. | M'attends-tu ? = Are you waiting for me?
+de | “To wait for” is *warten auf*, never *für*. The masculine becomes *den* or *einen*. Add an *e* in *du wartest*, *er wartet*. | Ich warte auf den Bus. = I am waiting for the bus. | Wartest du auf mich? = Are you waiting for me?
+it | *Aspettare* means “to wait for”: don't translate “for”. It is regular. Note the two *t*'s. | Aspetto l'autobus. = I am waiting for the bus. | Mi aspetti? = Are you waiting for me?
+pt | *Esperar* means “to wait for”, but also “to hope”. For a person, say *esperar* or *esperar por*. | Eu espero o ônibus. = I wait for the bus. | Você me espera? = Will you wait for me?
+
+## Au verger et au potager
+es | *Comprar* is regular. “For” someone is *para*. “To do the shopping” is *hacer las compras*. | Compro fruta. = I buy fruit. | Compra flores para Ana. = He buys flowers for Ana.
+fr | *Acheter* takes an accent when the ending is silent: *j'achète*, *ils achètent*, but *nous achetons*. | J'achète du pain. = I buy bread. | Nous achetons des fruits. = We buy fruit.
+de | *Kaufen* is regular. “To do the shopping” is *einkaufen*, which splits in two: *ich kaufe ein*. | Ich kaufe Brot. = I buy bread. | Wir kaufen heute ein. = We are doing the shopping today.
+it | *Comprare* is regular and follows the *-are* verbs. “To do the grocery shopping” is *fare la spesa*. | Compro il pane. = I buy the bread. | Che cosa compri? = What are you buying?
+pt | *Comprar* is regular and follows the *-ar* verbs. “To go shopping” is *fazer compras*. | Eu compro pão. = I buy bread. | Eles compram frutas. = They buy fruit.
+
+## Les pièces de la maison
+es | *Abrir* is regular in the present, but “opened” is *abierto*. The same word means “open”: *abierto*, *abierta*. | Abro la puerta. = I open the door. | La puerta está abierta. = The door is open.
+fr | *Ouvrir* takes the endings of *-er* verbs: *j'ouvre*, *tu ouvres*. “Opened” and “open” are both *ouvert*, or *ouverte* in the feminine. | J'ouvre la porte. = I open the door. | La porte est ouverte. = The door is open.
+de | *Öffnen* takes an extra *e* with *du* and *er*: *öffnest*, *öffnet*. In speech, people often say *aufmachen*, which splits in two. | Ich öffne die Tür. = I open the door. | Mach das Fenster auf! = Open the window!
+it | *Aprire* follows the *-ire* verbs: *apro*, *apri*, *apre*. “Opened” and “open” are both *aperto*, or *aperta* in the feminine. | Apro la porta. = I open the door. | La porta è aperta. = The door is open.
+pt | *Abrir* is regular in the present. “Opened” is irregular, *aberto*, and it also means “open”: *aberto*, *aberta*. | Eu abro a porta. = I open the door. | A porta está aberta. = The door is open.
+
+## Les pays du monde
+es | *Ir* is one of only three irregular verbs in this past tense: *iba*, *ibas*, *iba*. Most country names have no article, as in English. | Iba a la playa. = I used to go to the beach. | Íbamos a España. = We used to go to Spain.
+fr | *Aller* is regular in this tense: *allais*. Use *en* for feminine countries, *au* for masculine ones and *aux* for plural ones. | J'allais à la mer. = I used to go to the sea. | Nous allions au Japon. = We used to go to Japan.
+de | *Ging* is the simple past of *gehen*: “went”. Most countries take *nach*, but say *in die USA* and *in die Schweiz*. | Er ging nach Hause. = He went home. | Ich fliege nach Japan. = I am flying to Japan.
+it | *Andare* is completely regular in this tense. Countries take “the”, except after *in*: *in Francia*. But say *negli Stati Uniti*. | Andavo al mare. = I used to go to the sea. | Andavamo in Spagna. = We used to go to Spain.
+pt | *Ir* is very short here: *ia*, *íamos*, *iam*. Only *íamos* has an accent. Unlike in English, most countries take “the”. | Eu ia à praia. = I used to go to the beach. | Eles iam ao Japão. = They used to go to Japan.
+
+## Les métiers
+es | *-ar* verbs take *-aba* for “used to”. There is a single accent: *trabajábamos*. For a woman, the job often ends in *-a*: *panadera*, *cocinera*. | Trabajaba mucho. = I used to work a lot. | Trabajaban aquí. = They used to work here.
+fr | In *nous travaillions*, only the *i* shows the past: *nous travaillons* is the present. For a woman, *-er* often becomes *-ère*. | Je travaillais la nuit. = I used to work at night. | Elle travaillait ici. = She used to work here.
+de | *Arbeiten* takes *-ete* in the simple past, with an extra *e*: *arbeitete*. For a woman, jobs end in *-in*: *Bäckerin*. | Er arbeitete viel. = He worked a lot. | Sie arbeitete als Köchin. = She worked as a cook.
+it | *Lavorare* is regular here: *lavoravo*, *lavoravi*, *lavorava*. Jobs in *-ista*, like *giornalista*, are the same for a man and a woman. | Lavoravo di notte. = I used to work at night. | Lavoravano insieme. = They used to work together.
+pt | For “used to”, *-ar* verbs take *-ava*. There is a single accent: *trabalhávamos*. Jobs in *-ista* are the same for a man and a woman. | Eu trabalhava muito. = I used to work a lot. | Eles trabalhavam aqui. = They used to work here.
+
+## Les animaux marins
+es | This tense also describes a scene in progress: *nadaban*, “they were swimming”. For a finished action, say *nadaron*, “they swam”. | Nadaba todos los días. = I used to swim every day. | El pez nadaba. = The fish was swimming.
+fr | *Nager* keeps an *e* before *a*: *nageais*, *nageait*, but *nagions*. This tense also describes a scene: “was swimming”. | Je nageais chaque jour. = I used to swim every day. | Le poisson nageait. = The fish was swimming.
+de | *Schwimmen* changes like “swim, swam, swum”: *schwamm*, *geschwommen*. In the past, it usually takes *sein*. | Er schwamm sehr gut. = He swam very well. | Ich bin geschwommen. = I swam.
+it | This tense describes a habit, “used to swim”, or a scene, “was swimming”. *Nuotare* is regular: *nuotavo*. | Nuotavo ogni giorno. = I used to swim every day. | I pesci nuotavano. = The fish were swimming.
+pt | This tense describes a habit, “used to swim”, or a scene, “was swimming”. For a scene, people also say *estava nadando*. | Eu nadava todo dia. = I used to swim every day. | O peixe nadava. = The fish was swimming.
+
+## Au stade
+es | The *u* of *jugar* becomes *ue*, except in *jugamos*. For a musical instrument, “to play” is *tocar*, not *jugar*. | Juego al fútbol. = I play soccer. | Toco la guitarra. = I play the guitar.
+fr | Say *jouer à* for a sport or a game, and *jouer de* for an instrument: *au soccer*, *du piano*. | Je joue au soccer. = I play soccer. | Elle joue du piano. = She plays the piano.
+de | As in English, one verb, *spielen*, works for a sport, a game or an instrument. Don't put “the” before the instrument. | Ich spiele Fußball. = I play soccer. | Sie spielt Klavier. = She plays the piano.
+it | *Giocare* takes an *h* before *i* to keep the *c* hard: *giochi*, *giochiamo*. For an instrument, “to play” is *suonare*. | Gioco a calcio. = I play soccer. | Suono il piano. = I play the piano.
+pt | “To play” has three verbs: *jogar* for a sport or a game, *tocar* for an instrument and *brincar* for children having fun. | Eu jogo futebol. = I play soccer. | Ela toca piano. = She plays the piano.
+
+## Le barbecue
+es | “To be doing” is *estar* + *-ando* or *-iendo*, like “-ing”. Only *estar* changes with the person; the *-ando* form never does. | Estoy cocinando. = I am cooking. | ¿Qué estás haciendo? = What are you doing?
+fr | *Être en train de* stresses that something is happening right now. In everyday speech, the simple present is often enough. | Je suis en train de cuisiner. = I am cooking right now. | Que fais-tu ? = What are you doing?
+de | There is no “-ing”: add *gerade* after the verb. In speech, you also hear *ich bin am Kochen*, with the same meaning. | Ich koche gerade. = I am cooking right now. | Was machst du gerade? = What are you doing right now?
+it | “To be doing” is *stare* + *-ando* or *-endo*, like “-ing”. Only *stare* changes: *sto*, *stai*, *sta*. | Sto cucinando. = I am cooking. | Che cosa stai facendo? = What are you doing?
+pt | “To be doing” is *estar* + *-ndo*, just like “-ing”. In speech, *estou* often becomes *tô*, and *está* becomes *tá*. | Estou cozinhando. = I am cooking. | O que você está fazendo? = What are you doing?
+
+## L'arrivée du bébé
+es | The *o* of *dormir* becomes *u* in *durmiendo*. Other verbs change too: *decir* gives *diciendo*, *pedir* gives *pidiendo*. | El bebé está durmiendo. = The baby is sleeping. | ¿Estás durmiendo? = Are you sleeping?
+fr | *De* becomes *d'* before a vowel: *en train d'écouter*. Only *être* changes with the person; the other verb stays in the infinitive. | Le bébé est en train de dormir. = The baby is sleeping. | Nous sommes en train de manger. = We are eating.
+de | *Gerade* goes after the verb, before the rest of the sentence. With a past tense, it means “just”. | Das Baby schläft gerade. = The baby is sleeping. | Ich esse gerade Suppe. = I am eating soup right now.
+it | *-ere* and *-ire* verbs give *-endo*: *dormire*, *dormendo*. A few are irregular: *fare* gives *facendo*. | Il bambino sta dormendo. = The baby is sleeping. | Stiamo leggendo. = We are reading.
+pt | Replace the *-r* of the infinitive with *-ndo*: *dormir* gives *dormindo*, *comer* gives *comendo*. There are almost no exceptions. | O bebê está dormindo. = The baby is sleeping. | Estamos comendo. = We are eating.
+
+## La vie en ligne
+es | *Leer* gives *leyendo* and *ir* gives *yendo*, with a *y*. The pronoun goes before *estar* or joins the end: *escribiéndote*. | Te estoy escribiendo. = I am writing to you. | Está leyendo. = He is reading.
+fr | A pronoun goes just before the infinitive: *en train de t'écrire*. Never put it before *être* here. | Je suis en train de t'écrire. = I am writing to you. | Elle est en train de lire. = She is reading.
+de | *Gerade* usually goes after a pronoun: *ich schreibe dir gerade*. With a word like *jetzt*, “now”, you don't need it. | Ich schreibe dir gerade. = I am writing to you. | Er liest gerade. = He is reading.
+it | The pronoun goes before *stare* or joins the end: *ti sto scrivendo* or *sto scrivendoti*. The first form is more common. | Ti sto scrivendo. = I am writing to you. | Sta leggendo. = He is reading.
+pt | In Brazil, the pronoun goes between *estar* and the verb: *estou te escrevendo*, word for word “I am you writing”. | Estou te escrevendo. = I am writing to you. | Ele está lendo. = He is reading.
+
+## Quand la nature se fâche
+es | *Correr* is regular in the past: *corrí*, *corriste*, *corrió*. Watch “we”: *corremos* in the present, *corrimos* in the past. | Corrí muy rápido. = I ran very fast. | Corrieron a casa. = They ran home.
+fr | *Courir* has a participle in *-u*: *couru*. Unlike *aller*, it takes *avoir*, even though it is a movement. | J'ai couru vite. = I ran fast. | Ils ont couru jusqu'à la maison. = They ran home.
+de | *Laufen* and *rennen* take *sein* in the past: *bin gelaufen*, *bin gerannt*. *Rennen* stresses the speed. | Ich bin schnell gerannt. = I ran fast. | Wir sind nach Hause gelaufen. = We ran home.
+it | “Run” is *corso*. Say *ho corso* for the activity, but *sono corso* when you name the destination. | Ho corso molto. = I ran a lot. | Sono corso a casa. = I ran home.
+pt | *Correr* is regular in the past: *corri*, *correu*, *corremos*, *correram*. *Corremos* means both “we run” and “we ran”. | Eu corri muito. = I ran a lot. | Eles correram para casa. = They ran home.
+
+## Donner un coup de main
+es | Say *ayudar a* before a person and before a verb. With a pronoun, say *me ayudó* or *te ayudé*. | Ayudé a mi madre. = I helped my mother. | Me ayudó a cocinar. = He helped me cook.
+fr | Say *aider* + a person, and *aider à* before a verb. The pronoun goes before *avoir*: *il m'a aidé*. | J'ai aidé ma mère. = I helped my mother. | Il m'a aidé à cuisiner. = He helped me cook.
+de | *Helfen* needs the dative: say *mir*, *dir*, *ihm*, not *mich*. “Helped” is *geholfen*. | Er hat mir geholfen. = He helped me. | Ich habe dem Kind geholfen. = I helped the child.
+it | Say *aiutare* + a person, but *aiutare a* before a verb. The pronoun goes in front: *mi ha aiutato*. | Ho aiutato mia madre. = I helped my mother. | Mi ha aiutato a cucinare. = He helped me cook.
+pt | Say *ajudar* + a person, and *ajudar a* before a verb. The pronoun goes in front: *me ajudou*. | Eu ajudei minha mãe. = I helped my mother. | Ele me ajudou a cozinhar. = He helped me cook.
+
+## Les grandes émotions
+es | The *e* of *entender* becomes *ie*, except in *entendemos*. *Comprender* has the same meaning and is regular. | No entiendo. = I don't understand. | ¿Me entiendes? = Do you understand me?
+fr | *Comprendre* follows *prendre*: *comprenons*, *comprennent*. The past, *j'ai compris*, also means “I get it”. | Je ne comprends pas. = I don't understand. | Me comprends-tu ? = Do you understand me?
+de | *Verstehen* is regular in the present. The prefix *ver-* never splits off. In the past, say *verstanden*, “understood”. | Ich verstehe nicht. = I don't understand. | Verstehst du mich? = Do you understand me?
+it | *Capire* adds *-isc-* in four forms: *capisco*, *capisci*, *capisce*, *capiscono*. Many *-ire* verbs do the same, like *finire*. | Non capisco. = I don't understand. | Mi capisci? = Do you understand me?
+pt | *Entender* means “to understand” and is regular. *Compreender* has the same meaning, but it is a little more formal. | Eu não entendo. = I don't understand. | Você me entende? = Do you understand me?
+
+## L'art de discuter
+es | Say *responder a* for a question or a person, even though English has no “to”. *Contestar* has the same meaning and is also used for the phone. | Respondo a Ana. = I answer Ana. | Nadie contesta. = Nobody answers.
+fr | Say *répondre à* for a person or a question, even though English has no “to”. The pronouns are *me*, *te*, *lui*, *leur*. | Elle me répond. = She answers me. | Il répond à la question. = He answers the question.
+de | To answer a person, use the dative: *mir*, *dir*. For a question or a message, say *antworten auf*. | Sie antwortet mir. = She answers me. | Er antwortet auf die Frage. = He answers the question.
+it | Say *rispondere a* for a person or a question, even though English has no “to”. “Answered” is *risposto*. | Rispondo a Maria. = I answer Maria. | Non risponde mai. = He never answers.
+pt | Say *responder a* for a question or a person, even though English has no “to”. In speech, the *a* often disappears. | Eu respondo ao professor. = I answer the teacher. | Ele não responde. = He doesn't answer.
+
+## Se faire beau
+es | *Decir* becomes *dir-* for “would” and for “will”: *diría*, *diré*. *Yo diría que* gives an opinion carefully. | Yo diría que sí. = I would say yes. | ¿Qué dirías? = What would you say?
+fr | *Dire* becomes *dir-* for “will” and “would”. *Que dirais-tu de* suggests something, like “how about”. | Je dirais que oui. = I would say yes. | Que dirais-tu d'un café ? = How about a coffee?
+de | *Ich würde sagen* gives an opinion carefully, like “I would say”. To suggest something, say *wie wäre es mit*, “how about”. | Ich würde ja sagen. = I would say yes. | Wie wäre es mit Tee? = How about some tea?
+it | *Dire* keeps its *i* for “would”: *direi*, *diresti*. *Che ne diresti di* suggests something, like “how about”. | Direi di sì. = I would say yes. | Che ne diresti di un caffè? = How about a coffee?
+pt | *Dizer* becomes *dir-* for “would”: *diria*. *Eu diria que* gives an opinion carefully, like “I would say that”. | Eu diria que sim. = I would say yes. | O que você diria? = What would you say?
+
+## Les étoiles
+es | The “would” form of *ir* is regular: *iría*. It goes with a condition: *si pudiera*, “if I could”. | Iría contigo. = I would go with you. | Iríamos en tren. = We would go by train.
+fr | *Aller* becomes *ir-* for “will” and “would”: *j'irai*, *j'irais*. It goes well with *si je pouvais*, “if I could”. | J'irais avec toi. = I would go with you. | Nous irions en train. = We would go by train.
+de | Say *würde gehen* on foot, *würde fahren* in a vehicle and *würde fliegen* by plane or rocket. | Ich würde mit dir gehen. = I would go with you. | Wir würden mit dem Zug fahren. = We would go by train.
+it | *Andare* loses a vowel for “would” and for “will”: *andrei*, *andrò*. After *se*, “if I could” is *se potessi*. | Andrei con te. = I would go with you. | Andremmo in treno. = We would go by train.
+pt | *Iria*, “would go”, works with *eu*, *você* and *ele*. In speech, you often hear *ia* instead. | Eu iria com você. = I would go with you. | Nós iríamos de trem. = We would go by train.
+
+## En mer
+es | To say what will already be done by a certain time, use *habré* + participle, “will have” + participle. All verbs take *haber*. | Habré llegado antes. = I will have arrived before. | Ya habrán salido. = They will already have left.
+fr | “Will have arrived” is *serai* + participle, because *arriver* takes *être*. The participle matches: *arrivée*, *arrivés*. | Je serai arrivé avant midi. = I will have arrived before noon. | Ils seront déjà partis. = They will already have left.
+de | “Will have arrived” is *werden* + participle + *sein* or *haben*, at the end. In speech, people prefer the past with a time word. | Er wird angekommen sein. = He will have arrived. | Bis morgen bin ich angekommen. = I will have arrived by tomorrow.
+it | “Will have arrived” is *sarò* + participle, because verbs of movement take *essere*. The participle matches: *arrivato*, *arrivata*. | Sarò arrivato prima. = I will have arrived before. | Saranno già partiti. = They will already have left.
+pt | “Will have arrived” is *terei* + participle. In speech, people prefer *já vou ter chegado*. | Eu terei chegado antes. = I will have arrived before. | Eles já terão saído. = They will already have left.
+
+## Le chantier
+es | *Habré terminado* means “I will have finished”. The same tense can also express a guess: “he must have forgotten”. | Habré terminado mañana. = I will have finished tomorrow. | Habrá olvidado la hora. = He must have forgotten the time.
+fr | Use *aurai* + participle for “will have finished”. The same tense can express a guess: *il aura oublié*, “he must have forgotten”. | J'aurai fini demain. = I will have finished tomorrow. | Elle aura oublié l'heure. = She must have forgotten the time.
+de | *Beendet haben* is mostly written. In speech, people say *fertig sein*, “to be finished”. | Ich werde alles beendet haben. = I will have finished everything. | Morgen bin ich fertig. = I will be finished tomorrow.
+it | “Will have finished” is *avrò* + participle. It can also express a guess: *avrà dimenticato*, “he must have forgotten”. | Avrò finito domani. = I will have finished tomorrow. | Avrà dimenticato l'ora. = He must have forgotten the time.
+pt | In speech, people often replace *terei terminado* with *já vou ter terminado*. *Terminar* and *acabar* both mean “to finish” here. | Eu terei terminado amanhã. = I will have finished tomorrow. | Eles terão acabado. = They will have finished.
+
+## Les mots de liaison
+es | *Porque* answers, *por qué* asks. *Hacía* is also used for the weather in the past: *hacía frío*. | Hacía frío. = It was cold. | No fui porque llovía. = I didn't go because it was raining.
+fr | *Parce que* means “because” and becomes *parce qu'* before a vowel. *Donc* means “so”. The past of *il fait froid* is *il faisait froid*. | Il faisait froid. = It was cold. | Je reste parce qu'il pleut. = I am staying because it is raining.
+de | After *weil*, “because”, the verb goes to the end. After *deshalb*, “so”, or *dann*, “then”, it comes at once, before the person. | Ich bleibe, weil es regnet. = I am staying because it is raining. | Es regnet, deshalb bleibe ich. = It is raining, so I am staying.
+it | *Perché* means both “why” and “because”. *Fare* keeps its old root in the past: *facevo*, *facevi*, *faceva*. | Faceva freddo. = It was cold. | Resto perché piove. = I am staying because it is raining.
+pt | *Porque* answers, *por que* asks. “In spite of” is *apesar de*, which merges with the article: *apesar do frio*, *apesar da chuva*. | Fazia frio. = It was cold. | Eu fico porque chove. = I am staying because it is raining.

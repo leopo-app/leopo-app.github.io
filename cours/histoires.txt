@@ -1,0 +1,631 @@
+fr | es | en | de | it | pt
+
+@ Léa | 👩 | 1.15
+@ Tom | 👨 | 0.75
+@ Nina | 👧 | 1.4
+@ Hugo | 👦 | 1.25
+@ Mamie | 👵 | 0.95
+@ Serveur | 🤵 | 0.9
+@ Médecin | 🧑‍⚕️ | 0.85
+@ Vendeuse | 👩‍💼 | 0.95
+@ Policier | 👮 | 0.6
+
+# Les bases
+
+## Le café de Tom | ☕
+Serveur : Bonjour, monsieur ! | ¡Buenos días, señor! | Good morning, sir! | Guten Morgen! | Buongiorno, signore! | Bom dia, senhor!
+Tom : Bonjour. Un café, s'il vous plaît. | Buenos días. Un café, por favor. | Good morning. A coffee, please. | Guten Morgen. Einen Kaffee, bitte. | Buongiorno. Un caffè, per favore. | Bom dia. Um café, por favor.
+Serveur : Avec du lait ? | ¿Con leche? | With milk? | Mit Milch? | Con latte? | Com leite?
+Tom : Non, merci. Avec du sucre. | No, gracias. Con azúcar. | No, thank you. With sugar. | Nein, danke. Mit Zucker. | No, grazie. Con zucchero. | Não, obrigado. Com açúcar.
+? Comment Tom veut-il son café ? | Avec du sucre | Avec du lait | Sans rien
+Serveur : Voici votre café. | Aquí tiene su café. | Here is your coffee. | Hier ist Ihr Kaffee. | Ecco il suo caffè. | Aqui está o seu café.
+Tom : Mais c'est du thé ! | ¡Pero esto es té! | But this is tea! | Aber das ist Tee! | Ma questo è tè! | Mas isto é chá!
+Serveur : Oh, pardon ! Je suis très fatigué. | ¡Oh, perdón! Estoy muy cansado. | Oh, sorry! I am very tired. | Oh, Entschuldigung! Ich bin sehr müde. | Oh, scusi! Sono molto stanco. | Ah, desculpe! Estou muito cansado.
+Tom : Alors, deux cafés : un pour moi et un pour vous ! | Entonces, dos cafés: ¡uno para mí y uno para usted! | Then two coffees: one for me and one for you! | Dann zwei Kaffee: einen für mich und einen für Sie! | Allora due caffè: uno per me e uno per lei! | Então, dois cafés: um para mim e um para o senhor!
+? Pourquoi Tom commande-t-il deux cafés ? | Le serveur est fatigué | Il a très soif | Léa arrive
+
+## Le nouveau voisin | 🏠
+Nina : Salut ! Tu habites ici ? | ¡Hola! ¿Vives aquí? | Hi! Do you live here? | Hallo! Wohnst du hier? | Ciao! Abiti qui? | Oi! Você mora aqui?
+Hugo : Oui, dans la maison bleue. | Sí, en la casa azul. | Yes, in the blue house. | Ja, in dem blauen Haus. | Sì, nella casa blu. | Sim, na casa azul.
+Nina : Je m'appelle Nina. Et toi ? | Me llamo Nina. ¿Y tú? | My name is Nina. And you? | Ich heiße Nina. Und du? | Mi chiamo Nina. E tu? | Eu me chamo Nina. E você?
+Hugo : Je m'appelle Hugo. J'ai dix ans. | Me llamo Hugo. Tengo diez años. | My name is Hugo. I am ten years old. | Ich heiße Hugo. Ich bin zehn Jahre alt. | Mi chiamo Hugo. Ho dieci anni. | Eu me chamo Hugo. Tenho dez anos.
+? Où habite Hugo ? | Dans la maison bleue | Dans la maison rouge | Dans un hôtel
+Nina : Moi aussi ! Tu as un animal ? | ¡Yo también! ¿Tienes un animal? | Me too! Do you have a pet? | Ich auch! Hast du ein Haustier? | Anch'io! Hai un animale domestico? | Eu também! Você tem um animal?
+Hugo : Oui, un grand chien noir. | Sí, un perro grande y negro. | Yes, a big black dog. | Ja, einen großen schwarzen Hund. | Sì, un grande cane nero. | Sim, um cachorro grande e preto.
+Nina : Oh ! Alors, c'est ton chien... | ¡Oh! Entonces es tu perro... | Oh! So it is your dog... | Oh! Dann ist es dein Hund... | Oh! Allora è il tuo cane... | Ah! Então é o seu cachorro...
+Hugo : Pourquoi ? Où est-il ? | ¿Por qué? ¿Dónde está? | Why? Where is he? | Warum? Wo ist er? | Perché? Dov'è? | Por quê? Onde ele está?
+Nina : Dans ma cuisine. Il mange mon gâteau ! | En mi cocina. ¡Se está comiendo mi pastel! | In my kitchen. He is eating my cake! | In meiner Küche. Er frisst meinen Kuchen! | Nella mia cucina. Sta mangiando la mia torta! | Na minha cozinha. Ele está comendo o meu bolo!
+? Que fait le chien ? | Il mange un gâteau | Il dort dans le jardin | Il joue avec Hugo
+
+## Où sont mes clés ? | 🔑
+Léa : Tom, où sont mes clés ? | Tom, ¿dónde están mis llaves? | Tom, where are my keys? | Tom, wo sind meine Schlüssel? | Tom, dove sono le mie chiavi? | Tom, onde estão as minhas chaves?
+Tom : Sur la table ? | ¿En la mesa? | On the table? | Auf dem Tisch? | Sul tavolo? | Na mesa?
+Léa : Non. Il y a un livre et une tasse. | No. Hay un libro y una taza. | No. There is a book and a cup. | Nein. Da sind ein Buch und eine Tasse. | No. Ci sono un libro e una tazza. | Não. Há um livro e uma xícara.
+? Qu'y a-t-il sur la table ? | Un livre et une tasse | Les clés | Un sac
+Tom : Dans ton sac ? | ¿En tu bolso? | In your bag? | In deiner Tasche? | Nella tua borsa? | Na sua bolsa?
+Léa : Non, mon sac est vide. | No, mi bolso está vacío. | No, my bag is empty. | Nein, meine Tasche ist leer. | No, la mia borsa è vuota. | Não, minha bolsa está vazia.
+Tom : Léa, regarde ta main gauche. | Léa, mira tu mano izquierda. | Léa, look at your left hand. | Léa, schau auf deine linke Hand. | Léa, guarda la tua mano sinistra. | Léa, olhe para a sua mão esquerda.
+Léa : Oh... Elles sont ici. | Oh... Están aquí. | Oh... They are here. | Oh... Sie sind hier. | Oh... Sono qui. | Ah... Elas estão aqui.
+Tom : Tu as besoin d'un café ! | ¡Necesitas un café! | You need a coffee! | Du brauchst einen Kaffee! | Hai bisogno di un caffè! | Você precisa de um café!
+? Où étaient les clés ? | Dans la main de Léa | Dans le sac de Léa | Sous le lit
+
+## Chez Mamie | 🍲
+Mamie : Entre, Hugo ! Tu as faim ? | ¡Entra, Hugo! ¿Tienes hambre? | Come in, Hugo! Are you hungry? | Komm herein, Hugo! Hast du Hunger? | Entra, Hugo! Hai fame? | Entre, Hugo! Você está com fome?
+Hugo : Un peu, Mamie. | Un poco, abuela. | A little, Grandma. | Ein bisschen, Oma. | Un po', nonna. | Um pouco, vovó.
+Mamie : Voici de la soupe, du poulet et du riz. | Aquí hay sopa, pollo y arroz. | Here is some soup, chicken and rice. | Hier sind Suppe, Hähnchen und Reis. | Ecco zuppa, pollo e riso. | Aqui tem sopa, frango e arroz.
+Hugo : C'est beaucoup ! | ¡Es mucho! | That is a lot! | Das ist viel! | È tanto! | É muito!
+? Qu'est-ce que Mamie a préparé ? | De la soupe, du poulet et du riz | Une salade et du poisson | Des œufs et du pain
+Mamie : Mange, mange ! Tu es trop petit. | ¡Come, come! Eres demasiado pequeño. | Eat, eat! You are too small. | Iss, iss! Du bist zu klein. | Mangia, mangia! Sei troppo piccolo. | Coma, coma! Você é pequeno demais.
+Hugo : C'est très bon, mais je n'ai plus faim. | Está muy bueno, pero ya no tengo hambre. | It is very good, but I am not hungry anymore. | Es ist sehr gut, aber ich habe keinen Hunger mehr. | È molto buono, ma non ho più fame. | Está muito bom, mas não estou mais com fome.
+Mamie : D'accord. J'ai aussi un gâteau au chocolat. | De acuerdo. También tengo un pastel de chocolate. | All right. I also have a chocolate cake. | In Ordnung. Ich habe auch einen Schokoladenkuchen. | Va bene. Ho anche una torta al cioccolato. | Tudo bem. Eu também tenho um bolo de chocolate.
+Hugo : Mamie... maintenant, j'ai faim ! | Abuela... ¡ahora tengo hambre! | Grandma... now I am hungry! | Oma... jetzt habe ich Hunger! | Nonna... adesso ho fame! | Vovó... agora estou com fome!
+? Pourquoi Hugo a-t-il encore faim ? | Il y a du gâteau | La soupe est froide | Il n'a rien mangé
+
+## Perdu en ville | 🗺️
+Tom : Pardon, où est la gare ? | Perdón, ¿dónde está la estación? | Excuse me, where is the station? | Entschuldigung, wo ist der Bahnhof? | Scusi, dov'è la stazione? | Com licença, onde fica a estação?
+Policier : Allez tout droit, puis tournez à droite. | Siga recto y luego gire a la derecha. | Go straight ahead, then turn right. | Gehen Sie geradeaus, dann rechts. | Vada dritto, poi giri a destra. | Siga em frente e depois vire à direita.
+Tom : C'est loin ? | ¿Está lejos? | Is it far? | Ist es weit? | È lontano? | É longe?
+Policier : Non, cinq minutes à pied. | No, cinco minutos a pie. | No, five minutes on foot. | Nein, fünf Minuten zu Fuß. | No, cinque minuti a piedi. | Não, cinco minutos a pé.
+? À quelle distance est la gare ? | À cinq minutes à pied | À une heure en bus | À dix minutes en voiture
+Tom : Merci ! Mon train part à midi. | ¡Gracias! Mi tren sale al mediodía. | Thank you! My train leaves at noon. | Danke! Mein Zug fährt um zwölf Uhr ab. | Grazie! Il mio treno parte a mezzogiorno. | Obrigado! Meu trem sai ao meio-dia.
+Policier : À midi ? Mais il est une heure ! | ¿Al mediodía? ¡Pero es la una! | At noon? But it is one o'clock! | Um zwölf? Aber es ist ein Uhr! | A mezzogiorno? Ma è l'una! | Ao meio-dia? Mas é uma hora!
+Tom : Oh non ! Ma montre ne marche pas. | ¡Oh, no! Mi reloj no funciona. | Oh no! My watch doesn't work. | Oh nein! Meine Uhr funktioniert nicht. | Oh no! Il mio orologio non funziona. | Ah, não! Meu relógio não funciona.
+Policier : Alors, il y a un bon restaurant ici. | Entonces, hay un buen restaurante aquí. | Well, there is a good restaurant here. | Na ja, hier gibt es ein gutes Restaurant. | Allora, qui c'è un buon ristorante. | Então, há um bom restaurante aqui.
+? Quel est le problème de Tom ? | Il a raté son train | Il a perdu son billet | La gare est fermée
+
+## L'anniversaire de Nina | 🎂
+Hugo : Bon anniversaire, Nina ! | ¡Feliz cumpleaños, Nina! | Happy birthday, Nina! | Alles Gute zum Geburtstag, Nina! | Buon compleanno, Nina! | Feliz aniversário, Nina!
+Nina : Merci, Hugo ! Entre, s'il te plaît. | ¡Gracias, Hugo! Entra, por favor. | Thank you, Hugo! Come in, please. | Danke, Hugo! Komm bitte herein. | Grazie, Hugo! Entra, per favore. | Obrigada, Hugo! Entre, por favor.
+Hugo : Quel âge as-tu maintenant ? | ¿Cuántos años tienes ahora? | How old are you now? | Wie alt bist du jetzt? | Quanti anni hai adesso? | Quantos anos você tem agora?
+Nina : J'ai onze ans. Je suis grande ! | Tengo once años. ¡Soy mayor! | I am eleven. I am a big girl! | Ich bin elf. Ich bin schon groß! | Ho undici anni. Sono grande! | Tenho onze anos. Já sou grande!
+? Quel âge a Nina ? | Onze ans | Dix ans | Douze ans
+Hugo : Voici ton cadeau. Il est petit. | Aquí está tu regalo. Es pequeño. | Here is your present. It is small. | Hier ist dein Geschenk. Es ist klein. | Ecco il tuo regalo. È piccolo. | Aqui está o seu presente. É pequeno.
+Nina : La boîte bouge ! Qu'est-ce que c'est ? | ¡La caja se mueve! ¿Qué es? | The box is moving! What is it? | Die Schachtel bewegt sich! Was ist das? | La scatola si muove! Che cos'è? | A caixa está se mexendo! O que é?
+Hugo : Ouvre la boîte lentement. | Abre la caja despacio. | Open the box slowly. | Mach die Schachtel langsam auf. | Apri la scatola lentamente. | Abra a caixa devagar.
+Nina : Un petit chat blanc ! Il est très beau ! | ¡Un gatito blanco! ¡Es muy bonito! | A little white cat! It is very beautiful! | Eine kleine weiße Katze! Sie ist sehr schön! | Un gattino bianco! È molto bello! | Um gatinho branco! Ele é muito bonito!
+? Qu'y a-t-il dans la boîte ? | Un chat | Un oiseau | Une montre
+Hugo : Il a faim. Tu as du lait ? | Tiene hambre. ¿Tienes leche? | It is hungry. Do you have some milk? | Sie hat Hunger. Hast du Milch? | Ha fame. Hai del latte? | Ele está com fome. Você tem leite?
+Nina : Oui, sur la table, à côté du gâteau. | Sí, en la mesa, al lado del pastel. | Yes, on the table, next to the cake. | Ja, auf dem Tisch, neben dem Kuchen. | Sì, sul tavolo, accanto alla torta. | Sim, na mesa, ao lado do bolo.
+Hugo : Nina, regarde ! Le chat est déjà sur la table ! | ¡Nina, mira! ¡El gato ya está en la mesa! | Nina, look! The cat is already on the table! | Nina, schau! Die Katze ist schon auf dem Tisch! | Nina, guarda! Il gatto è già sul tavolo! | Nina, olhe! O gato já está na mesa!
+Nina : Oh non ! Il aime beaucoup mon gâteau ! | ¡Oh, no! ¡Le gusta mucho mi pastel! | Oh no! It likes my cake a lot! | Oh nein! Sie mag meinen Kuchen sehr! | Oh no! Gli piace molto la mia torta! | Ah, não! Ele gosta muito do meu bolo!
+? Que fait le chat à la fin ? | Il mange le gâteau | Il boit le lait | Il dort dans la boîte
+
+## Le chat sur le toit | 🐱
+Mamie : Monsieur ! J'ai un problème ! | ¡Señor! ¡Tengo un problema! | Sir! I have a problem! | Entschuldigung! Ich habe ein Problem! | Signore! Ho un problema! | Senhor! Tenho um problema!
+Policier : Bonjour, madame. Que se passe-t-il ? | Buenos días, señora. ¿Qué pasa? | Good morning, ma'am. What is happening? | Guten Morgen. Was ist los? | Buongiorno, signora. Che cosa succede? | Bom dia, senhora. O que está acontecendo?
+Mamie : Mon chat est sur le toit ! | ¡Mi gato está en el tejado! | My cat is on the roof! | Meine Katze ist auf dem Dach! | Il mio gatto è sul tetto! | Meu gato está no telhado!
+Policier : De quelle couleur est-il ? | ¿De qué color es? | What color is it? | Welche Farbe hat sie? | Di che colore è? | De que cor ele é?
+Mamie : Il est noir, avec une oreille blanche. | Es negro, con una oreja blanca. | It is black, with one white ear. | Sie ist schwarz, mit einem weißen Ohr. | È nero, con un orecchio bianco. | Ele é preto, com uma orelha branca.
+? Comment est le chat de Mamie ? | Noir, avec une oreille blanche | Blanc, avec une oreille noire | Gris, avec de grands yeux
+Policier : Je le vois. Il est très haut ! | Lo veo. ¡Está muy alto! | I see it. It is very high up! | Ich sehe sie. Sie ist sehr weit oben! | Lo vedo. È molto in alto! | Estou vendo. Ele está muito alto!
+Mamie : Vous avez peur, monsieur ? | ¿Tiene miedo, señor? | Are you afraid, sir? | Haben Sie Angst? | Ha paura, signore? | O senhor está com medo?
+Policier : Un peu. Avez-vous du poisson ? | Un poco. ¿Tiene pescado? | A little. Do you have any fish? | Ein bisschen. Haben Sie Fisch? | Un po'. Ha del pesce? | Um pouco. A senhora tem peixe?
+? Que demande le policier ? | Du poisson | Une échelle | Un téléphone
+Mamie : Oui, dans la cuisine. Un moment ! | Sí, en la cocina. ¡Un momento! | Yes, in the kitchen. One moment! | Ja, in der Küche. Einen Moment! | Sì, in cucina. Un momento! | Sim, na cozinha. Um momento!
+Policier : Regardez, le chat descend ! | ¡Mire, el gato baja! | Look, the cat is coming down! | Schauen Sie, die Katze kommt herunter! | Guardi, il gatto scende! | Olhe, o gato está descendo!
+Mamie : Très bien ! Mais où est le poisson ? | ¡Muy bien! Pero ¿dónde está el pescado? | Very good! But where is the fish? | Sehr gut! Aber wo ist der Fisch? | Molto bene! Ma dov'è il pesce? | Muito bem! Mas onde está o peixe?
+Policier : Pardon, madame. J'ai toujours faim le matin. | Perdón, señora. Siempre tengo hambre por la mañana. | Sorry, ma'am. I am always hungry in the morning. | Entschuldigung. Ich habe morgens immer Hunger. | Mi scusi, signora. Ho sempre fame la mattina. | Desculpe, senhora. Sempre tenho fome de manhã.
+? Où est le poisson à la fin ? | Le policier l'a mangé | Le chat l'a mangé | Il est dans la cuisine
+
+## Au marché | 🍎
+Vendeuse : Bonjour ! Que voulez-vous ? | ¡Buenos días! ¿Qué desea? | Good morning! What would you like? | Guten Morgen! Was möchten Sie? | Buongiorno! Che cosa desidera? | Bom dia! O que o senhor deseja?
+Tom : Je veux six pommes, s'il vous plaît. | Quiero seis manzanas, por favor. | I want six apples, please. | Ich möchte sechs Äpfel, bitte. | Vorrei sei mele, per favore. | Quero seis maçãs, por favor.
+Vendeuse : Rouges ou vertes ? | ¿Rojas o verdes? | Red or green? | Rote oder grüne? | Rosse o verdi? | Vermelhas ou verdes?
+Tom : Rouges. Et aussi un kilo de tomates. | Rojas. Y también un kilo de tomates. | Red. And also a kilo of tomatoes. | Rote. Und auch ein Kilo Tomaten. | Rosse. E anche un chilo di pomodori. | Vermelhas. E também um quilo de tomates.
+? Quelles pommes Tom choisit-il ? | Les rouges | Les vertes | Les jaunes
+Vendeuse : Les tomates sont très bonnes aujourd'hui. | Los tomates están muy buenos hoy. | The tomatoes are very good today. | Die Tomaten sind heute sehr gut. | I pomodori sono molto buoni oggi. | Os tomates estão muito bons hoje.
+Tom : Parfait. Combien ça coûte ? | Perfecto. ¿Cuánto cuesta? | Perfect. How much does it cost? | Perfekt. Wie viel kostet das? | Perfetto. Quanto costa? | Perfeito. Quanto custa?
+Vendeuse : Neuf dollars, s'il vous plaît. | Nueve dólares, por favor. | Nine dollars, please. | Neun Dollar, bitte. | Nove dollari, per favore. | Nove dólares, por favor.
+Tom : Voici dix dollars. | Aquí tiene diez dólares. | Here are ten dollars. | Hier sind zehn Dollar. | Ecco dieci dollari. | Aqui estão dez dólares.
+? Combien Tom doit-il payer ? | Neuf dollars | Dix dollars | Six dollars
+Vendeuse : Merci. Vous avez un sac ? | Gracias. ¿Tiene una bolsa? | Thank you. Do you have a bag? | Danke. Haben Sie eine Tasche? | Grazie. Ha una borsa? | Obrigada. O senhor tem uma sacola?
+Tom : Non, mais j'ai un grand chapeau. | No, pero tengo un sombrero grande. | No, but I have a big hat. | Nein, aber ich habe einen großen Hut. | No, ma ho un cappello grande. | Não, mas tenho um chapéu grande.
+Vendeuse : Un chapeau ? Pour les pommes ? | ¿Un sombrero? ¿Para las manzanas? | A hat? For the apples? | Einen Hut? Für die Äpfel? | Un cappello? Per le mele? | Um chapéu? Para as maçãs?
+Tom : Oui ! Et les tomates vont dans mes poches. | ¡Sí! Y los tomates van en mis bolsillos. | Yes! And the tomatoes go in my pockets. | Ja! Und die Tomaten kommen in meine Taschen. | Sì! E i pomodori vanno nelle mie tasche. | Sim! E os tomates vão nos meus bolsos.
+? Où Tom met-il les tomates ? | Dans ses poches | Dans son chapeau | Dans un sac
+
+## Le mauvais numéro | 📞
+Léa : Allô, bonjour ! Je voudrais une pizza. | ¡Hola, buenos días! Quisiera una pizza. | Hello, good morning! I would like a pizza. | Hallo, guten Morgen! Ich möchte eine Pizza. | Pronto, buongiorno! Vorrei una pizza. | Alô, bom dia! Eu queria uma pizza.
+Mamie : Une pizza ? Quelle bonne idée ! | ¿Una pizza? ¡Qué buena idea! | A pizza? What a good idea! | Eine Pizza? Was für eine gute Idee! | Una pizza? Che buona idea! | Uma pizza? Que boa ideia!
+Léa : Avec du fromage et des tomates, s'il vous plaît. | Con queso y tomate, por favor. | With cheese and tomatoes, please. | Mit Käse und Tomaten, bitte. | Con formaggio e pomodori, per favore. | Com queijo e tomate, por favor.
+Mamie : Moi, je préfère avec des légumes. | Yo la prefiero con verduras. | I prefer it with vegetables. | Ich mag sie lieber mit Gemüse. | Io la preferisco con le verdure. | Eu prefiro com legumes.
+? Quelle pizza Mamie préfère-t-elle ? | Avec des légumes | Avec du fromage | Avec du poulet
+Léa : Euh... d'accord. Combien ça coûte ? | Eh... de acuerdo. ¿Cuánto cuesta? | Uh... all right. How much does it cost? | Äh... in Ordnung. Wie viel kostet sie? | Ehm... va bene. Quanto costa? | Hum... tudo bem. Quanto custa?
+Mamie : Je ne sais pas. Je ne vends pas de pizzas ! | No lo sé. ¡No vendo pizzas! | I don't know. I don't sell pizzas! | Ich weiß es nicht. Ich verkaufe keine Pizzas! | Non lo so. Non vendo pizze! | Não sei. Eu não vendo pizzas!
+Léa : Ce n'est pas le restaurant ? | ¿No es el restaurante? | Isn't this the restaurant? | Ist das nicht das Restaurant? | Non è il ristorante? | Não é do restaurante?
+Mamie : Non, c'est ma maison. Je suis une grand-mère. | No, es mi casa. Soy una abuela. | No, it is my house. I am a grandmother. | Nein, das ist mein Haus. Ich bin eine Großmutter. | No, è casa mia. Sono una nonna. | Não, é a minha casa. Eu sou uma avó.
+? Qui Léa appelle-t-elle ? | Une grand-mère | Un restaurant | Un médecin
+Léa : Oh, pardon, madame ! Bonne journée ! | ¡Oh, perdón, señora! ¡Buen día! | Oh, sorry, ma'am! Have a nice day! | Oh, Entschuldigung! Schönen Tag! | Oh, mi scusi, signora! Buona giornata! | Ah, desculpe, senhora! Tenha um bom dia!
+Mamie : Attendez ! Vous avez faim ? | ¡Espere! ¿Tiene hambre? | Wait! Are you hungry? | Warten Sie! Haben Sie Hunger? | Aspetti! Ha fame? | Espere! A senhora está com fome?
+Léa : Oui, très faim. | Sí, mucha hambre. | Yes, very hungry. | Ja, großen Hunger. | Sì, molta fame. | Sim, muita fome.
+Mamie : J'ai de la soupe chaude. Venez chez moi ! | Tengo sopa caliente. ¡Venga a mi casa! | I have hot soup. Come to my house! | Ich habe heiße Suppe. Kommen Sie zu mir! | Ho della zuppa calda. Venga a casa mia! | Tenho sopa quente. Venha à minha casa!
+? Que propose Mamie ? | De manger chez elle | De rappeler demain | De faire une pizza
+
+## Il fait froid | 🧣
+Mamie : Hugo, il fait froid dehors ! | ¡Hugo, hace frío afuera! | Hugo, it is cold outside! | Hugo, es ist kalt draußen! | Hugo, fuori fa freddo! | Hugo, está frio lá fora!
+Hugo : Je sais, Mamie. J'ai un manteau. | Lo sé, abuela. Tengo un abrigo. | I know, Grandma. I have a coat. | Ich weiß, Oma. Ich habe einen Mantel. | Lo so, nonna. Ho un cappotto. | Eu sei, vovó. Tenho um casaco.
+Mamie : Et un chapeau ? Et des gants ? | ¿Y un sombrero? ¿Y guantes? | And a hat? And gloves? | Und einen Hut? Und Handschuhe? | E un cappello? E dei guanti? | E um chapéu? E luvas?
+Hugo : Mamie, l'école est à deux minutes ! | ¡Abuela, la escuela está a dos minutos! | Grandma, the school is two minutes away! | Oma, die Schule ist zwei Minuten entfernt! | Nonna, la scuola è a due minuti! | Vovó, a escola fica a dois minutos!
+? À quelle distance est l'école ? | À deux minutes | À dix minutes | À une heure
+Mamie : Il neige, mon petit. Voici un pull. | Está nevando, cariño. Aquí tienes un suéter. | It is snowing, my dear. Here is a sweater. | Es schneit, mein Schatz. Hier ist ein Pullover. | Nevica, tesoro. Ecco un maglione. | Está nevando, querido. Aqui está um suéter.
+Hugo : Mais j'ai déjà deux pulls ! | ¡Pero ya tengo dos suéteres! | But I already have two sweaters! | Aber ich habe schon zwei Pullover! | Ma ho già due maglioni! | Mas já tenho dois suéteres!
+Mamie : Trois, c'est mieux que deux. | Tres es mejor que dos. | Three is better than two. | Drei sind besser als zwei. | Tre è meglio di due. | Três é melhor do que dois.
+Hugo : Mamie, je ne peux pas marcher ! | ¡Abuela, no puedo caminar! | Grandma, I can't walk! | Oma, ich kann nicht laufen! | Nonna, non riesco a camminare! | Vovó, não consigo andar!
+? Pourquoi Hugo ne peut-il pas marcher ? | Il a trop de vêtements | Il a mal au pied | Il y a trop de neige
+Mamie : Tu es très beau. Bonne journée ! | Estás muy guapo. ¡Que tengas un buen día! | You look very handsome. Have a nice day! | Du siehst sehr gut aus. Schönen Tag! | Sei bellissimo. Buona giornata! | Você está muito bonito. Tenha um bom dia!
+Nina : Salut, Hugo ! Où vas-tu ? | ¡Hola, Hugo! ¿Adónde vas? | Hi, Hugo! Where are you going? | Hallo, Hugo! Wohin gehst du? | Ciao, Hugo! Dove vai? | Oi, Hugo! Aonde você vai?
+Hugo : À l'école. Tu ne viens pas ? | A la escuela. ¿No vienes? | To school. Aren't you coming? | In die Schule. Kommst du nicht? | A scuola. Tu non vieni? | Para a escola. Você não vem?
+Nina : Hugo, aujourd'hui, c'est dimanche ! | ¡Hugo, hoy es domingo! | Hugo, today is Sunday! | Hugo, heute ist Sonntag! | Hugo, oggi è domenica! | Hugo, hoje é domingo!
+? Pourquoi Nina ne va-t-elle pas à l'école ? | C'est dimanche | Elle est malade | Il fait trop froid
+
+# Le présent
+
+## Le rhume de Léa | 🤧
+Médecin : Bonjour, Léa. Qu'est-ce qui ne va pas ? | Buenos días, Léa. ¿Qué le pasa? | Good morning, Léa. What is wrong? | Guten Morgen, Léa. Was fehlt Ihnen? | Buongiorno, Léa. Che cosa c'è che non va? | Bom dia, Léa. O que a senhora está sentindo?
+Léa : J'ai mal à la tête et je tousse. | Me duele la cabeza y tengo tos. | I have a headache and a cough. | Ich habe Kopfschmerzen und Husten. | Ho mal di testa e la tosse. | Estou com dor de cabeça e tosse.
+Médecin : Avez-vous de la fièvre ? | ¿Tiene fiebre? | Do you have a fever? | Haben Sie Fieber? | Ha la febbre? | A senhora está com febre?
+Léa : Non, mais je dors très mal. | No, pero duermo muy mal. | No, but I sleep very badly. | Nein, aber ich schlafe sehr schlecht. | No, ma dormo molto male. | Não, mas durmo muito mal.
+? Quel problème Léa n'a-t-elle pas ? | De la fièvre | De la toux | Mal à la tête
+Médecin : Vous devez rester à la maison trois jours. | Debe quedarse en casa tres días. | You must stay at home for three days. | Sie müssen drei Tage zu Hause bleiben. | Deve restare a casa tre giorni. | A senhora deve ficar em casa por três dias.
+Léa : Je ne peux pas aller au travail ? | ¿No puedo ir al trabajo? | I can't go to work? | Ich kann nicht zur Arbeit gehen? | Non posso andare al lavoro? | Não posso ir ao trabalho?
+Médecin : Non. C'est impossible. | No. Es imposible. | No. It is impossible. | Nein. Das ist unmöglich. | No. È impossibile. | Não. É impossível.
+Léa : Merci, docteur ! Je me sens déjà mieux. | ¡Gracias, doctor! Ya me siento mejor. | Thank you, doctor! I already feel better. | Danke, Herr Doktor! Ich fühle mich schon besser. | Grazie, dottore! Mi sento già meglio. | Obrigada, doutor! Já me sinto melhor.
+? Pourquoi Léa se sent-elle mieux ? | Elle n'a pas à travailler | Le médicament est bon | Elle a bien dormi
+
+## La robe rouge | 👗
+Vendeuse : Bonjour ! Je peux vous aider ? | ¡Buenos días! ¿Puedo ayudarla? | Hello! Can I help you? | Guten Tag! Kann ich Ihnen helfen? | Buongiorno! Posso aiutarla? | Bom dia! Posso ajudar?
+Léa : Oui, je cherche une robe pour un mariage. | Sí, busco un vestido para una boda. | Yes, I am looking for a dress for a wedding. | Ja, ich suche ein Kleid für eine Hochzeit. | Sì, cerco un vestito per un matrimonio. | Sim, estou procurando um vestido para um casamento.
+Vendeuse : Cette robe rouge est magnifique. | Este vestido rojo es precioso. | This red dress is gorgeous. | Dieses rote Kleid ist wunderschön. | Questo vestito rosso è bellissimo. | Este vestido vermelho é maravilhoso.
+Léa : C'est vrai. Combien coûte-t-elle ? | Es verdad. ¿Cuánto cuesta? | That is true. How much does it cost? | Das stimmt. Wie viel kostet es? | È vero. Quanto costa? | É verdade. Quanto custa?
+? Pourquoi Léa veut-elle une robe ? | Pour un mariage | Pour le travail | Pour un anniversaire
+Vendeuse : Deux cents dollars. | Doscientos dólares. | Two hundred dollars. | Zweihundert Dollar. | Duecento dollari. | Duzentos dólares.
+Léa : C'est trop cher pour moi. | Es demasiado caro para mí. | It is too expensive for me. | Das ist zu teuer für mich. | È troppo caro per me. | É caro demais para mim.
+Vendeuse : La même robe existe en vert, à cinquante dollars. | Tenemos el mismo vestido en verde, por cincuenta dólares. | We have the same dress in green, for fifty dollars. | Das gleiche Kleid gibt es in Grün, für fünfzig Dollar. | C'è lo stesso vestito in verde, a cinquanta dollari. | Temos o mesmo vestido em verde, por cinquenta dólares.
+Léa : Parfait ! Le vert est ma couleur préférée. | ¡Perfecto! El verde es mi color favorito. | Perfect! Green is my favorite color. | Perfekt! Grün ist meine Lieblingsfarbe. | Perfetto! Il verde è il mio colore preferito. | Perfeito! Verde é a minha cor favorita.
+? Que choisit Léa ? | La robe verte | La robe rouge | Rien du tout
+
+## Le grand secret | 🤫
+Nina : Hugo, tu sais garder un secret ? | Hugo, ¿sabes guardar un secreto? | Hugo, can you keep a secret? | Hugo, kannst du ein Geheimnis behalten? | Hugo, sai mantenere un segreto? | Hugo, você sabe guardar um segredo?
+Hugo : Bien sûr ! Je ne dis jamais rien. | ¡Claro! Nunca digo nada. | Of course! I never say anything. | Natürlich! Ich sage nie etwas. | Certo! Non dico mai niente. | Claro! Eu nunca digo nada.
+Nina : Samedi, nous faisons une fête pour Mamie. | El sábado hacemos una fiesta para la abuela. | On Saturday, we are having a party for Grandma. | Am Samstag machen wir eine Party für Oma. | Sabato facciamo una festa per la nonna. | No sábado vamos fazer uma festa para a vovó.
+Hugo : Super ! Elle le sait ? | ¡Genial! ¿Ella lo sabe? | Great! Does she know? | Super! Weiß sie es? | Fantastico! Lei lo sa? | Que legal! Ela sabe?
+? Quel est le secret ? | Une fête pour Mamie | Un cadeau pour Hugo | Un voyage samedi
+Nina : Non, c'est une surprise. | No, es una sorpresa. | No, it is a surprise. | Nein, es ist eine Überraschung. | No, è una sorpresa. | Não, é uma surpresa.
+Mamie : Bonjour, les enfants ! De quoi parlez-vous ? | ¡Hola, niños! ¿De qué hablan? | Hello, children! What are you talking about? | Hallo, Kinder! Worüber sprecht ihr? | Ciao, bambini! Di cosa parlate? | Olá, crianças! Do que vocês estão falando?
+Hugo : De rien ! Pas de la fête de samedi ! | ¡De nada! ¡No de la fiesta del sábado! | Nothing! Not about the party on Saturday! | Über nichts! Nicht über die Party am Samstag! | Di niente! Non della festa di sabato! | De nada! Não da festa de sábado!
+Nina : Hugo... tu parles trop ! | Hugo... ¡hablas demasiado! | Hugo... you talk too much! | Hugo... du redest zu viel! | Hugo... parli troppo! | Hugo... você fala demais!
+? Que fait Hugo ? | Il révèle le secret | Il oublie la fête | Il se fâche contre Nina
+
+## Le cours de cuisine | 👨‍🍳
+Léa : Tom, qu'est-ce que tu fais ? | Tom, ¿qué haces? | Tom, what are you doing? | Tom, was machst du? | Tom, che cosa fai? | Tom, o que você está fazendo?
+Tom : Je prépare le souper. C'est une nouvelle recette. | Preparo la cena. Es una receta nueva. | I am making dinner. It is a new recipe. | Ich mache das Abendessen. Es ist ein neues Rezept. | Preparo la cena. È una ricetta nuova. | Estou preparando o jantar. É uma receita nova.
+Léa : Ça sent bizarre... | Huele raro... | It smells strange... | Es riecht komisch... | C'è uno strano odore... | Está com um cheiro estranho...
+Tom : Il faut deux oignons et beaucoup d'ail. | Se necesitan dos cebollas y mucho ajo. | You need two onions and a lot of garlic. | Man braucht zwei Zwiebeln und viel Knoblauch. | Ci vogliono due cipolle e molto aglio. | Precisa de duas cebolas e muito alho.
+? Que faut-il pour la recette ? | Des oignons et de l'ail | Des tomates et du sel | Des œufs et du sucre
+Léa : Combien d'ail as-tu mis ? | ¿Cuánto ajo pusiste? | How much garlic did you use? | Wie viel Knoblauch hast du genommen? | Quanto aglio hai messo? | Quanto alho você colocou?
+Tom : Dix têtes, comme dans la recette. | Diez cabezas, como en la receta. | Ten heads of garlic, like in the recipe. | Zehn Knollen, wie im Rezept. | Dieci teste, come nella ricetta. | Dez cabeças, como na receita.
+Léa : Tom, la recette est pour cinquante personnes ! | ¡Tom, la receta es para cincuenta personas! | Tom, the recipe is for fifty people! | Tom, das Rezept ist für fünfzig Personen! | Tom, la ricetta è per cinquanta persone! | Tom, a receita é para cinquenta pessoas!
+Tom : Nous pouvons inviter les voisins ? | ¿Podemos invitar a los vecinos? | Can we invite the neighbors? | Können wir die Nachbarn einladen? | Possiamo invitare i vicini? | Podemos convidar os vizinhos?
+? Quelle est l'erreur de Tom ? | La recette est pour cinquante personnes | Il a oublié le sel | Le four est éteint
+
+## L'examen | 📝
+Nina : Tu es prêt pour l'examen d'anglais ? | ¿Estás listo para el examen de inglés? | Are you ready for the English exam? | Bist du bereit für die Englischprüfung? | Sei pronto per l'esame d'inglese? | Você está pronto para a prova de inglês?
+Hugo : Non ! Je ne comprends rien à la grammaire. | ¡No! No entiendo nada de gramática. | No! I don't understand anything about grammar. | Nein! Ich verstehe nichts von Grammatik. | No! Non capisco niente di grammatica. | Não! Não entendo nada de gramática.
+Nina : Je peux t'aider ce soir, si tu veux. | Puedo ayudarte esta noche, si quieres. | I can help you tonight, if you want. | Ich kann dir heute Abend helfen, wenn du willst. | Posso aiutarti stasera, se vuoi. | Posso ajudar você hoje à noite, se quiser.
+Hugo : Merci ! À quelle heure ? | ¡Gracias! ¿A qué hora? | Thanks! At what time? | Danke! Um wie viel Uhr? | Grazie! A che ora? | Obrigado! A que horas?
+Nina : À sept heures, à la bibliothèque. | A las siete, en la biblioteca. | At seven, at the library. | Um sieben Uhr, in der Bibliothek. | Alle sette, in biblioteca. | Às sete, na biblioteca.
+? Où vont-ils étudier ? | À la bibliothèque | Chez Nina | À l'école
+Hugo : Parfait. L'examen est mardi, n'est-ce pas ? | Perfecto. El examen es el martes, ¿verdad? | Perfect. The exam is on Tuesday, right? | Perfekt. Die Prüfung ist am Dienstag, oder? | Perfetto. L'esame è martedì, vero? | Perfeito. A prova é na terça-feira, certo?
+Nina : Non, Hugo. Il est dans dix minutes. | No, Hugo. Es dentro de diez minutos. | No, Hugo. It is in ten minutes. | Nein, Hugo. Sie ist in zehn Minuten. | No, Hugo. È tra dieci minuti. | Não, Hugo. É daqui a dez minutos.
+Hugo : Alors, j'ai besoin d'un miracle ! | ¡Entonces necesito un milagro! | Then I need a miracle! | Dann brauche ich ein Wunder! | Allora ho bisogno di un miracolo! | Então eu preciso de um milagre!
+? Quand est l'examen ? | Dans dix minutes | Mardi | Ce soir à sept heures
+
+## Le voisin bruyant | 🎺
+Léa : Tom, tu entends cette musique ? | Tom, ¿oyes esa música? | Tom, do you hear that music? | Tom, hörst du diese Musik? | Tom, senti questa musica? | Tom, você está ouvindo essa música?
+Tom : Oui. Ça vient de la maison d'à côté. | Sí. Viene de la casa de al lado. | Yes. It is coming from the house next door. | Ja. Sie kommt aus dem Haus nebenan. | Sì. Viene dalla casa accanto. | Sim. Vem da casa ao lado.
+Léa : Il est minuit ! Je veux dormir. | ¡Es medianoche! Quiero dormir. | It is midnight! I want to sleep. | Es ist Mitternacht! Ich will schlafen. | È mezzanotte! Voglio dormire. | É meia-noite! Quero dormir.
+Tom : C'est une trompette, je crois. | Es una trompeta, creo. | It is a trumpet, I think. | Das ist eine Trompete, glaube ich. | È una tromba, credo. | É um trompete, eu acho.
+? Quel est le problème de Léa ? | Elle ne peut pas dormir | Elle a perdu sa trompette | Elle déteste sa maison
+Léa : Nous devons parler au voisin. | Tenemos que hablar con el vecino. | We have to talk to the neighbor. | Wir müssen mit dem Nachbarn sprechen. | Dobbiamo parlare con il vicino. | Precisamos falar com o vizinho.
+Tom : Tu peux y aller ? Je suis timide. | ¿Puedes ir tú? Soy tímido. | Can you go? I am shy. | Kannst du gehen? Ich bin schüchtern. | Puoi andare tu? Sono timido. | Você pode ir? Eu sou tímido.
+Léa : D'accord, j'y vais. Bonsoir ! Il y a quelqu'un ? | De acuerdo, voy yo. ¡Buenas noches! ¿Hay alguien? | All right, I am going. Good evening! Is anyone there? | In Ordnung, ich gehe. Guten Abend! Ist da jemand? | Va bene, vado io. Buonasera! C'è qualcuno? | Tudo bem, eu vou. Boa noite! Tem alguém aí?
+Mamie : Bonsoir ! Vous aimez ma musique ? | ¡Buenas noches! ¿Le gusta mi música? | Good evening! Do you like my music? | Guten Abend! Gefällt Ihnen meine Musik? | Buonasera! Le piace la mia musica? | Boa noite! A senhora gosta da minha música?
+? Qui joue de la trompette ? | Mamie | Tom | Le policier
+Léa : Oh ! C'est vous qui jouez ? | ¡Oh! ¿Es usted quien toca? | Oh! Are you the one playing? | Oh! Spielen Sie das? | Oh! È lei che suona? | Ah! É a senhora que está tocando?
+Mamie : Oui, j'apprends. J'ai un concert samedi. | Sí, estoy aprendiendo. Tengo un concierto el sábado. | Yes, I am learning. I have a concert on Saturday. | Ja, ich lerne es. Ich habe am Samstag ein Konzert. | Sì, sto imparando. Ho un concerto sabato. | Sim, estou aprendendo. Tenho um concerto no sábado.
+Tom : Alors, Léa ? Que dit le voisin ? | ¿Y bien, Léa? ¿Qué dice el vecino? | So, Léa? What does the neighbor say? | Na, Léa? Was sagt der Nachbar? | Allora, Léa? Che cosa dice il vicino? | E então, Léa? O que o vizinho disse?
+Léa : Nous avons deux billets pour samedi ! | ¡Tenemos dos entradas para el sábado! | We have two tickets for Saturday! | Wir haben zwei Karten für Samstag! | Abbiamo due biglietti per sabato! | Temos dois ingressos para sábado!
+? Que vont faire Léa et Tom samedi ? | Aller au concert | Déménager | Apprendre la trompette
+
+## Le régime de Tom | 🥗
+Tom : C'est décidé : je mange mieux ! | Está decidido: ¡voy a comer mejor! | It is decided: I am going to eat better! | Es ist entschieden: Ich esse jetzt besser! | Ho deciso: mangio meglio! | Está decidido: vou comer melhor!
+Léa : Bravo ! Que manges-tu à midi ? | ¡Muy bien! ¿Qué comes al mediodía? | Well done! What are you eating for lunch? | Super! Was isst du zu Mittag? | Bravo! Che cosa mangi a pranzo? | Muito bem! O que você vai comer no almoço?
+Tom : Une salade, une pomme et de l'eau. | Una ensalada, una manzana y agua. | A salad, an apple and water. | Einen Salat, einen Apfel und Wasser. | Un'insalata, una mela e dell'acqua. | Uma salada, uma maçã e água.
+Léa : C'est tout ? Tu es courageux. | ¿Eso es todo? Eres valiente. | Is that all? You are brave. | Ist das alles? Du bist mutig. | È tutto? Sei coraggioso. | É só isso? Você é corajoso.
+? Que mange Tom à midi ? | Une salade et une pomme | Une pizza et une salade | De la soupe et du pain
+Tom : Je ne pense jamais au chocolat. | Nunca pienso en chocolate. | I never think about chocolate. | Ich denke nie an Schokolade. | Non penso mai al cioccolato. | Nunca penso em chocolate.
+Léa : Jamais ? C'est difficile à croire. | ¿Nunca? Es difícil de creer. | Never? That is hard to believe. | Nie? Das ist schwer zu glauben. | Mai? È difficile da credere. | Nunca? É difícil de acreditar.
+Tom : Ni aux gâteaux, ni à la glace... | Ni en pasteles, ni en helado... | Not about cakes, not about ice cream... | Nicht an Kuchen, nicht an Eis... | Né alle torte, né al gelato... | Nem em bolos, nem em sorvete...
+Léa : Tom, tu parles seulement de desserts. | Tom, solo hablas de postres. | Tom, you are only talking about desserts. | Tom, du sprichst nur von Desserts. | Tom, parli solo di dolci. | Tom, você só fala de sobremesas.
+? De quoi Tom parle-t-il sans arrêt ? | De desserts | De sport | De son travail
+Tom : Qu'est-ce que tu as dans ton sac ? | ¿Qué tienes en tu bolso? | What do you have in your bag? | Was hast du in deiner Tasche? | Che cos'hai nella borsa? | O que você tem na bolsa?
+Léa : Rien... Seulement un petit biscuit. | Nada... Solo una galletita. | Nothing... Just a little cookie. | Nichts... Nur einen kleinen Keks. | Niente... Solo un biscottino. | Nada... Só um biscoitinho.
+Tom : Donne-moi la moitié, s'il te plaît ! | ¡Dame la mitad, por favor! | Give me half, please! | Gib mir bitte die Hälfte! | Dammi la metà, per favore! | Me dê a metade, por favor!
+Léa : Ton régime dure depuis dix minutes ! | ¡Tu dieta dura desde hace diez minutos! | Your diet started ten minutes ago! | Deine Diät dauert erst zehn Minuten! | La tua dieta è iniziata da dieci minuti! | Sua dieta começou há dez minutos!
+? Depuis quand Tom est-il au régime ? | Depuis dix minutes | Depuis dix jours | Depuis lundi
+
+## Le restaurant chic | 🍽️
+Serveur : Bonsoir. Avez-vous une réservation ? | Buenas noches. ¿Tienen una reserva? | Good evening. Do you have a reservation? | Guten Abend. Haben Sie eine Reservierung? | Buonasera. Avete una prenotazione? | Boa noite. Os senhores têm uma reserva?
+Tom : Oui, une table pour deux personnes. | Sí, una mesa para dos personas. | Yes, a table for two people. | Ja, einen Tisch für zwei Personen. | Sì, un tavolo per due persone. | Sim, uma mesa para duas pessoas.
+Serveur : Très bien. Voici le menu. | Muy bien. Aquí tienen el menú. | Very good. Here is the menu. | Sehr gut. Hier ist die Speisekarte. | Molto bene. Ecco il menù. | Muito bem. Aqui está o cardápio.
+Léa : Tom, je ne comprends rien à ce menu. | Tom, no entiendo nada de este menú. | Tom, I don't understand anything on this menu. | Tom, ich verstehe nichts auf dieser Speisekarte. | Tom, non capisco niente di questo menù. | Tom, não entendo nada deste cardápio.
+? Quel est le problème de Léa ? | Elle ne comprend pas le menu | Elle n'a pas de table | Elle n'a pas faim
+Tom : Moi non plus, mais c'est très chic. | Yo tampoco, pero es muy elegante. | Me neither, but it is very fancy. | Ich auch nicht, aber es ist sehr schick. | Neanch'io, ma è molto elegante. | Eu também não, mas é muito chique.
+Serveur : Vous avez choisi ? | ¿Ya eligieron? | Have you chosen? | Haben Sie gewählt? | Avete scelto? | Já escolheram?
+Tom : Nous prenons le numéro sept, s'il vous plaît. | Queremos el número siete, por favor. | We will have number seven, please. | Wir nehmen die Nummer sieben, bitte. | Prendiamo il numero sette, per favore. | Queremos o número sete, por favor.
+Serveur : Le numéro sept ? Vous êtes sûr, monsieur ? | ¿El número siete? ¿Está seguro, señor? | Number seven? Are you sure, sir? | Die Nummer sieben? Sind Sie sicher? | Il numero sette? È sicuro, signore? | O número sete? Tem certeza, senhor?
+? Que commande Tom ? | Le numéro sept | Le numéro deux | Le plat du jour
+Tom : Bien sûr. C'est mon plat préféré ! | Claro. ¡Es mi plato favorito! | Of course. It is my favorite dish! | Natürlich. Das ist mein Lieblingsgericht! | Certo. È il mio piatto preferito! | Claro. É o meu prato favorito!
+Serveur : Monsieur, le numéro sept est le pianiste. | Señor, el número siete es el pianista. | Sir, number seven is the pianist. | Entschuldigung, die Nummer sieben ist der Pianist. | Signore, il numero sette è il pianista. | Senhor, o número sete é o pianista.
+Léa : Ce n'est pas grave. Est-ce qu'il joue bien ? | No importa. ¿Toca bien? | It doesn't matter. Does he play well? | Das macht nichts. Spielt er gut? | Non importa. Suona bene? | Não faz mal. Ele toca bem?
+Tom : J'espère. Et deux pizzas, s'il vous plaît ! | Eso espero. ¡Y dos pizzas, por favor! | I hope so. And two pizzas, please! | Ich hoffe es. Und zwei Pizzas, bitte! | Lo spero. E due pizze, per favore! | Espero que sim. E duas pizzas, por favor!
+? Qu'est-ce que le numéro sept ? | Le pianiste | Une pizza | Un dessert
+
+## La panne d'internet | 📶
+Nina : Internet ne marche plus ! C'est terrible ! | ¡Internet ya no funciona! ¡Es terrible! | The internet doesn't work anymore! It is terrible! | Das Internet funktioniert nicht mehr! Das ist schrecklich! | Internet non funziona più! È terribile! | A internet não funciona mais! É terrível!
+Hugo : Qu'est-ce qu'on fait maintenant ? | ¿Qué hacemos ahora? | What do we do now? | Was machen wir jetzt? | Che cosa facciamo adesso? | O que a gente faz agora?
+Mamie : Vous pouvez lire un livre. | Pueden leer un libro. | You can read a book. | Ihr könnt ein Buch lesen. | Potete leggere un libro. | Vocês podem ler um livro.
+Nina : Un livre ? Où est le bouton ? | ¿Un libro? ¿Dónde está el botón? | A book? Where is the button? | Ein Buch? Wo ist der Knopf? | Un libro? Dov'è il pulsante? | Um livro? Onde fica o botão?
+? Que propose Mamie d'abord ? | De lire un livre | De regarder un film | De faire un gâteau
+Mamie : Très drôle. Vous connaissez les cartes ? | Muy gracioso. ¿Conocen los juegos de cartas? | Very funny. Do you know any card games? | Sehr lustig. Kennt ihr Kartenspiele? | Molto divertente. Conoscete i giochi di carte? | Muito engraçado. Vocês conhecem jogos de cartas?
+Hugo : Un peu. Tu nous apprends un jeu ? | Un poco. ¿Nos enseñas un juego? | A little. Will you teach us a game? | Ein bisschen. Bringst du uns ein Spiel bei? | Un po'. Ci insegni un gioco? | Um pouco. Você nos ensina um jogo?
+Mamie : D'accord. Le perdant fait la vaisselle. | De acuerdo. El que pierde lava los platos. | All right. The loser does the dishes. | In Ordnung. Der Verlierer macht den Abwasch. | Va bene. Chi perde lava i piatti. | Tudo bem. Quem perder lava a louça.
+Nina : Je gagne toujours. Je n'ai pas peur ! | Yo siempre gano. ¡No tengo miedo! | I always win. I am not afraid! | Ich gewinne immer. Ich habe keine Angst! | Io vinco sempre. Non ho paura! | Eu sempre ganho. Não tenho medo!
+? Que doit faire le perdant ? | La vaisselle | Les devoirs | Le souper
+Mamie : Voilà, j'ai encore gagné. | Listo, gané otra vez. | There, I won again. | So, ich habe wieder gewonnen. | Ecco, ho vinto di nuovo. | Pronto, ganhei de novo.
+Hugo : Dix fois ! Mamie, comment fais-tu ? | ¡Diez veces! Abuela, ¿cómo lo haces? | Ten times! Grandma, how do you do it? | Zehnmal! Oma, wie machst du das? | Dieci volte! Nonna, come fai? | Dez vezes! Vovó, como você faz isso?
+Nina : Hugo, regarde ! Internet marche de nouveau ! | ¡Hugo, mira! ¡Internet funciona de nuevo! | Hugo, look! The internet works again! | Hugo, schau! Das Internet funktioniert wieder! | Hugo, guarda! Internet funziona di nuovo! | Hugo, olhe! A internet voltou a funcionar!
+Hugo : Pas maintenant, Nina. Je veux gagner une fois ! | Ahora no, Nina. ¡Quiero ganar una vez! | Not now, Nina. I want to win once! | Nicht jetzt, Nina. Ich will einmal gewinnen! | Non adesso, Nina. Voglio vincere una volta! | Agora não, Nina. Quero ganhar uma vez!
+? Pourquoi Hugo continue-t-il à jouer ? | Il veut gagner | Internet ne marche pas | Mamie l'oblige
+
+## Le match de soccer | ⚽
+Hugo : Le match commence dans une heure ! | ¡El partido empieza en una hora! | The game starts in an hour! | Das Spiel beginnt in einer Stunde! | La partita comincia tra un'ora! | O jogo começa em uma hora!
+Nina : Notre équipe est prête ? | ¿Nuestro equipo está listo? | Is our team ready? | Ist unsere Mannschaft bereit? | La nostra squadra è pronta? | Nosso time está pronto?
+Hugo : Non, il manque un joueur. Paul est malade. | No, falta un jugador. Paul está enfermo. | No, one player is missing. Paul is sick. | Nein, ein Spieler fehlt. Paul ist krank. | No, manca un giocatore. Paul è malato. | Não, falta um jogador. Paul está doente.
+Nina : Nous devons trouver quelqu'un ! | ¡Tenemos que encontrar a alguien! | We have to find someone! | Wir müssen jemanden finden! | Dobbiamo trovare qualcuno! | Precisamos encontrar alguém!
+? Pourquoi manque-t-il un joueur ? | Paul est malade | Paul est en vacances | Paul est en retard
+Hugo : Monsieur ! Vous savez jouer au soccer ? | ¡Señor! ¿Sabe jugar al fútbol? | Sir! Can you play soccer? | Entschuldigung! Können Sie Fußball spielen? | Signore! Sa giocare a calcio? | Senhor! O senhor sabe jogar futebol?
+Policier : Moi ? Je travaille, les enfants. | ¿Yo? Estoy trabajando, niños. | Me? I am working, children. | Ich? Ich arbeite, Kinder. | Io? Sto lavorando, bambini. | Eu? Estou trabalhando, crianças.
+Nina : C'est une urgence ! | ¡Es una emergencia! | It is an emergency! | Das ist ein Notfall! | È un'emergenza! | É uma emergência!
+Policier : Une urgence ? Alors, je dois venir ! | ¿Una emergencia? ¡Entonces tengo que ir! | An emergency? Then I must come! | Ein Notfall? Dann muss ich kommen! | Un'emergenza? Allora devo venire! | Uma emergência? Então eu tenho que ir!
+? Pourquoi le policier accepte-t-il ? | Nina dit que c'est une urgence | Il ne travaille pas | Il connaît Paul
+Hugo : Vous courez très vite, monsieur ! | ¡Corre muy rápido, señor! | You run very fast, sir! | Sie laufen sehr schnell! | Corre molto veloce, signore! | O senhor corre muito rápido!
+Policier : Je cours après les voleurs tous les jours. | Corro detrás de los ladrones todos los días. | I run after thieves every day. | Ich laufe jeden Tag Dieben hinterher. | Corro dietro ai ladri tutti i giorni. | Corro atrás de ladrões todos os dias.
+Nina : Nous gagnons cinq à zéro ! | ¡Vamos ganando cinco a cero! | We are winning five to zero! | Wir führen fünf zu null! | Vinciamo cinque a zero! | Estamos ganhando de cinco a zero!
+Policier : Et l'autre équipe veut appeler la police ! | ¡Y el otro equipo quiere llamar a la policía! | And the other team wants to call the police! | Und die andere Mannschaft will die Polizei rufen! | E l'altra squadra vuole chiamare la polizia! | E o outro time quer chamar a polícia!
+? Quel est le score ? | Cinq à zéro | Cinq à deux | Zéro à zéro
+
+# Passé, futur et conditionnel
+
+## Les vacances de Tom | 🏖️
+Léa : Alors, comment étaient tes vacances ? | Entonces, ¿cómo estuvieron tus vacaciones? | So, how was your vacation? | Na, wie war dein Urlaub? | Allora, come sono andate le tue vacanze? | Então, como foram as suas férias?
+Tom : Terribles ! Il a plu tous les jours. | ¡Terribles! Llovió todos los días. | Terrible! It rained every day. | Schrecklich! Es hat jeden Tag geregnet. | Terribili! Ha piovuto tutti i giorni. | Terríveis! Choveu todos os dias.
+Léa : Oh non ! Tu n'es pas allé à la plage ? | ¡Oh, no! ¿No fuiste a la playa? | Oh no! Didn't you go to the beach? | Oh nein! Bist du nicht an den Strand gegangen? | Oh no! Non sei andato in spiaggia? | Ah, não! Você não foi à praia?
+Tom : Une fois. J'ai perdu mes lunettes dans la mer. | Una vez. Perdí mis lentes en el mar. | Once. I lost my glasses in the sea. | Einmal. Ich habe meine Brille im Meer verloren. | Una volta. Ho perso gli occhiali in mare. | Uma vez. Perdi meus óculos no mar.
+? Qu'est-ce que Tom a perdu ? | Ses lunettes | Son passeport | Sa valise
+Léa : Et l'hôtel ? | ¿Y el hotel? | And the hotel? | Und das Hotel? | E l'albergo? | E o hotel?
+Tom : Il y avait une souris dans ma chambre. | Había un ratón en mi habitación. | There was a mouse in my room. | In meinem Zimmer war eine Maus. | C'era un topo nella mia camera. | Havia um rato no meu quarto.
+Léa : Tu ne retourneras jamais là-bas ! | ¡Nunca volverás allí! | You will never go back there! | Du wirst nie wieder dorthin fahren! | Non tornerai mai più lì! | Você nunca vai voltar lá!
+Tom : Si, en juillet. J'ai rencontré une femme merveilleuse ! | Sí, en julio. ¡Conocí a una mujer maravillosa! | Yes, I will, in July. I met a wonderful woman! | Doch, im Juli. Ich habe eine wunderbare Frau kennengelernt! | Sì, a luglio. Ho conosciuto una donna meravigliosa! | Vou, sim, em julho. Conheci uma mulher maravilhosa!
+? Pourquoi Tom veut-il y retourner ? | Il a rencontré quelqu'un | Il adore l'hôtel | Il cherche ses lunettes
+
+## Quand Mamie était jeune | 📷
+Nina : Mamie, qui est cette femme sur la photo ? | Abuela, ¿quién es esta mujer de la foto? | Grandma, who is this woman in the photo? | Oma, wer ist diese Frau auf dem Foto? | Nonna, chi è questa donna nella foto? | Vovó, quem é esta mulher na foto?
+Mamie : C'est moi ! J'avais vingt ans. | ¡Soy yo! Tenía veinte años. | It is me! I was twenty years old. | Das bin ich! Ich war zwanzig Jahre alt. | Sono io! Avevo vent'anni. | Sou eu! Eu tinha vinte anos.
+Nina : Tu avais une moto ? | ¿Tenías una moto? | You had a motorcycle? | Du hattest ein Motorrad? | Avevi una moto? | Você tinha uma moto?
+Mamie : Oui. Je voyageais seule dans tout le pays. | Sí. Viajaba sola por todo el país. | Yes. I used to travel alone all over the country. | Ja. Ich bin allein durch das ganze Land gereist. | Sì. Viaggiavo da sola per tutto il paese. | Sim. Eu viajava sozinha por todo o país.
+? Que faisait Mamie à vingt ans ? | Elle voyageait à moto | Elle travaillait dans une usine | Elle étudiait la musique
+Nina : Tu n'avais pas peur ? | ¿No tenías miedo? | Weren't you afraid? | Hattest du keine Angst? | Non avevi paura? | Você não tinha medo?
+Mamie : Jamais. J'ai rencontré ton grand-père sur la route. | Nunca. Conocí a tu abuelo en la carretera. | Never. I met your grandfather on the road. | Nie. Ich habe deinen Großvater unterwegs kennengelernt. | Mai. Ho conosciuto tuo nonno per strada. | Nunca. Conheci seu avô na estrada.
+Nina : Il avait une moto aussi ? | ¿Él también tenía una moto? | Did he have a motorcycle too? | Hatte er auch ein Motorrad? | Anche lui aveva una moto? | Ele também tinha uma moto?
+Mamie : Non, il était policier. J'allais trop vite ! | No, era policía. ¡Yo iba demasiado rápido! | No, he was a police officer. I was going too fast! | Nein, er war Polizist. Ich bin zu schnell gefahren! | No, era un poliziotto. Andavo troppo veloce! | Não, ele era policial. Eu estava indo rápido demais!
+? Comment a-t-elle rencontré Grand-père ? | Il l'a arrêtée : elle roulait trop vite | Il réparait sa moto | Ils étaient voisins
+
+## Le sac volé | 👜
+Léa : Monsieur, quelqu'un a volé mon sac ! | ¡Señor, alguien robó mi bolso! | Sir, someone stole my bag! | Entschuldigung, jemand hat meine Tasche gestohlen! | Signore, qualcuno ha rubato la mia borsa! | Senhor, alguém roubou a minha bolsa!
+Policier : Calmez-vous, madame. Où étiez-vous ? | Cálmese, señora. ¿Dónde estaba? | Calm down, ma'am. Where were you? | Beruhigen Sie sich. Wo waren Sie? | Si calmi, signora. Dov'era? | Calma, senhora. Onde a senhora estava?
+Léa : J'étais au parc. Je lisais un roman. | Estaba en el parque. Leía una novela. | I was at the park. I was reading a novel. | Ich war im Park. Ich habe einen Roman gelesen. | Ero al parco. Leggevo un romanzo. | Eu estava no parque. Estava lendo um romance.
+Policier : Avez-vous vu le voleur ? | ¿Vio al ladrón? | Did you see the thief? | Haben Sie den Dieb gesehen? | Ha visto il ladro? | A senhora viu o ladrão?
+? Que faisait Léa au parc ? | Elle lisait | Elle courait | Elle dormait
+Léa : Oui. Il était petit et très rapide. | Sí. Era pequeño y muy rápido. | Yes. He was small and very fast. | Ja. Er war klein und sehr schnell. | Sì. Era piccolo e molto veloce. | Sim. Ele era pequeno e muito rápido.
+Policier : De quelle couleur étaient ses cheveux ? | ¿De qué color era su pelo? | What color was his hair? | Welche Farbe hatten seine Haare? | Di che colore erano i suoi capelli? | De que cor era o cabelo dele?
+Léa : Bruns, avec une longue queue. | Castaño, con una cola larga. | Brown, with a long tail. | Braun, mit einem langen Schwanz. | Castani, con una lunga coda. | Castanho, com uma cauda comprida.
+Policier : Une queue ? Madame, c'était un singe ! | ¿Una cola? ¡Señora, era un mono! | A tail? Ma'am, it was a monkey! | Einen Schwanz? Das war ein Affe! | Una coda? Signora, era una scimmia! | Uma cauda? Senhora, era um macaco!
+? Qui a volé le sac ? | Un singe | Un enfant | Un chien
+
+## La maison du futur | 🤖
+Hugo : Comment sera la vie dans cinquante ans ? | ¿Cómo será la vida dentro de cincuenta años? | What will life be like in fifty years? | Wie wird das Leben in fünfzig Jahren sein? | Come sarà la vita tra cinquant'anni? | Como será a vida daqui a cinquenta anos?
+Nina : Nous aurons des robots à la maison. | Tendremos robots en casa. | We will have robots at home. | Wir werden Roboter zu Hause haben. | Avremo dei robot in casa. | Teremos robôs em casa.
+Hugo : Ils feront le ménage ? | ¿Harán la limpieza? | Will they do the cleaning? | Werden sie putzen? | Faranno le pulizie? | Eles vão fazer a limpeza?
+Nina : Oui, et ils prépareront les repas. | Sí, y prepararán las comidas. | Yes, and they will prepare the meals. | Ja, und sie werden das Essen kochen. | Sì, e prepareranno i pasti. | Sim, e vão preparar as refeições.
+? Selon Nina, que feront les robots ? | Le ménage et les repas | Les devoirs | Des voyages dans l'espace
+Hugo : Et l'école ? Elle existera encore ? | ¿Y la escuela? ¿Todavía existirá? | And school? Will it still exist? | Und die Schule? Wird es sie noch geben? | E la scuola? Esisterà ancora? | E a escola? Ainda vai existir?
+Nina : Bien sûr, mais les professeurs seront des robots. | Claro, pero los profesores serán robots. | Of course, but the teachers will be robots. | Natürlich, aber die Lehrer werden Roboter sein. | Certo, ma i professori saranno robot. | Claro, mas os professores serão robôs.
+Hugo : Super ! Je les éteindrai pendant les examens. | ¡Genial! Los apagaré durante los exámenes. | Great! I will turn them off during the exams. | Super! Ich werde sie während der Prüfungen ausschalten. | Fantastico! Li spegnerò durante gli esami. | Que legal! Vou desligar os robôs durante as provas.
+Nina : Hugo, tu ne changeras jamais ! | ¡Hugo, nunca cambiarás! | Hugo, you will never change! | Hugo, du wirst dich nie ändern! | Hugo, non cambierai mai! | Hugo, você nunca vai mudar!
+? Que veut faire Hugo ? | Éteindre les professeurs robots | Construire un robot | Devenir professeur
+
+## Si j'étais riche | 💰
+Tom : J'ai acheté un billet de loterie ! | ¡Compré un billete de lotería! | I bought a lottery ticket! | Ich habe ein Lotterielos gekauft! | Ho comprato un biglietto della lotteria! | Comprei um bilhete de loteria!
+Léa : Que ferais-tu avec un million ? | ¿Qué harías con un millón? | What would you do with a million? | Was würdest du mit einer Million machen? | Che cosa faresti con un milione? | O que você faria com um milhão?
+Tom : J'achèterais une maison au bord de la mer. | Compraría una casa junto al mar. | I would buy a house by the sea. | Ich würde ein Haus am Meer kaufen. | Comprerei una casa al mare. | Eu compraria uma casa à beira-mar.
+Léa : Moi, je ferais le tour du monde. | Yo daría la vuelta al mundo. | I would travel around the world. | Ich würde eine Weltreise machen. | Io farei il giro del mondo. | Eu daria a volta ao mundo.
+? Que ferait Léa ? | Le tour du monde | Une grande fête | Rien, elle économiserait
+Tom : Nous pourrions partir ensemble ! | ¡Podríamos irnos juntos! | We could go together! | Wir könnten zusammen fahren! | Potremmo partire insieme! | Poderíamos ir juntos!
+Léa : Avec plaisir ! Où est le billet ? | ¡Con gusto! ¿Dónde está el billete? | With pleasure! Where is the ticket? | Sehr gern! Wo ist das Los? | Con piacere! Dov'è il biglietto? | Com prazer! Onde está o bilhete?
+Tom : Dans la poche de mon pantalon bleu. | En el bolsillo de mi pantalón azul. | In the pocket of my blue pants. | In der Tasche meiner blauen Hose. | Nella tasca dei miei pantaloni blu. | No bolso da minha calça azul.
+Léa : Oh non... Je viens de le laver ! | Oh, no... ¡Acabo de lavarlo! | Oh no... I just washed them! | Oh nein... Ich habe sie gerade gewaschen! | Oh no... Li ho appena lavati! | Ah, não... Acabei de lavar essa calça!
+? Où était le billet ? | Dans un pantalon lavé | Dans un livre | Chez Mamie
+
+## Le cadeau oublié | 🎁
+Tom : Léa, quel jour sommes-nous ? | Léa, ¿qué día es hoy? | Léa, what day is it today? | Léa, welcher Tag ist heute? | Léa, che giorno è oggi? | Léa, que dia é hoje?
+Léa : Le douze mai. Pourquoi ? | El doce de mayo. ¿Por qué? | May twelfth. Why? | Der zwölfte Mai. Warum? | Il dodici maggio. Perché? | Doze de maio. Por quê?
+Tom : Oh non ! J'ai oublié l'anniversaire de ma mère ! | ¡Oh, no! ¡Olvidé el cumpleaños de mi madre! | Oh no! I forgot my mother's birthday! | Oh nein! Ich habe den Geburtstag meiner Mutter vergessen! | Oh no! Ho dimenticato il compleanno di mia madre! | Ah, não! Esqueci o aniversário da minha mãe!
+Léa : Encore ? L'année dernière aussi, tu as oublié ! | ¿Otra vez? ¡El año pasado también lo olvidaste! | Again? You forgot last year too! | Schon wieder? Letztes Jahr hast du ihn auch vergessen! | Di nuovo? Anche l'anno scorso l'hai dimenticato! | De novo? No ano passado você também esqueceu!
+? Qu'est-ce que Tom a oublié ? | L'anniversaire de sa mère | Un rendez-vous chez le médecin | Les clés de sa maison
+Tom : Il est tard. Tous les magasins ont fermé. | Es tarde. Todas las tiendas cerraron. | It is late. All the stores have closed. | Es ist spät. Alle Geschäfte haben geschlossen. | È tardi. Tutti i negozi hanno chiuso. | É tarde. Todas as lojas fecharam.
+Léa : Tu pourrais faire un gâteau. | Podrías hacer un pastel. | You could make a cake. | Du könntest einen Kuchen backen. | Potresti fare una torta. | Você poderia fazer um bolo.
+Tom : La dernière fois, j'ai brûlé la cuisine. | La última vez quemé la cocina. | Last time, I burned the kitchen. | Letztes Mal habe ich die Küche in Brand gesetzt. | L'ultima volta ho bruciato la cucina. | Da última vez, eu queimei a cozinha.
+Léa : C'est vrai. Alors, écris une belle lettre. | Es verdad. Entonces, escribe una bonita carta. | That is true. Then write a nice letter. | Das stimmt. Dann schreib einen schönen Brief. | È vero. Allora scrivi una bella lettera. | É verdade. Então escreva uma carta bonita.
+? Pourquoi Tom ne fait-il pas de gâteau ? | Il a déjà brûlé la cuisine | Il n'a pas de farine | Sa mère n'aime pas ça
+Tom : Quelle bonne idée ! Je l'appelle d'abord. | ¡Qué buena idea! Primero la llamo. | What a good idea! I will call her first. | Was für eine gute Idee! Ich rufe sie zuerst an. | Che buona idea! Prima la chiamo. | Que boa ideia! Primeiro vou ligar para ela.
+Léa : Alors, qu'est-ce qu'elle a dit ? | Entonces, ¿qué dijo? | So, what did she say? | Und, was hat sie gesagt? | Allora, che cosa ha detto? | E então, o que ela disse?
+Tom : Elle a beaucoup ri. Son anniversaire est en juin. | Se rio mucho. Su cumpleaños es en junio. | She laughed a lot. Her birthday is in June. | Sie hat viel gelacht. Ihr Geburtstag ist im Juni. | Ha riso molto. Il suo compleanno è a giugno. | Ela riu muito. O aniversário dela é em junho.
+Léa : Cette fois, tu es en avance d'un mois ! | ¡Esta vez te adelantaste un mes! | This time, you are a month early! | Diesmal bist du einen Monat zu früh! | Questa volta sei in anticipo di un mese! | Desta vez, você está um mês adiantado!
+? Quand est l'anniversaire de sa mère ? | En juin | En mai | En avril
+
+## La nuit au camping | ⛺
+Nina : Hugo, tu dors ? | Hugo, ¿estás durmiendo? | Hugo, are you sleeping? | Hugo, schläfst du? | Hugo, dormi? | Hugo, você está dormindo?
+Hugo : Je dormais. Que se passe-t-il ? | Estaba durmiendo. ¿Qué pasa? | I was sleeping. What is happening? | Ich habe geschlafen. Was ist los? | Dormivo. Che cosa succede? | Eu estava dormindo. O que está acontecendo?
+Nina : J'ai entendu un bruit près de la tente. | Oí un ruido cerca de la carpa. | I heard a noise near the tent. | Ich habe ein Geräusch neben dem Zelt gehört. | Ho sentito un rumore vicino alla tenda. | Ouvi um barulho perto da barraca.
+Hugo : C'était le vent. Bonne nuit. | Era el viento. Buenas noches. | It was the wind. Good night. | Das war der Wind. Gute Nacht. | Era il vento. Buonanotte. | Era o vento. Boa noite.
+Nina : Le vent ne mange pas de biscuits ! | ¡El viento no come galletas! | The wind doesn't eat cookies! | Der Wind isst keine Kekse! | Il vento non mangia biscotti! | O vento não come biscoitos!
+? Qu'est-ce que Nina a entendu ? | Un bruit près de la tente | Une chanson | La voix de Mamie
+Hugo : Tu as raison. C'est peut-être un ours ! | Tienes razón. ¡Quizás sea un oso! | You are right. Maybe it is a bear! | Du hast recht. Vielleicht ist es ein Bär! | Hai ragione. Forse è un orso! | Você tem razão. Talvez seja um urso!
+Nina : Qu'est-ce qu'on va faire ? | ¿Qué vamos a hacer? | What are we going to do? | Was werden wir machen? | Che cosa faremo? | O que a gente vai fazer?
+Hugo : Je sortirai le premier. Tu prendras la lampe de poche. | Yo saldré primero. Tú llevarás la linterna. | I will go out first. You will take the flashlight. | Ich gehe zuerst hinaus. Du nimmst die Taschenlampe. | Io uscirò per primo. Tu prenderai la torcia. | Eu vou sair primeiro. Você vai pegar a lanterna.
+Nina : Attention, il est derrière l'arbre ! | ¡Cuidado, está detrás del árbol! | Careful, it is behind the tree! | Vorsicht, er ist hinter dem Baum! | Attento, è dietro l'albero! | Cuidado, ele está atrás da árvore!
+? Que doit prendre Nina ? | La lampe de poche | Les biscuits | Le téléphone
+Mamie : Bonsoir, les enfants ! Vous ne dormez pas ? | ¡Buenas noches, niños! ¿No duermen? | Good evening, children! Aren't you sleeping? | Guten Abend, Kinder! Schlaft ihr nicht? | Buonasera, bambini! Non dormite? | Boa noite, crianças! Vocês não estão dormindo?
+Hugo : Mamie ! C'était toi, l'ours ! | ¡Abuela! ¡El oso eras tú! | Grandma! You were the bear! | Oma! Du warst der Bär! | Nonna! Eri tu l'orso! | Vovó! O urso era você!
+Mamie : J'avais faim, et vos biscuits étaient délicieux. | Tenía hambre, y sus galletas estaban deliciosas. | I was hungry, and your cookies were delicious. | Ich hatte Hunger, und eure Kekse waren köstlich. | Avevo fame e i vostri biscotti erano deliziosi. | Eu estava com fome, e os biscoitos de vocês estavam deliciosos.
+? Qui mangeait les biscuits ? | Mamie | Un ours | Hugo
+
+## Une lettre du passé | 💌
+Nina : Mamie, j'ai trouvé une lettre dans ce livre. | Abuela, encontré una carta en este libro. | Grandma, I found a letter in this book. | Oma, ich habe in diesem Buch einen Brief gefunden. | Nonna, ho trovato una lettera in questo libro. | Vovó, encontrei uma carta neste livro.
+Mamie : Une lettre ? Elle doit être très vieille. | ¿Una carta? Debe de ser muy vieja. | A letter? It must be very old. | Einen Brief? Er muss sehr alt sein. | Una lettera? Deve essere molto vecchia. | Uma carta? Deve ser muito velha.
+Nina : Elle a cinquante ans. Je peux la lire ? | Tiene cincuenta años. ¿Puedo leerla? | It is fifty years old. Can I read it? | Er ist fünfzig Jahre alt. Darf ich ihn lesen? | Ha cinquant'anni. Posso leggerla? | Ela tem cinquenta anos. Posso ler?
+Mamie : Oui, je n'ai plus mes lunettes. | Sí, no tengo mis lentes. | Yes, I don't have my glasses. | Ja, ich habe meine Brille nicht. | Sì, non ho i miei occhiali. | Sim, estou sem os meus óculos.
+? Où était la lettre ? | Dans un livre | Dans un tiroir | Sous le lit
+Nina : « Ma chère amie, je pense à toi tous les jours. » | "Mi querida amiga, pienso en ti todos los días." | "My dear friend, I think of you every day." | „Meine liebe Freundin, ich denke jeden Tag an dich.“ | "Mia cara amica, penso a te ogni giorno." | "Minha querida amiga, penso em você todos os dias."
+Mamie : Oh ! Qui a écrit ça ? | ¡Oh! ¿Quién escribió eso? | Oh! Who wrote that? | Oh! Wer hat das geschrieben? | Oh! Chi l'ha scritto? | Ah! Quem escreveu isso?
+Nina : « Si tu voulais, nous danserions toute la nuit. » | "Si quisieras, bailaríamos toda la noche." | "If you wanted, we would dance all night." | „Wenn du wolltest, würden wir die ganze Nacht tanzen.“ | "Se tu volessi, balleremmo tutta la notte." | "Se você quisesse, dançaríamos a noite toda."
+Mamie : C'était un homme très romantique. | Era un hombre muy romántico. | He was a very romantic man. | Das war ein sehr romantischer Mann. | Era un uomo molto romantico. | Era um homem muito romântico.
+? Que voulait faire l'auteur de la lettre ? | Danser toute la nuit | Voyager très loin | Acheter une maison
+Nina : C'est signé... « Le voisin du deuxième ». | Está firmada... "El vecino del segundo piso". | It is signed... "The neighbor on the second floor". | Er ist unterschrieben... „Der Nachbar aus dem zweiten Stock“. | È firmata... "Il vicino del secondo piano". | Está assinada... "O vizinho do segundo andar".
+Mamie : Monsieur Dubois ! Il habite encore ici ! | ¡El señor Dubois! ¡Todavía vive aquí! | Mr. Dubois! He still lives here! | Herr Dubois! Er wohnt noch hier! | Il signor Dubois! Abita ancora qui! | O senhor Dubois! Ele ainda mora aqui!
+Nina : Tu n'avais jamais répondu ? | ¿Nunca respondiste? | You never answered? | Hast du nie geantwortet? | Non hai mai risposto? | Você nunca respondeu?
+Mamie : Non. Donne-moi mes chaussures de danse ! | No. ¡Dame mis zapatos de baile! | No. Give me my dancing shoes! | Nein. Gib mir meine Tanzschuhe! | No. Dammi le mie scarpe da ballo! | Não. Me dê os meus sapatos de dança!
+? Que va probablement faire Mamie ? | Aller voir son voisin | Jeter la lettre | Se coucher
+
+## Le voyage dans l'espace | 🚀
+Hugo : Plus tard, je serai astronaute. | Más adelante, seré astronauta. | Later, I will be an astronaut. | Später werde ich Astronaut. | Da grande farò l'astronauta. | No futuro, serei astronauta.
+Nina : Tu iras sur la Lune ? | ¿Irás a la Luna? | Will you go to the Moon? | Wirst du zum Mond fliegen? | Andrai sulla Luna? | Você vai à Lua?
+Hugo : Non, sur Mars. Le voyage durera sept mois. | No, a Marte. El viaje durará siete meses. | No, to Mars. The trip will last seven months. | Nein, zum Mars. Die Reise wird sieben Monate dauern. | No, su Marte. Il viaggio durerà sette mesi. | Não, a Marte. A viagem vai durar sete meses.
+Nina : Sept mois ! Que mangeras-tu ? | ¡Siete meses! ¿Qué comerás? | Seven months! What will you eat? | Sieben Monate! Was wirst du essen? | Sette mesi! Che cosa mangerai? | Sete meses! O que você vai comer?
+? Où Hugo veut-il aller ? | Sur Mars | Sur la Lune | Sur le Soleil
+Hugo : J'emporterai la soupe de Mamie. | Llevaré la sopa de la abuela. | I will take Grandma's soup. | Ich werde Omas Suppe mitnehmen. | Porterò la zuppa della nonna. | Vou levar a sopa da vovó.
+Nina : Et si tu avais un problème ? | ¿Y si tuvieras un problema? | And what if you had a problem? | Und wenn du ein Problem hättest? | E se avessi un problema? | E se você tivesse um problema?
+Hugo : Je t'appellerais, bien sûr ! | ¡Te llamaría, claro! | I would call you, of course! | Ich würde dich natürlich anrufen! | Ti chiamerei, certo! | Eu ligaria para você, claro!
+Nina : Je serai peut-être occupée. | Quizás esté ocupada. | Maybe I will be busy. | Vielleicht werde ich beschäftigt sein. | Forse sarò occupata. | Talvez eu esteja ocupada.
+? Que ferait Hugo avec un problème ? | Il appellerait Nina | Il rentrerait à pied | Il mangerait de la soupe
+Mamie : Hugo ! As-tu rangé ta chambre ? | ¡Hugo! ¿Ordenaste tu habitación? | Hugo! Did you tidy your room? | Hugo! Hast du dein Zimmer aufgeräumt? | Hugo! Hai riordinato la tua camera? | Hugo! Você arrumou o seu quarto?
+Hugo : Pas encore, Mamie. Je le ferai demain. | Todavía no, abuela. Lo haré mañana. | Not yet, Grandma. I will do it tomorrow. | Noch nicht, Oma. Ich mache es morgen. | Non ancora, nonna. Lo farò domani. | Ainda não, vovó. Vou fazer isso amanhã.
+Mamie : Un astronaute range toujours sa chambre. | Un astronauta siempre ordena su habitación. | An astronaut always tidies his room. | Ein Astronaut räumt sein Zimmer immer auf. | Un astronauta riordina sempre la sua camera. | Um astronauta sempre arruma o quarto.
+Hugo : Alors, finalement, je serai pirate ! | Entonces, al final, ¡seré pirata! | Then I will be a pirate instead! | Dann werde ich doch lieber Pirat! | Allora, alla fine, farò il pirata! | Então, no fim, serei pirata!
+? Pourquoi Hugo change-t-il d'idée ? | Il ne veut pas ranger | Il a peur de l'espace | Il aime la mer
+
+## L'entrevue | 💼
+Tom : J'ai une entrevue demain. Je suis nerveux. | Tengo una entrevista mañana. Estoy nervioso. | I have an interview tomorrow. I am nervous. | Ich habe morgen ein Vorstellungsgespräch. Ich bin nervös. | Domani ho un colloquio. Sono nervoso. | Tenho uma entrevista amanhã. Estou nervoso.
+Léa : Nous pourrions répéter ensemble. | Podríamos practicar juntos. | We could practice together. | Wir könnten zusammen üben. | Potremmo provare insieme. | Poderíamos praticar juntos.
+Tom : Bonne idée. Tu seras la patronne. | Buena idea. Tú serás la jefa. | Good idea. You will be the boss. | Gute Idee. Du bist die Chefin. | Buona idea. Tu sarai il capo. | Boa ideia. Você será a chefe.
+Léa : Bonjour, monsieur. Où avez-vous travaillé ? | Buenos días, señor. ¿Dónde ha trabajado? | Good morning, sir. Where have you worked? | Guten Morgen. Wo haben Sie gearbeitet? | Buongiorno, signore. Dove ha lavorato? | Bom dia, senhor. Onde o senhor trabalhou?
+? Quel rôle joue Léa ? | La patronne | La cliente | La journaliste
+Tom : J'ai travaillé cinq ans dans une banque. | Trabajé cinco años en un banco. | I worked in a bank for five years. | Ich habe fünf Jahre bei einer Bank gearbeitet. | Ho lavorato cinque anni in una banca. | Trabalhei cinco anos em um banco.
+Léa : Pourquoi êtes-vous parti ? | ¿Por qué se fue? | Why did you leave? | Warum sind Sie gegangen? | Perché è andato via? | Por que o senhor saiu?
+Tom : J'arrivais toujours en retard. | Siempre llegaba tarde. | I was always late. | Ich kam immer zu spät. | Arrivavo sempre in ritardo. | Eu sempre chegava atrasado.
+Léa : Tom ! Tu ne devrais pas dire ça ! | ¡Tom! ¡No deberías decir eso! | Tom! You shouldn't say that! | Tom! Das solltest du nicht sagen! | Tom! Non dovresti dirlo! | Tom! Você não deveria dizer isso!
+? Pourquoi Tom a-t-il quitté la banque ? | Il arrivait en retard | Il gagnait trop peu | Il a déménagé
+Tom : Demain, je me lèverai à six heures. | Mañana me levantaré a las seis. | Tomorrow, I will get up at six. | Morgen werde ich um sechs Uhr aufstehen. | Domani mi alzerò alle sei. | Amanhã vou me levantar às seis.
+Léa : À quelle heure est l'entrevue ? | ¿A qué hora es la entrevista? | What time is the interview? | Um wie viel Uhr ist das Gespräch? | A che ora è il colloquio? | A que horas é a entrevista?
+Tom : À neuf heures, le vendredi treize. | A las nueve, el viernes trece. | At nine o'clock, on Friday the thirteenth. | Um neun Uhr, am Freitag, dem dreizehnten. | Alle nove, venerdì tredici. | Às nove horas, na sexta-feira treze.
+Léa : Tom... le vendredi treize, c'était hier ! | Tom... ¡el viernes trece fue ayer! | Tom... Friday the thirteenth was yesterday! | Tom... Freitag, der dreizehnte, war gestern! | Tom... venerdì tredici era ieri! | Tom... sexta-feira treze foi ontem!
+? Quand était l'entrevue ? | Hier | Ce matin | Demain
+
+# Pour aller plus loin
+
+## L'étagère de Tom | 🔨
+Léa : Tom, quel est ce bruit ? | Tom, ¿qué es ese ruido? | Tom, what is that noise? | Tom, was ist das für ein Lärm? | Tom, che cos'è questo rumore? | Tom, que barulho é esse?
+Tom : Je mets une étagère au mur. | Estoy poniendo un estante en la pared. | I am putting a shelf on the wall. | Ich hänge ein Regal an die Wand. | Sto mettendo una mensola alla parete. | Estou colocando uma prateleira na parede.
+Léa : Tu avais dit que tu détestais le bricolage. | Habías dicho que odiabas el bricolaje. | You had said that you hated DIY. | Du hattest gesagt, dass du Heimwerken hasst. | Avevi detto che odiavi il fai da te. | Você tinha dito que odiava fazer consertos.
+Tom : C'est facile ! Passe-moi le marteau. | ¡Es fácil! Pásame el martillo. | It is easy! Pass me the hammer. | Das ist einfach! Gib mir den Hammer. | È facile! Passami il martello. | É fácil! Me passe o martelo.
+? Que fait Tom ? | Il installe une étagère | Il peint le mur | Il répare une porte
+Léa : As-tu mesuré le mur ? | ¿Mediste la pared? | Did you measure the wall? | Hast du die Wand gemessen? | Hai misurato la parete? | Você mediu a parede?
+Tom : Non, j'ai de bons yeux. | No, tengo buen ojo. | No, I have good eyes. | Nein, ich habe gute Augen. | No, ho buon occhio. | Não, eu tenho bom olho.
+Léa : Il y a déjà six trous ! | ¡Ya hay seis agujeros! | There are already six holes! | Da sind schon sechs Löcher! | Ci sono già sei buchi! | Já tem seis buracos!
+Tom : Les cinq premiers étaient des essais. | Los cinco primeros eran pruebas. | The first five were tests. | Die ersten fünf waren Versuche. | I primi cinque erano delle prove. | Os cinco primeiros eram testes.
+? Pourquoi y a-t-il tant de trous ? | Tom n'a rien mesuré | Le mur est très vieux | Léa a aidé Tom
+Léa : Et ce trou-là ? Je vois une lumière. | ¿Y ese agujero? Veo una luz. | And that hole? I see a light. | Und das Loch da? Ich sehe ein Licht. | E quel buco? Vedo una luce. | E aquele buraco? Estou vendo uma luz.
+Mamie : Bonjour, Tom ! Je te vois aussi ! | ¡Hola, Tom! ¡Yo también te veo! | Hello, Tom! I can see you too! | Hallo, Tom! Ich sehe dich auch! | Ciao, Tom! Ti vedo anch'io! | Oi, Tom! Eu também estou vendo você!
+Tom : Mamie ? Que fais-tu dans mon mur ? | ¿Abuela? ¿Qué haces en mi pared? | Grandma? What are you doing in my wall? | Oma? Was machst du in meiner Wand? | Nonna? Che cosa fai nella mia parete? | Vovó? O que você está fazendo na minha parede?
+Mamie : Je suis dans ma cuisine, et ton clou est dans ma soupe ! | Estoy en mi cocina, ¡y tu clavo está en mi sopa! | I am in my kitchen, and your nail is in my soup! | Ich bin in meiner Küche, und dein Nagel ist in meiner Suppe! | Sono nella mia cucina, e il tuo chiodo è nella mia zuppa! | Estou na minha cozinha, e o seu prego está na minha sopa!
+? Où est tombé le clou ? | Dans la soupe de Mamie | Sur le pied de Tom | Derrière le lit
+
+## Le renard du jardin | 🦊
+Nina : Mamie, je vois un renard dans le jardin ! | Abuela, ¡veo un zorro en el jardín! | Grandma, I see a fox in the garden! | Oma, ich sehe einen Fuchs im Garten! | Nonna, vedo una volpe in giardino! | Vovó, estou vendo uma raposa no jardim!
+Mamie : Un renard ? Que fait-il ? | ¿Un zorro? ¿Qué hace? | A fox? What is it doing? | Einen Fuchs? Was macht er? | Una volpe? Che cosa fa? | Uma raposa? O que ela está fazendo?
+Nina : Il creuse un trou près des tomates. | Está cavando un agujero cerca de los tomates. | It is digging a hole near the tomatoes. | Er gräbt ein Loch neben den Tomaten. | Scava un buco vicino ai pomodori. | Ela está cavando um buraco perto dos tomates.
+Mamie : Mes tomates ! Elles sont enfin mûres ! | ¡Mis tomates! ¡Por fin están maduros! | My tomatoes! They are finally ripe! | Meine Tomaten! Sie sind endlich reif! | I miei pomodori! Sono finalmente maturi! | Meus tomates! Eles finalmente estão maduros!
+? Où le renard creuse-t-il ? | Près des tomates | Sous le grand arbre | Devant la porte
+Nina : Il a quelque chose dans la bouche. | Tiene algo en la boca. | It has something in its mouth. | Er hat etwas im Maul. | Ha qualcosa in bocca. | Ela tem alguma coisa na boca.
+Mamie : C'est une souris ? | ¿Es un ratón? | Is it a mouse? | Ist es eine Maus? | È un topo? | É um rato?
+Nina : Non, c'est vert, avec des boutons. | No, es verde, con botones. | No, it is green, with buttons. | Nein, es ist grün, mit Knöpfen. | No, è verde, con dei bottoni. | Não, é verde, com botões.
+Mamie : Ma pantoufle ! Je la cherchais depuis lundi ! | ¡Mi pantufla! ¡La buscaba desde el lunes! | My slipper! I had been looking for it since Monday! | Mein Hausschuh! Ich habe ihn seit Montag gesucht! | La mia pantofola! La cercavo da lunedì! | Minha pantufa! Eu estava procurando desde segunda!
+? Qu'est-ce que le renard a pris ? | Une pantoufle | Une souris | Une tomate
+Nina : Regarde, il la donne à ses petits. | Mira, se la da a sus crías. | Look, it is giving it to its babies. | Schau, er gibt ihn seinen Jungen. | Guarda, la dà ai suoi cuccioli. | Olhe, ela está dando para os filhotes.
+Mamie : Oh ! Ils dorment dedans ! | ¡Oh! ¡Duermen adentro! | Oh! They are sleeping in it! | Oh! Sie schlafen darin! | Oh! Ci dormono dentro! | Ah! Eles estão dormindo dentro dela!
+Nina : Tu veux la reprendre ? | ¿Quieres recuperarla? | Do you want to take it back? | Willst du ihn zurückholen? | Vuoi riprenderla? | Você quer pegar de volta?
+Mamie : Non. Va leur porter l'autre, il fait froid ce soir. | No. Llévales la otra, hace frío esta noche. | No. Take them the other one, it is cold tonight. | Nein. Bring ihnen den anderen, es ist kalt heute Abend. | No. Porta loro l'altra, fa freddo stasera. | Não. Leve a outra para eles, está frio esta noite.
+? Que décide Mamie ? | De donner l'autre pantoufle | De chasser les renards | D'appeler la police
+
+## L'examen de conduite | 🚗
+Policier : Bonjour, madame. Vous conduisez depuis longtemps ? | Buenos días, señora. ¿Hace mucho que maneja? | Good morning, ma'am. Have you been driving for long? | Guten Morgen. Fahren Sie schon lange? | Buongiorno, signora. Guida da molto tempo? | Bom dia, senhora. A senhora dirige há muito tempo?
+Mamie : Depuis cinquante ans. Mais sans permis. | Desde hace cincuenta años. Pero sin licencia. | For fifty years. But without a license. | Seit fünfzig Jahren. Aber ohne Führerschein. | Da cinquant'anni. Ma senza patente. | Há cinquenta anos. Mas sem carteira.
+Policier : Pardon ? | ¿Cómo? | Excuse me? | Wie bitte? | Come, scusi? | Como?
+Mamie : C'est une blague ! On commence ? | ¡Es una broma! ¿Empezamos? | It is a joke! Shall we start? | Das ist ein Witz! Fangen wir an? | È uno scherzo! Cominciamo? | É uma piada! Vamos começar?
+? Pourquoi Mamie est-elle avec le policier ? | Elle passe un examen | Elle a perdu sa voiture | Elle a vu un accident
+Policier : Tournez à gauche après le feu. | Gire a la izquierda después del semáforo. | Turn left after the traffic light. | Biegen Sie nach der Ampel links ab. | Giri a sinistra dopo il semaforo. | Vire à esquerda depois do semáforo.
+Mamie : Quel feu ? | ¿Qué semáforo? | What traffic light? | Welche Ampel? | Quale semaforo? | Que semáforo?
+Policier : Celui que vous venez de passer. Il était rouge ! | El que acaba de pasar. ¡Estaba en rojo! | The one you just went through. It was red! | Die, an der Sie gerade vorbeigefahren sind. Sie war rot! | Quello che ha appena passato. Era rosso! | O que a senhora acabou de passar. Estava vermelho!
+Mamie : Rouge ? Je l'avais vu orange. | ¿Rojo? Yo lo había visto amarillo. | Red? I had seen it yellow. | Rot? Ich hatte sie gelb gesehen. | Rosso? L'avevo visto giallo. | Vermelho? Eu tinha visto amarelo.
+? Quelle erreur Mamie a-t-elle faite ? | Elle est passée au feu rouge | Elle a conduit trop lentement | Elle a oublié ses clés
+Policier : Et maintenant, vous roulez sur le trottoir ! | ¡Y ahora está manejando por la acera! | And now you are driving on the sidewalk! | Und jetzt fahren Sie auf dem Gehweg! | E adesso sta guidando sul marciapiede! | E agora a senhora está dirigindo na calçada!
+Mamie : Il y avait un embouteillage dans la rue. | Había un embotellamiento en la calle. | There was a traffic jam in the street. | Auf der Straße war ein Stau. | C'era un ingorgo in strada. | Tinha um engarrafamento na rua.
+Policier : Arrêtez la voiture, s'il vous plaît. | Pare el auto, por favor. | Stop the car, please. | Halten Sie bitte an. | Fermi la macchina, per favore. | Pare o carro, por favor.
+Mamie : Déjà ? J'ai réussi ? | ¿Ya? ¿Aprobé? | Already? Did I pass? | Schon? Habe ich bestanden? | Di già? Ho passato l'esame? | Já? Eu passei?
+Policier : Oui... l'examen de pilote de course ! | Sí... ¡el examen de piloto de carreras! | Yes... the race car driver exam! | Ja... die Prüfung als Rennfahrerin! | Sì... l'esame da pilota di corsa! | Sim... no exame de piloto de corrida!
+? Où Mamie roulait-elle ? | Sur le trottoir | Dans le parc | Sur l'autoroute
+
+## Le pyjama de Tom | 👔
+Vendeuse : Bonjour, monsieur. Vous cherchez quelque chose ? | Buenos días, señor. ¿Busca algo? | Good morning, sir. Are you looking for something? | Guten Morgen. Suchen Sie etwas? | Buongiorno, signore. Cerca qualcosa? | Bom dia, senhor. O senhor está procurando alguma coisa?
+Tom : Oui, une cravate élégante pour un mariage. | Sí, una corbata elegante para una boda. | Yes, an elegant tie for a wedding. | Ja, eine elegante Krawatte für eine Hochzeit. | Sì, una cravatta elegante per un matrimonio. | Sim, uma gravata elegante para um casamento.
+Vendeuse : Avec quel costume la portez-vous ? | ¿Con qué traje la va a llevar? | What suit are you wearing it with? | Zu welchem Anzug tragen Sie sie? | Con quale abito la porta? | Com qual terno o senhor vai usar?
+Tom : Avec celui que je porte maintenant. | Con el que llevo ahora. | With the one I am wearing now. | Zu dem, den ich jetzt trage. | Con quello che indosso adesso. | Com o que estou usando agora.
+? Que cherche Tom ? | Une cravate | Des bottes | Un chapeau
+Vendeuse : Euh... Monsieur, c'est un pyjama. | Eh... Señor, eso es un pijama. | Um... Sir, those are pajamas. | Äh... Das ist ein Schlafanzug. | Ehm... Signore, quello è un pigiama. | Hum... Senhor, isso é um pijama.
+Tom : Oh non ! Je m'étais habillé dans le noir ! | ¡Oh, no! ¡Me había vestido a oscuras! | Oh no! I had gotten dressed in the dark! | Oh nein! Ich hatte mich im Dunkeln angezogen! | Oh no! Mi ero vestito al buio! | Ah, não! Eu tinha me vestido no escuro!
+Vendeuse : Il est joli, avec ses petits éléphants. | Es bonito, con sus elefantitos. | They are nice, with their little elephants. | Er ist hübsch, mit den kleinen Elefanten. | È carino, con i suoi elefantini. | É bonito, com esses elefantinhos.
+Tom : À quelle heure ferme le magasin ? Le mariage est à midi ! | ¿A qué hora cierra la tienda? ¡La boda es a mediodía! | What time does the store close? The wedding is at noon! | Wann schließt das Geschäft? Die Hochzeit ist um zwölf! | A che ora chiude il negozio? Il matrimonio è a mezzogiorno! | A que horas fecha a loja? O casamento é ao meio-dia!
+? Quel est le problème de Tom ? | Il est en pyjama | Il n'a pas d'argent | Il a perdu son invitation
+Vendeuse : Nous avons ce costume en laine. | Tenemos este traje de lana. | We have this wool suit. | Wir haben diesen Anzug aus Wolle. | Abbiamo questo abito di lana. | Temos este terno de lã.
+Tom : Il est trop étroit. Je ne peux pas respirer. | Es demasiado estrecho. No puedo respirar. | It is too tight. I can't breathe. | Er ist zu eng. Ich kann nicht atmen. | È troppo stretto. Non riesco a respirare. | Está apertado demais. Não consigo respirar.
+Léa : Tom ! Je te cherchais partout ! | ¡Tom! ¡Te buscaba por todas partes! | Tom! I was looking for you everywhere! | Tom! Ich habe dich überall gesucht! | Tom! Ti cercavo dappertutto! | Tom! Eu estava procurando você por toda parte!
+Tom : Léa ! Je serai prêt dans cinq minutes ! | ¡Léa! ¡Estaré listo en cinco minutos! | Léa! I will be ready in five minutes! | Léa! Ich bin in fünf Minuten fertig! | Léa! Sarò pronto tra cinque minuti! | Léa! Vou estar pronto em cinco minutos!
+Léa : Garde ton pyjama. C'est un mariage sur la plage, en pyjama ! | Quédate con el pijama. ¡Es una boda en la playa, en pijama! | Keep your pajamas on. It is a beach wedding, in pajamas! | Behalte deinen Schlafanzug an. Es ist eine Hochzeit am Strand, im Schlafanzug! | Tieni il pigiama. È un matrimonio in spiaggia, in pigiama! | Fique de pijama. É um casamento na praia, de pijama!
+? Comment faut-il s'habiller pour ce mariage ? | En pyjama | En costume de laine | En noir
+
+## L'élection de la classe | 🗳️
+Hugo : Nina, je veux devenir président de la classe. | Nina, quiero ser presidente de la clase. | Nina, I want to become class president. | Nina, ich will Klassensprecher werden. | Nina, voglio diventare presidente della classe. | Nina, quero ser presidente da turma.
+Nina : Toi ? Quelles sont tes idées ? | ¿Tú? ¿Cuáles son tus ideas? | You? What are your ideas? | Du? Was sind deine Ideen? | Tu? Quali sono le tue idee? | Você? Quais são as suas ideias?
+Hugo : Moins de devoirs et plus de glace. | Menos tareas y más helado. | Less homework and more ice cream. | Weniger Hausaufgaben und mehr Eis. | Meno compiti e più gelato. | Menos lição de casa e mais sorvete.
+Nina : Tout le monde va voter pour toi ! | ¡Todos van a votar por ti! | Everyone is going to vote for you! | Alle werden für dich stimmen! | Tutti voteranno per te! | Todo mundo vai votar em você!
+? Que promet Hugo ? | Plus de glace | Plus de sport | Un voyage
+Hugo : Le débat est cet après-midi. Je suis prêt ! | El debate es esta tarde. ¡Estoy listo! | The debate is this afternoon. I am ready! | Die Debatte ist heute Nachmittag. Ich bin bereit! | Il dibattito è oggi pomeriggio. Sono pronto! | O debate é hoje à tarde. Estou pronto!
+Nina : Contre qui ? | ¿Contra quién? | Against whom? | Gegen wen? | Contro chi? | Contra quem?
+Hugo : Je ne sais pas. Quelqu'un de très sérieux. | No sé. Alguien muy serio. | I don't know. Someone very serious. | Ich weiß nicht. Jemand sehr Ernstes. | Non lo so. Qualcuno di molto serio. | Não sei. Alguém muito sério.
+Nina : Cette personne propose deux glaces par jour. | Esa persona propone dos helados al día. | That person is offering two ice creams a day. | Diese Person bietet zwei Eis pro Tag an. | Quella persona propone due gelati al giorno. | Essa pessoa propõe dois sorvetes por dia.
+? Que propose l'autre candidat ? | Deux glaces par jour | Moins de vacances | Une nouvelle école
+Hugo : Deux ? C'est impossible ! Comment le sais-tu ? | ¿Dos? ¡Es imposible! ¿Cómo lo sabes? | Two? That is impossible! How do you know? | Zwei? Das ist unmöglich! Woher weißt du das? | Due? È impossibile! Come lo sai? | Dois? É impossível! Como você sabe?
+Nina : Parce que c'est moi ! | ¡Porque soy yo! | Because it is me! | Weil ich es bin! | Perché sono io! | Porque sou eu!
+Hugo : Toi ? Tu aurais pu me le dire ! | ¿Tú? ¡Me lo podrías haber dicho! | You? You could have told me! | Du? Das hättest du mir sagen können! | Tu? Avresti potuto dirmelo! | Você? Você poderia ter me contado!
+Nina : Un bon président choisit bien ses amis... et ses secrets. | Un buen presidente elige bien a sus amigos... y sus secretos. | A good president chooses friends well... and secrets too. | Ein guter Präsident wählt seine Freunde gut... und seine Geheimnisse. | Un buon presidente sceglie bene i suoi amici... e i suoi segreti. | Um bom presidente escolhe bem os amigos... e os segredos.
+? Qui est l'autre candidat ? | Nina | Le professeur | Mamie
+
+## Le dragon fatigué | 🐉
+Hugo : Mamie, raconte-nous une histoire ! | Abuela, ¡cuéntanos un cuento! | Grandma, tell us a story! | Oma, erzähl uns eine Geschichte! | Nonna, raccontaci una storia! | Vovó, conte uma história para nós!
+Mamie : Il était une fois un dragon qui gardait un trésor. | Había una vez un dragón que guardaba un tesoro. | Once upon a time, there was a dragon who guarded a treasure. | Es war einmal ein Drache, der einen Schatz bewachte. | C'era una volta un drago che custodiva un tesoro. | Era uma vez um dragão que guardava um tesouro.
+Nina : Il était méchant ? | ¿Era malo? | Was he mean? | War er böse? | Era cattivo? | Ele era mau?
+Mamie : Non, il était fatigué. Il ne dormait jamais. | No, estaba cansado. No dormía nunca. | No, he was tired. He never slept. | Nein, er war müde. Er schlief nie. | No, era stanco. Non dormiva mai. | Não, ele estava cansado. Ele nunca dormia.
+? Comment était le dragon ? | Fatigué | Méchant | Très jeune
+Hugo : Pourquoi ne dormait-il pas ? | ¿Por qué no dormía? | Why didn't he sleep? | Warum schlief er nicht? | Perché non dormiva? | Por que ele não dormia?
+Mamie : Chaque nuit, un chevalier venait avec son épée. | Cada noche, venía un caballero con su espada. | Every night, a knight came with his sword. | Jede Nacht kam ein Ritter mit seinem Schwert. | Ogni notte veniva un cavaliere con la sua spada. | Toda noite, vinha um cavaleiro com sua espada.
+Nina : Et la princesse ? | ¿Y la princesa? | And the princess? | Und die Prinzessin? | E la principessa? | E a princesa?
+Mamie : Un jour, elle a apporté un oreiller au dragon. | Un día, le llevó una almohada al dragón. | One day, she brought the dragon a pillow. | Eines Tages brachte sie dem Drachen ein Kissen. | Un giorno ha portato un cuscino al drago. | Um dia, ela levou um travesseiro para o dragão.
+? Qu'a apporté la princesse ? | Un oreiller | Une épée | Une couronne
+Hugo : Et ensuite ? | ¿Y después? | And then? | Und dann? | E poi? | E depois?
+Mamie : Il a dormi cent ans, et elle a pris le trésor. | Él durmió cien años, y ella se llevó el tesoro. | He slept for a hundred years, and she took the treasure. | Er schlief hundert Jahre, und sie nahm den Schatz. | Lui ha dormito cento anni, e lei ha preso il tesoro. | Ele dormiu cem anos, e ela levou o tesouro.
+Nina : Quelle princesse intelligente ! | ¡Qué princesa tan inteligente! | What a smart princess! | Was für eine kluge Prinzessin! | Che principessa intelligente! | Que princesa inteligente!
+Mamie : Merci, ma chérie. Maintenant, voici vos oreillers. | Gracias, cariño. Ahora, aquí tienen sus almohadas. | Thank you, my dear. Now, here are your pillows. | Danke, mein Schatz. Und hier sind eure Kissen. | Grazie, tesoro. Adesso, ecco i vostri cuscini. | Obrigada, minha querida. Agora, aqui estão os travesseiros de vocês.
+Hugo : Attends... Le trésor, ce sont nos biscuits ? | Espera... ¿El tesoro son nuestras galletas? | Wait... Is the treasure our cookies? | Warte... Sind unsere Kekse der Schatz? | Aspetta... Il tesoro sono i nostri biscotti? | Espere... O tesouro são os nossos biscoitos?
+? Selon Hugo, que veut prendre Mamie ? | Les biscuits des enfants | Les oreillers | Une couronne
+
+## L'enquête de Nina | 🔎
+Nina : Personne ne bouge ! Le gâteau a disparu ! | ¡Que nadie se mueva! ¡El pastel desapareció! | Nobody move! The cake has disappeared! | Keiner bewegt sich! Der Kuchen ist verschwunden! | Nessuno si muova! La torta è sparita! | Ninguém se mexa! O bolo desapareceu!
+Tom : Le gâteau au chocolat ? Quelle horreur ! | ¿El pastel de chocolate? ¡Qué horror! | The chocolate cake? How awful! | Der Schokoladenkuchen? Wie schrecklich! | La torta al cioccolato? Che orrore! | O bolo de chocolate? Que horror!
+Nina : Je suis la détective. Où étais-tu à trois heures ? | Soy la detective. ¿Dónde estabas a las tres? | I am the detective. Where were you at three? | Ich bin die Detektivin. Wo warst du um drei Uhr? | Sono la detective. Dov'eri alle tre? | Eu sou a detetive. Onde você estava às três?
+Tom : J'étais déjà parti au travail. | Ya me había ido al trabajo. | I had already left for work. | Ich war schon zur Arbeit gegangen. | Ero già andato al lavoro. | Eu já tinha ido para o trabalho.
+? Où était Tom, selon lui ? | Au travail | Dans la cuisine | Au magasin
+Nina : Intéressant. Aujourd'hui, c'est dimanche. | Interesante. Hoy es domingo. | Interesting. Today is Sunday. | Interessant. Heute ist Sonntag. | Interessante. Oggi è domenica. | Interessante. Hoje é domingo.
+Tom : Euh... J'avais oublié ! | Eh... ¡Lo había olvidado! | Um... I had forgotten! | Äh... Das hatte ich vergessen! | Ehm... L'avevo dimenticato! | Hum... Eu tinha esquecido!
+Nina : Et cette tache brune sur ta chemise ? | ¿Y esa mancha marrón en tu camisa? | And that brown stain on your shirt? | Und dieser braune Fleck auf deinem Hemd? | E quella macchia marrone sulla tua camicia? | E essa mancha marrom na sua camisa?
+Tom : C'est... du café. | Es... café. | It is... coffee. | Das ist... Kaffee. | È... caffè. | É... café.
+? Quel indice Nina voit-elle ? | Une tache sur la chemise | Une empreinte sur la table | Un couteau sale
+Nina : Cela sent le chocolat. Avoue ! | Huele a chocolate. ¡Confiesa! | It smells like chocolate. Confess! | Es riecht nach Schokolade. Gestehe! | C'è odore di cioccolato. Confessa! | Tem cheiro de chocolate. Confesse!
+Tom : D'accord, j'en ai mangé un morceau. Un seul ! | De acuerdo, comí un pedazo. ¡Solo uno! | All right, I ate one piece. Only one! | Na gut, ich habe ein Stück gegessen. Nur eins! | Va bene, ne ho mangiato un pezzo. Uno solo! | Está bem, eu comi um pedaço. Só um!
+Nina : Alors, où est le reste ? | Entonces, ¿dónde está el resto? | Then where is the rest? | Und wo ist der Rest? | Allora, dov'è il resto? | Então, onde está o resto?
+Mamie : Bravo, Nina ! Tu as trouvé le premier coupable. | ¡Bravo, Nina! Encontraste al primer culpable. | Well done, Nina! You found the first culprit. | Bravo, Nina! Du hast den ersten Täter gefunden. | Brava, Nina! Hai trovato il primo colpevole. | Muito bem, Nina! Você encontrou o primeiro culpado.
+Nina : Mamie... tu as du chocolat sur le nez. | Abuela... tienes chocolate en la nariz. | Grandma... you have chocolate on your nose. | Oma... du hast Schokolade auf der Nase. | Nonna... hai del cioccolato sul naso. | Vovó... você está com chocolate no nariz.
+? Qui a mangé le reste du gâteau ? | Mamie | Hugo | Le chien
+
+## Tom a mal partout | 🩹
+Médecin : Bonjour, Tom. Comment vous sentez-vous ? | Buenos días, Tom. ¿Cómo se siente? | Good morning, Tom. How do you feel? | Guten Morgen, Tom. Wie fühlen Sie sich? | Buongiorno, Tom. Come si sente? | Bom dia, Tom. Como o senhor está se sentindo?
+Tom : Très mal. J'ai mal partout ! | Muy mal. ¡Me duele todo! | Very bad. Everything hurts! | Sehr schlecht. Mir tut alles weh! | Molto male. Mi fa male dappertutto! | Muito mal. Está tudo doendo!
+Médecin : Montrez-moi où, avec le doigt. | Muéstreme dónde, con el dedo. | Show me where, with your finger. | Zeigen Sie mir wo, mit dem Finger. | Mi mostri dove, con il dito. | Me mostre onde, com o dedo.
+Tom : Ici, au genou. Aïe ! Et là, à l'épaule. Aïe ! | Aquí, en la rodilla. ¡Ay! Y ahí, en el hombro. ¡Ay! | Here, on my knee. Ouch! And there, on my shoulder. Ouch! | Hier, am Knie. Au! Und da, an der Schulter. Au! | Qui, al ginocchio. Ahi! E lì, alla spalla. Ahi! | Aqui, no joelho. Ai! E ali, no ombro. Ai!
+? Comment Tom montre-t-il ses douleurs ? | Avec le doigt | Avec un dessin | Avec une photo
+Médecin : Et le cou ? | ¿Y el cuello? | And your neck? | Und der Hals? | E il collo? | E o pescoço?
+Tom : Aïe ! Aussi ! C'est grave ? | ¡Ay! ¡También! ¿Es grave? | Ouch! That too! Is it serious? | Au! Auch! Ist es schlimm? | Ahi! Anche! È grave? | Ai! Também! É grave?
+Médecin : Qu'aviez-vous fait avant d'avoir mal ? | ¿Qué había hecho antes de sentir dolor? | What had you done before it hurt? | Was hatten Sie gemacht, bevor es wehtat? | Che cosa aveva fatto prima di avere male? | O que o senhor tinha feito antes de sentir dor?
+Tom : J'avais fermé la porte de la voiture. Sur ma main. | Había cerrado la puerta del auto. Sobre mi mano. | I had closed the car door. On my hand. | Ich hatte die Autotür zugemacht. Auf meine Hand. | Avevo chiuso la portiera della macchina. Sulla mia mano. | Eu tinha fechado a porta do carro. Na minha mão.
+? Que s'est-il passé avec la voiture ? | Tom a fermé la porte sur sa main | Tom a eu un accident | Tom a poussé la voiture
+Médecin : Je comprends. Votre genou va très bien. | Entiendo. Su rodilla está muy bien. | I understand. Your knee is just fine. | Ich verstehe. Ihrem Knie geht es sehr gut. | Capisco. Il Suo ginocchio sta benissimo. | Entendo. Seu joelho está muito bem.
+Tom : Mais j'ai mal quand je le touche ! | ¡Pero me duele cuando lo toco! | But it hurts when I touch it! | Aber es tut weh, wenn ich es berühre! | Ma mi fa male quando lo tocco! | Mas dói quando eu toco nele!
+Médecin : Parce que votre doigt est cassé ! | ¡Porque su dedo está roto! | Because your finger is broken! | Weil Ihr Finger gebrochen ist! | Perché il Suo dito è rotto! | Porque o seu dedo está quebrado!
+Tom : Oh ! Alors, une piqûre n'est pas nécessaire ? | ¡Oh! Entonces, ¿no es necesaria una inyección? | Oh! So an injection is not necessary? | Oh! Dann ist keine Spritze nötig? | Oh! Allora non è necessaria un'iniezione? | Ah! Então, não é necessária uma injeção?
+Médecin : Non, seulement un pansement... et l'autre main ! | No, solo un vendaje... ¡y la otra mano! | No, only a bandage... and the other hand! | Nein, nur ein Verband... und die andere Hand! | No, solo una fasciatura... e l'altra mano! | Não, só um curativo... e a outra mão!
+? Quel est le vrai problème de Tom ? | Il a un doigt cassé | Il a la grippe | Il a mal au dos
+
+## Le grand concert | 🎤
+Léa : Je ne peux pas chanter ce soir. J'ai trop peur ! | No puedo cantar esta noche. ¡Tengo demasiado miedo! | I can't sing tonight. I am too scared! | Ich kann heute Abend nicht singen. Ich habe zu viel Angst! | Non posso cantare stasera. Ho troppa paura! | Não posso cantar hoje à noite. Estou com medo demais!
+Mamie : Tu as beaucoup de talent, ma belle. | Tienes mucho talento, querida. | You have a lot of talent, my dear. | Du hast viel Talent, meine Liebe. | Hai molto talento, mia cara. | Você tem muito talento, minha querida.
+Léa : Il y a mille personnes dans la salle ! | ¡Hay mil personas en la sala! | There are a thousand people in the hall! | Im Saal sind tausend Leute! | Ci sono mille persone in sala! | Tem mil pessoas na sala!
+Mamie : Imagine que le public est en pyjama. | Imagina que el público está en pijama. | Imagine that the audience is in pajamas. | Stell dir vor, das Publikum ist im Schlafanzug. | Immagina che il pubblico sia in pigiama. | Imagine que o público está de pijama.
+? Quel est le conseil de Mamie ? | Imaginer le public en pyjama | Boire de l'eau chaude | Chanter les yeux fermés
+Léa : Le rideau se lève ! Où est mon micro ? | ¡Se levanta el telón! ¿Dónde está mi micrófono? | The curtain is rising! Where is my microphone? | Der Vorhang geht auf! Wo ist mein Mikrofon? | Il sipario si alza! Dov'è il mio microfono? | A cortina está abrindo! Onde está o meu microfone?
+Tom : Je l'avais mis dans mon sac... à la maison. | Lo había puesto en mi bolso... en casa. | I had put it in my bag... at home. | Ich hatte es in meine Tasche gesteckt... zu Hause. | L'avevo messo nella mia borsa... a casa. | Eu tinha colocado na minha bolsa... em casa.
+Léa : Tom ! Sans micro, personne ne m'entendra ! | ¡Tom! ¡Sin micrófono, nadie me oirá! | Tom! Without a microphone, nobody will hear me! | Tom! Ohne Mikrofon wird mich niemand hören! | Tom! Senza microfono nessuno mi sentirà! | Tom! Sem microfone, ninguém vai me ouvir!
+Mamie : Alors, demande au public de chanter avec toi. | Entonces, pídele al público que cante contigo. | Then ask the audience to sing with you. | Dann bitte das Publikum, mit dir zu singen. | Allora chiedi al pubblico di cantare con te. | Então, peça ao público para cantar com você.
+? Où est le micro ? | À la maison | Sur la scène | Dans la voiture
+Tom : Écoute ! Mille voix ! C'est magnifique ! | ¡Escucha! ¡Mil voces! ¡Es magnífico! | Listen! A thousand voices! It is beautiful! | Hör mal! Tausend Stimmen! Das ist wunderschön! | Ascolta! Mille voci! È magnifico! | Escute! Mil vozes! É magnífico!
+Léa : Avec un micro, cela n'aurait pas été aussi beau. | Con un micrófono, no habría sido tan bonito. | With a microphone, it wouldn't have been so beautiful. | Mit einem Mikrofon wäre es nicht so schön gewesen. | Con un microfono non sarebbe stato così bello. | Com um microfone, não teria sido tão bonito.
+Tom : Tu vois ? J'avais tout prévu ! | ¿Ves? ¡Lo había planeado todo! | You see? I had planned everything! | Siehst du? Ich hatte alles geplant! | Vedi? Avevo previsto tutto! | Está vendo? Eu tinha planejado tudo!
+Mamie : Tom, tu portes encore tes pantoufles. | Tom, todavía llevas las pantuflas. | Tom, you are still wearing your slippers. | Tom, du trägst noch deine Hausschuhe. | Tom, porti ancora le pantofole. | Tom, você ainda está usando suas pantufas.
+? Qui a chanté avec Léa ? | Tout le public | Seulement Mamie | Un orchestre
+
+## La limonade de Hugo | 🍋
+Hugo : Limonade fraîche ! Un dollar le verre ! | ¡Limonada fresca! ¡Un dólar el vaso! | Fresh lemonade! One dollar a glass! | Frische Limonade! Ein Dollar pro Glas! | Limonata fresca! Un dollaro al bicchiere! | Limonada fresca! Um dólar o copo!
+Léa : Tu as ouvert un commerce ? Bravo ! | ¿Abriste un negocio? ¡Bravo! | You opened a business? Well done! | Du hast ein Geschäft eröffnet? Bravo! | Hai aperto un'attività? Bravo! | Você abriu um negócio? Parabéns!
+Hugo : Oui, je veux acheter un vélo. | Sí, quiero comprar una bicicleta. | Yes, I want to buy a bike. | Ja, ich will ein Fahrrad kaufen. | Sì, voglio comprare una bicicletta. | Sim, eu quero comprar uma bicicleta.
+Léa : Qui est ton fournisseur de citrons ? | ¿Quién es tu proveedor de limones? | Who is your lemon supplier? | Wer ist dein Lieferant für Zitronen? | Chi è il tuo fornitore di limoni? | Quem é o seu fornecedor de limões?
+Hugo : Mamie. Elle a un grand citronnier. | La abuela. Tiene un limonero grande. | Grandma. She has a big lemon tree. | Oma. Sie hat einen großen Zitronenbaum. | La nonna. Ha un grande albero di limoni. | A vovó. Ela tem um limoeiro grande.
+? Pourquoi Hugo vend-il de la limonade ? | Pour acheter un vélo | Pour aider Léa | Pour payer un voyage
+Léa : As-tu beaucoup de clients ? | ¿Tienes muchos clientes? | Do you have many customers? | Hast du viele Kunden? | Hai molti clienti? | Você tem muitos clientes?
+Hugo : J'en aurais eu plus sans la concurrence. | Habría tenido más sin la competencia. | I would have had more without the competition. | Ohne die Konkurrenz hätte ich mehr gehabt. | Ne avrei avuti di più senza la concorrenza. | Eu teria tido mais sem a concorrência.
+Léa : Quelle concurrence ? | ¿Qué competencia? | What competition? | Welche Konkurrenz? | Quale concorrenza? | Que concorrência?
+Hugo : Nina. Elle vend la sienne à cinquante cents. | Nina. Ella vende la suya a cincuenta centavos. | Nina. She sells hers for fifty cents. | Nina. Sie verkauft ihre für fünfzig Cent. | Nina. Lei vende la sua a cinquanta centesimi. | A Nina. Ela vende a dela por cinquenta centavos.
+? Qui est le concurrent de Hugo ? | Nina | Tom | Le serveur du café
+Léa : Tu devrais négocier avec elle. | Deberías negociar con ella. | You should negotiate with her. | Du solltest mit ihr verhandeln. | Dovresti negoziare con lei. | Você deveria negociar com ela.
+Hugo : J'ai eu une meilleure idée : j'achète toute sa limonade ! | Tuve una idea mejor: ¡compro toda su limonada! | I had a better idea: I buy all her lemonade! | Ich hatte eine bessere Idee: Ich kaufe ihre ganze Limonade! | Ho avuto un'idea migliore: compro tutta la sua limonata! | Tive uma ideia melhor: eu compro toda a limonada dela!
+Léa : À cinquante cents, pour la vendre un dollar ? | ¿A cincuenta centavos, para venderla a un dólar? | For fifty cents, to sell it for a dollar? | Für fünfzig Cent, um sie für einen Dollar zu verkaufen? | A cinquanta centesimi, per venderla a un dollaro? | Por cinquenta centavos, para vender por um dólar?
+Nina : Et moi, j'ai déjà acheté mon vélo grâce à lui ! | ¡Y yo ya compré mi bicicleta gracias a él! | And I have already bought my bike thanks to him! | Und ich habe dank ihm schon mein Fahrrad gekauft! | E io ho già comprato la mia bicicletta grazie a lui! | E eu já comprei a minha bicicleta graças a ele!
+? Qui a déjà un nouveau vélo ? | Nina | Hugo | Léa

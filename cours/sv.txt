@@ -1,0 +1,2258 @@
+## Saluer
+bonjour | god dag
+salut | hej
+bonsoir | god kväll
+bonne nuit | god natt
+au revoir | hej då
+oui | ja
+non | nej
+merci | tack
+bienvenue | välkommen
+à demain | vi ses i morgon / vi ses imorgon
+Salut, Ana. | Hej, Ana.
+Merci, bonne nuit. | Tack, god natt.
+Comment vas-tu ? | Hur mår du? / Hur är det?
+Je vais bien, merci. | Jag mår bra, tack.
+Et toi ? | Och du?
+Au revoir, à demain. | Hej då, vi ses i morgon. / Hej då, vi ses imorgon.
+
+## Se présenter
+je | jag
+nom | namn
+ami | vän / kompis
+homme | man
+femme | kvinna
+enfant | barn
+pays | land
+langue | språk
+ici | här
+aussi | också
+Je m'appelle Léa. | Jag heter Léa.
+Comment t'appelles-tu ? | Vad heter du?
+Je viens du Canada. | Jag kommer från Kanada.
+J'habite ici. | Jag bor här.
+Je parle français. | Jag talar franska. / Jag pratar franska.
+Elle est mon amie. | Hon är min vän. / Hon är min kompis.
+
+## La politesse
+s'il te plaît | snälla
+pardon | förlåt
+de rien | ingen orsak / varsågod
+monsieur | herr
+madame | fru
+bien sûr | naturligtvis / självklart
+peut-être | kanske
+aide | hjälp
+question | fråga
+réponse | svar
+Excuse-moi, je suis en retard. | Förlåt, jag är sen. / Ursäkta, jag är sen.
+Je ne comprends pas. | Jag förstår inte.
+Peux-tu répéter ? | Kan du upprepa? / Kan du upprepa det?
+Parles-tu français ? | Talar du franska? / Pratar du franska?
+J'ai une question. | Jag har en fråga.
+Merci pour ton aide. | Tack för hjälpen. / Tack för din hjälp.
+
+## Au café
+eau | vatten
+café | kaffe
+thé | te
+lait | mjölk
+pain | bröd
+sucre | socker
+jus | juice
+gâteau | kaka / tårta
+tasse | kopp
+verre | glas
+Je veux un café. | Jag vill ha en kaffe. / Jag vill ha kaffe.
+Un thé avec du lait, s'il te plaît. | Ett te med mjölk, tack. / Te med mjölk, tack.
+L'eau est froide. | Vattnet är kallt.
+Je bois du jus. | Jag dricker juice.
+Le gâteau est très bon. | Kakan är mycket god. / Kakan är jättegod. / Tårtan är mycket god.
+Sans sucre, merci. | Utan socker, tack.
+
+## La famille
+mère | mamma / mor
+père | pappa / far
+frère | bror
+sœur | syster
+fils | son
+fille | dotter
+grand-mère | mormor / farmor
+grand-père | morfar / farfar
+oncle | farbror / morbror
+bébé | bebis
+J'ai deux frères. | Jag har två bröder.
+Ma mère s'appelle Rosa. | Min mamma heter Rosa. / Min mor heter Rosa.
+As-tu des enfants ? | Har du barn?
+Ma sœur est petite. | Min syster är liten.
+Le bébé dort. | Bebisen sover.
+J'aime ma famille. | Jag älskar min familj.
+
+## Les nombres
+un | ett / en
+deux | två
+trois | tre
+quatre | fyra
+cinq | fem
+six | sex
+sept | sju
+huit | åtta
+neuf | nio
+dix | tio
+J'ai trois livres. | Jag har tre böcker.
+Quel âge as-tu ? | Hur gammal är du?
+J'ai vingt ans. | Jag är tjugo år. / Jag är tjugo.
+Deux et deux font quatre. | Två och två är fyra.
+Il y a cinq chaises. | Det finns fem stolar.
+Combien de personnes ? | Hur många personer?
+
+## Au restaurant
+menu | meny
+addition | nota
+viande | kött
+poisson | fisk
+soupe | soppa
+riz | ris
+dessert | efterrätt
+assiette | tallrik
+fourchette | gaffel
+serveur | servitör
+L'addition, s'il te plaît. | Notan, tack.
+Je voudrais du poisson. | Jag skulle vilja ha fisk.
+La soupe est chaude. | Soppan är varm. / Soppan är het.
+Une table pour deux. | Ett bord för två.
+Je ne mange pas de viande. | Jag äter inte kött.
+C'est délicieux. | Det är jättegott. / Det är utsökt.
+
+## Dire ce qu'on aime
+aimer | tycka om / gilla
+manger | äta
+boire | dricka
+lire | läsa
+danser | dansa
+chanter | sjunga
+jouer | leka / spela
+dormir | sova
+beaucoup | mycket
+rien | ingenting
+J'aime lire. | Jag tycker om att läsa. / Jag gillar att läsa.
+Je n'aime pas danser. | Jag tycker inte om att dansa. / Jag gillar inte att dansa.
+Aimes-tu le chocolat ? | Tycker du om choklad? / Gillar du choklad?
+Nous aimons chanter. | Vi tycker om att sjunga. / Vi gillar att sjunga.
+Je préfère le thé. | Jag föredrar te.
+Il joue avec le chien. | Han leker med hunden.
+
+## La maison
+maison | hus
+porte | dörr
+fenêtre | fönster
+table | bord
+chaise | stol
+lit | säng
+cuisine | kök
+clé | nyckel
+jardin | trädgård
+chambre | sovrum / rum
+La maison est grande. | Huset är stort.
+Ouvre la porte. | Öppna dörren.
+Ferme la fenêtre. | Stäng fönstret.
+Le chat est sur le lit. | Katten är på sängen. / Katten ligger på sängen.
+Où sont mes clés ? | Var är mina nycklar?
+Ma chambre est petite. | Mitt rum är litet. / Mitt sovrum är litet.
+
+## Les couleurs
+rouge | röd
+bleu | blå
+vert | grön
+jaune | gul
+noir | svart
+blanc | vit
+gris | grå
+rose | rosa
+brun | brun
+couleur | färg
+Le ciel est bleu. | Himlen är blå.
+J'ai une voiture rouge. | Jag har en röd bil.
+Quelle est ta couleur préférée ? | Vilken är din favoritfärg? / Vad är din favoritfärg?
+La fleur est jaune. | Blomman är gul.
+Le chat noir dort. | Den svarta katten sover.
+Je préfère le vert. | Jag föredrar grönt.
+
+## Les animaux
+chien | hund
+chat | katt
+oiseau | fågel
+cheval | häst
+vache | ko
+cochon | gris
+souris | mus
+lapin | kanin
+mouton | får
+ours | björn
+Mon chien est vieux. | Min hund är gammal.
+L'oiseau chante. | Fågeln sjunger.
+Les chevaux courent vite. | Hästarna springer fort. / Hästar springer fort. / Hästarna springer snabbt.
+As-tu un animal ? | Har du ett husdjur? / Har du ett djur?
+Le lapin mange une carotte. | Kaninen äter en morot.
+J'ai peur des souris. | Jag är rädd för möss.
+
+## En ville
+rue | gata
+ville | stad
+magasin | affär / butik
+banque | bank
+pont | bro
+gauche | vänster
+droite | höger
+près | nära
+loin | långt
+place | torg
+Où sont les toilettes ? | Var är toaletten? / Var finns toaletten?
+Tourne à gauche. | Sväng vänster. / Sväng till vänster.
+La banque est près d'ici. | Banken ligger nära här. / Banken är nära här.
+Je suis perdu. | Jag är vilse. / Jag har gått vilse.
+C'est loin ? | Är det långt?
+La ville est belle. | Staden är vacker.
+
+## Se déplacer
+train | tåg
+autobus | buss
+voiture | bil
+vélo | cykel
+avion | flygplan
+bateau | båt
+gare | station
+billet | biljett
+arrêt | hållplats
+route | väg
+Je prends le train. | Jag tar tåget.
+Le bus arrive. | Bussen kommer.
+Je vais au travail à vélo. | Jag cyklar till jobbet. / Jag tar cykeln till jobbet. / Jag åker cykel till jobbet.
+Où est la gare ? | Var är stationen? / Var ligger stationen?
+Deux billets, s'il te plaît. | Två biljetter, tack.
+La voiture est neuve. | Bilen är ny.
+
+## Le temps qui passe
+aujourd'hui | i dag / idag
+demain | i morgon / imorgon
+hier | i går / igår
+maintenant | nu
+plus tard | senare
+heure | timme
+minute | minut
+matin | morgon
+nuit | natt
+toujours | alltid
+Quelle heure est-il ? | Vad är klockan? / Hur mycket är klockan?
+Il est tard. | Det är sent.
+Je travaille aujourd'hui. | Jag arbetar i dag. / Jag jobbar i dag. / Jag jobbar idag.
+On se voit demain. | Vi ses i morgon. / Vi ses imorgon.
+Attends une minute. | Vänta en minut.
+Elle est toujours en retard. | Hon är alltid sen. / Hon kommer alltid för sent.
+
+## La semaine
+lundi | måndag
+mardi | tisdag
+mercredi | onsdag
+jeudi | torsdag
+vendredi | fredag
+samedi | lördag
+dimanche | söndag
+semaine | vecka
+mois | månad
+année | år
+Quel jour sommes-nous ? | Vilken dag är det? / Vilken dag är det i dag?
+Je ne travaille pas le dimanche. | Jag arbetar inte på söndagar. / Jag jobbar inte på söndagar.
+À lundi ! | Vi ses på måndag!
+La semaine a sept jours. | Veckan har sju dagar. / En vecka har sju dagar.
+Mon anniversaire est samedi. | Min födelsedag är på lördag.
+Cette année, je voyage. | I år reser jag. / Det här året reser jag.
+
+## La météo
+soleil | sol
+pluie | regn
+neige | snö
+vent | vind
+nuage | moln
+chaud | varm / varmt
+froid | kall / kallt
+été | sommar
+hiver | vinter
+printemps | vår
+Il fait froid. | Det är kallt.
+Il pleut aujourd'hui. | Det regnar i dag. / Det regnar idag.
+J'aime l'été. | Jag tycker om sommaren. / Jag gillar sommaren. / Jag älskar sommaren.
+Quel temps fait-il ? | Hur är vädret?
+La neige est blanche. | Snön är vit. / Snö är vit.
+Prends ton parapluie. | Ta ditt paraply. / Ta med ditt paraply.
+
+## Les vêtements
+chemise | skjorta
+pantalon | byxor
+robe | klänning
+chaussure | sko
+chapeau | hatt
+manteau | kappa / rock
+jupe | kjol
+chaussette | strumpa
+gant | handske
+sac | väska
+Cette robe est belle. | Den här klänningen är vacker. / Den här klänningen är fin.
+Je porte un manteau. | Jag har på mig en kappa. / Jag har på mig en rock.
+Mes chaussures sont sales. | Mina skor är smutsiga.
+C'est trop grand. | Den är för stor. / Det är för stort.
+Où est mon chapeau ? | Var är min hatt?
+J'achète une chemise. | Jag köper en skjorta.
+
+## Le corps
+tête | huvud
+main | hand
+pied | fot
+œil | öga
+bouche | mun
+nez | näsa
+oreille | öra
+bras | arm
+jambe | ben
+cœur | hjärta
+J'ai mal à la tête. | Jag har ont i huvudet. / Jag har huvudvärk.
+Elle a les yeux verts. | Hon har gröna ögon.
+Donne-moi la main. | Ge mig handen. / Ge mig din hand.
+Ouvre la bouche. | Öppna munnen.
+Mon bras est cassé. | Min arm är bruten.
+Lave-toi les mains. | Tvätta händerna.
+
+## Chez le médecin
+médecin | läkare / doktor
+malade | sjuk
+fièvre | feber
+douleur | smärta
+hôpital | sjukhus
+médicament | medicin
+pharmacie | apotek
+toux | hosta
+santé | hälsa
+dent | tand
+Je suis malade. | Jag är sjuk.
+J'ai de la fièvre. | Jag har feber.
+J'ai besoin d'un médecin. | Jag behöver en läkare. / Jag behöver en doktor.
+Où est la pharmacie ? | Var är apoteket? / Var ligger apoteket?
+Prends ce médicament. | Ta den här medicinen.
+Je me sens mieux. | Jag mår bättre.
+
+## Les émotions
+heureux | lycklig / glad
+triste | ledsen
+fatigué | trött
+en colère | arg
+peur | rädsla
+faim | hunger
+soif | törst
+amour | kärlek
+surpris | förvånad
+calme | lugn
+Je suis fatigué. | Jag är trött.
+J'ai faim. | Jag är hungrig.
+Pourquoi es-tu triste ? | Varför är du ledsen?
+N'aie pas peur. | Var inte rädd.
+Je suis très heureux. | Jag är mycket lycklig. / Jag är mycket glad. / Jag är jätteglad.
+Il est en colère contre moi. | Han är arg på mig.
+
+## Ma journée
+se lever | gå upp / stiga upp
+petit-déjeuner | frukost
+dîner | lunch
+souper | middag
+douche | dusch
+midi | mitt på dagen
+marcher | gå
+travailler | arbeta / jobba
+rentrer | gå hem / åka hem
+tôt | tidigt
+Je me lève à sept heures. | Jag går upp klockan sju. / Jag stiger upp klockan sju.
+Je prends une douche. | Jag tar en dusch. / Jag duschar.
+Nous mangeons à midi. | Vi äter klockan tolv. / Vi äter mitt på dagen.
+Je rentre à la maison. | Jag går hem.
+Je dors huit heures. | Jag sover åtta timmar. / Jag sover i åtta timmar.
+Que fais-tu ce soir ? | Vad gör du i kväll? / Vad gör du ikväll?
+
+## Le travail
+travail | arbete / jobb
+bureau | kontor
+patron | chef
+collègue | kollega
+réunion | möte
+argent | pengar
+ordinateur | dator
+occupé | upptagen
+métier | yrke
+vacances | semester
+Où travailles-tu ? | Var arbetar du? / Var jobbar du?
+Je travaille dans un bureau. | Jag arbetar på ett kontor. / Jag jobbar på ett kontor.
+Mon patron est gentil. | Min chef är snäll. / Min chef är trevlig.
+J'ai une réunion demain. | Jag har ett möte i morgon. / Jag har ett möte imorgon.
+Elle est très occupée. | Hon är mycket upptagen. / Hon är väldigt upptagen.
+Je suis en vacances. | Jag har semester. / Jag är på semester.
+
+## À l'école
+école | skola
+livre | bok
+stylo | penna
+papier | papper
+professeur | lärare
+élève | elev
+écrire | skriva
+apprendre | lära sig
+mot | ord
+facile | lätt / enkelt
+J'apprends l'espagnol. | Jag lär mig spanska.
+C'est facile. | Det är lätt. / Det är enkelt.
+Le livre est sur la table. | Boken är på bordet. / Boken ligger på bordet.
+Que veut dire ce mot ? | Vad betyder det här ordet?
+Écris ton nom. | Skriv ditt namn.
+Les élèves lisent. | Eleverna läser.
+
+## Faire des achats
+prix | pris
+cher | dyr / dyrt
+pas cher | billig / billigt
+acheter | köpa
+vendre | sälja
+payer | betala
+carte | kort
+marché | marknad
+ouvert | öppen / öppet
+fermé | stängd / stängt
+Combien ça coûte ? | Vad kostar det? / Hur mycket kostar det?
+C'est trop cher. | Det är för dyrt.
+Puis-je payer par carte ? | Kan jag betala med kort?
+Le magasin est fermé. | Affären är stängd. / Butiken är stängd.
+Je cherche un cadeau. | Jag letar efter en present.
+Je prends celui-ci. | Jag tar den här. / Jag tar det här.
+
+## Cuisiner
+sel | salt
+poivre | peppar
+œuf | ägg
+beurre | smör
+fromage | ost
+huile | olja
+couteau | kniv
+cuillère | sked
+couper | skära
+cuisiner | laga mat
+Il manque du sel. | Det saknas salt. / Det behövs salt.
+Je cuisine pour mes amis. | Jag lagar mat till mina vänner. / Jag lagar mat åt mina vänner.
+Coupe le pain. | Skär brödet.
+Le souper est prêt. | Middagen är klar.
+Il y a des œufs dans le frigo. | Det finns ägg i kylen. / Det finns ägg i kylskåpet.
+Le couteau est propre. | Kniven är ren.
+
+## Fruits et légumes
+pomme | äpple
+banane | banan
+fraise | jordgubbe
+citron | citron
+raisin | druva
+tomate | tomat
+pomme de terre | potatis
+carotte | morot
+oignon | lök
+salade | sallad
+Je mange une pomme. | Jag äter ett äpple.
+Les fraises sont rouges. | Jordgubbarna är röda. / Jordgubbar är röda.
+J'achète des légumes. | Jag köper grönsaker.
+La salade est fraîche. | Salladen är färsk. / Salladen är fräsch.
+Il n'aime pas les oignons. | Han tycker inte om lök. / Han gillar inte lök.
+Un kilo de tomates, s'il te plaît. | Ett kilo tomater, tack.
+
+## Partir en voyage
+voyage | resa
+valise | resväska
+passeport | pass
+carte routière | karta
+plage | strand
+montagne | berg
+île | ö
+monde | värld
+étranger | utlandet
+photo | foto / bild
+Je voyage seul. | Jag reser ensam.
+Nous allons à la plage. | Vi går till stranden. / Vi åker till stranden.
+Ma valise est lourde. | Min resväska är tung.
+J'ai perdu mon passeport. | Jag har tappat mitt pass. / Jag har förlorat mitt pass.
+Peux-tu prendre une photo ? | Kan du ta en bild? / Kan du ta ett foto?
+Les montagnes sont hautes. | Bergen är höga.
+
+## À l'hôtel
+hôtel | hotell
+réservation | bokning / reservation
+ascenseur | hiss
+étage | våning
+serviette | handduk
+oreiller | kudde
+couverture | täcke / filt
+bruit | buller / oväsen
+propre | ren
+sale | smutsig
+J'ai une réservation. | Jag har en bokning. / Jag har en reservation.
+Avez-vous une chambre libre ? | Har ni ett ledigt rum?
+L'ascenseur ne marche pas. | Hissen fungerar inte.
+Le petit-déjeuner est inclus. | Frukosten ingår. / Frukost ingår.
+Il y a trop de bruit. | Det är för mycket buller. / Det är för mycket oväsen.
+Je reste trois nuits. | Jag stannar tre nätter. / Jag stannar i tre nätter.
+
+## À l'aéroport
+aéroport | flygplats
+vol | flyg
+porte d'embarquement | gate
+bagage | bagage
+retard | försening
+arrivée | ankomst
+départ | avgång
+siège | sittplats / plats
+frontière | gräns
+douane | tull
+Mon vol est en retard. | Mitt flyg är försenat.
+L'avion part à six heures. | Planet går klockan sex. / Flygplanet går klockan sex. / Planet avgår klockan sex.
+Je n'ai rien à déclarer. | Jag har inget att förtulla. / Jag har ingenting att förtulla. / Jag har inget att deklarera. / Jag har ingenting att deklarera.
+Où sont les bagages ? | Var är bagaget?
+Un siège près de la fenêtre. | En plats vid fönstret. / En fönsterplats.
+Bon voyage ! | Trevlig resa!
+
+## La nature
+arbre | träd
+fleur | blomma
+forêt | skog
+rivière | flod / älv
+mer | hav
+lac | sjö
+ciel | himmel
+étoile | stjärna
+lune | måne
+terre | jord
+La mer est calme. | Havet är lugnt.
+Je marche dans la forêt. | Jag går i skogen. / Jag promenerar i skogen.
+Regarde les étoiles. | Titta på stjärnorna.
+L'arbre est très haut. | Trädet är mycket högt. / Trädet är väldigt högt.
+Nous nageons dans le lac. | Vi simmar i sjön. / Vi badar i sjön.
+La lune est belle ce soir. | Månen är vacker i kväll. / Månen är vacker ikväll.
+
+## Le sport
+sport | sport / idrott
+ballon | boll
+équipe | lag
+match | match
+courir | springa
+nager | simma
+gagner | vinna
+perdre | förlora
+fort | stark
+rapide | snabb
+Je joue au soccer. | Jag spelar fotboll.
+Notre équipe a gagné. | Vårt lag har vunnit. / Vårt lag vann.
+Elle court chaque matin. | Hon springer varje morgon.
+Sais-tu nager ? | Kan du simma?
+Le match commence à huit heures. | Matchen börjar klockan åtta.
+Tu es très rapide. | Du är mycket snabb. / Du är väldigt snabb. / Du är jättesnabb.
+
+## Musique et cinéma
+musique | musik
+chanson | sång / låt
+film | film
+guitare | gitarr
+piano | piano
+acteur | skådespelare
+histoire | berättelse / historia
+théâtre | teater
+écouter | lyssna
+regarder | titta
+J'écoute de la musique. | Jag lyssnar på musik.
+Le film est ennuyeux. | Filmen är tråkig.
+Elle joue du piano. | Hon spelar piano.
+C'est ma chanson préférée. | Det är min favoritlåt. / Det är min favoritsång.
+Nous regardons un film. | Vi tittar på en film. / Vi ser en film.
+Raconte-moi une histoire. | Berätta en historia för mig. / Berätta en saga för mig.
+
+## Téléphone et internet
+téléphone | telefon
+message | meddelande
+courriel | e-post / mejl
+appel | samtal
+écran | skärm
+batterie | batteri
+mot de passe | lösenord
+site web | webbplats
+appeler | ringa
+envoyer | skicka
+Appelle-moi demain. | Ring mig i morgon. / Ring mig imorgon.
+Mon téléphone ne marche pas. | Min telefon fungerar inte.
+Quel est ton numéro ? | Vad är ditt nummer? / Vad har du för nummer?
+Je t'envoie un message. | Jag skickar ett meddelande till dig. / Jag skickar dig ett meddelande.
+J'ai oublié mon mot de passe. | Jag har glömt mitt lösenord. / Jag glömde mitt lösenord.
+As-tu internet ici ? | Har du internet här?
+
+## Décrire quelqu'un
+grand | stor
+petit | liten
+jeune | ung
+vieux | gammal
+beau | vacker / snygg
+gentil | snäll
+drôle | rolig
+intelligent | intelligent / smart
+timide | blyg
+cheveux | hår
+Mon frère est grand. | Min bror är lång. / Min bror är stor.
+Elle a les cheveux longs. | Hon har långt hår.
+Il est drôle et intelligent. | Han är rolig och intelligent. / Han är rolig och smart.
+Comment est-elle ? | Hurdan är hon? / Hur är hon?
+Tu es très gentil. | Du är mycket snäll. / Du är väldigt snäll. / Du är jättesnäll.
+Je suis un peu timide. | Jag är lite blyg.
+
+## Entre amis
+inviter | bjuda in / inbjuda
+rire | skratta
+parler | prata / tala
+rencontrer | träffa / möta
+ensemble | tillsammans
+seul | ensam
+secret | hemlighet
+vérité | sanning
+voisin | granne
+confiance | förtroende
+Mes amis arrivent bientôt. | Mina vänner kommer snart. / Mina kompisar kommer snart.
+Veux-tu venir avec moi ? | Vill du följa med mig? / Vill du komma med mig?
+Nous rions beaucoup ensemble. | Vi skrattar mycket tillsammans.
+C'est un secret. | Det är en hemlighet.
+Dis-moi la vérité. | Berätta sanningen för mig. / Säg sanningen till mig. / Säg sanningen.
+Tu me manques. | Jag saknar dig.
+
+## Faire la fête
+fête | fest
+cadeau | present
+anniversaire | födelsedag
+bougie | ljus / stearinljus
+invité | gäst
+vin | vin
+bière | öl
+Noël | jul
+mariage | bröllop
+minuit | midnatt
+Joyeux anniversaire ! | Grattis på födelsedagen!
+Merci pour le cadeau. | Tack för presenten.
+La fête commence à minuit. | Festen börjar vid midnatt.
+Combien d'invités viennent ? | Hur många gäster kommer?
+Bonne année ! | Gott nytt år!
+Tout le monde danse. | Alla dansar.
+
+## Raconter le passé
+avant | före / innan
+après | efter
+déjà | redan
+jamais | aldrig
+souvent | ofta
+dernier | sista / senaste
+souvenir | minne
+enfance | barndom
+siècle | århundrade / sekel
+oublier | glömma
+J'ai mangé une pizza. | Jag har ätit en pizza. / Jag åt en pizza.
+Hier, il a plu. | I går regnade det. / Igår regnade det. / Det regnade i går.
+Elle est déjà partie. | Hon har redan gått. / Hon har redan åkt.
+Je n'ai jamais vu la mer. | Jag har aldrig sett havet.
+Qu'as-tu fait hier ? | Vad gjorde du i går? / Vad gjorde du igår?
+Nous étions jeunes. | Vi var unga.
+
+## Parler de l'avenir
+bientôt | snart
+rêve | dröm
+projet | projekt / plan
+avenir | framtid
+espoir | hopp
+chance | tur
+commencer | börja
+finir | sluta / avsluta
+changer | ändra / förändra
+prochain | nästa
+Je vais voyager demain. | Jag ska resa i morgon. / Jag ska resa imorgon.
+Que veux-tu faire plus tard ? | Vad vill du göra senare?
+J'ai un rêve. | Jag har en dröm.
+Bonne chance ! | Lycka till!
+Je veux apprendre une langue. | Jag vill lära mig ett språk.
+Elle arrivera bientôt. | Hon kommer snart.
+
+## Donner son avis
+penser | tänka
+croire | tro
+savoir | veta
+vrai | sann / sant
+faux | falsk / falskt
+important | viktig / viktigt
+idée | idé
+problème | problem
+difficile | svår / svårt
+meilleur | bättre / bäst
+Je pense que oui. | Jag tror det.
+Tu as raison. | Du har rätt.
+C'est une bonne idée. | Det är en bra idé.
+Je ne suis pas d'accord. | Jag håller inte med.
+Qu'en penses-tu ? | Vad tycker du? / Vad tycker du om det?
+Ce n'est pas un problème. | Det är inget problem.
+
+## En cas d'urgence
+urgence | nödsituation
+police | polis
+feu | eld / brand
+danger | fara
+voleur | tjuv
+accident | olycka
+pompier | brandman
+blessé | skadad
+attention | se upp / akta dig
+vite | fort / snabbt
+Appelle la police ! | Ring polisen!
+On m'a volé mon sac. | Någon har stulit min väska. / Min väska har blivit stulen.
+Il y a eu un accident. | Det har hänt en olycka. / Det har varit en olycka.
+Peux-tu m'aider ? | Kan du hjälpa mig?
+C'est dangereux. | Det är farligt.
+Tout va bien maintenant. | Allt är bra nu. / Nu är allt bra.
+
+## Parler de soi
+= être au présent | är
+prénom | förnamn
+nom de famille | efternamn
+adresse | adress
+âge | ålder
+adulte | vuxen
+marié | gift
+célibataire | singel / ogift
+fier | stolt
+patient | tålmodig
+curieux | nyfiken
+Nous sommes mariés. | Vi är gifta.
+Je suis fier de toi. | Jag är stolt över dig.
+Es-tu célibataire ? | Är du singel? / Är du ogift?
+Ils ne sont pas patients. | De är inte tålmodiga.
+Quelle est ton adresse ? | Vad är din adress? / Vad har du för adress? / Vilken är din adress?
+C'est un enfant curieux. | Det är ett nyfiket barn. / Han är ett nyfiket barn.
+
+## Ce qu'on possède
+= avoir au présent | har
+montre | klocka / armbandsur / armbandsklocka
+parapluie | paraply
+lunettes | glasögon
+bague | ring
+portefeuille | plånbok
+miroir | spegel
+lampe | lampa
+boîte | låda / ask
+jouet | leksak
+chose | sak
+Nous avons une grande maison. | Vi har ett stort hus.
+Elle a de nouvelles lunettes. | Hon har nya glasögon.
+Vous avez beaucoup de choses. | Ni har många saker. / Ni har mycket saker.
+Il n'a pas de montre. | Han har ingen klocka. / Han har inte någon klocka.
+As-tu un parapluie ? | Har du ett paraply? / Har du något paraply?
+Les enfants ont trop de jouets. | Barnen har för många leksaker.
+
+## Le ménage
+= faire au présent | gör
+nettoyer | städa / rengöra
+laver | tvätta
+ranger | plocka undan / städa upp
+vaisselle | disk
+lessive | tvätt
+poubelle | soptunna / sopor / skräp
+balai | kvast / sopborste
+savon | tvål
+sol | golv
+poussière | damm
+Que fais-tu ? | Vad gör du?
+Il fait la vaisselle. | Han diskar. / Han tar disken.
+Nous faisons le ménage le samedi. | Vi städar på lördagar. / Vi städar på lördagarna. / Vi städar huset på lördagar.
+Sors la poubelle. | Gå ut med soporna. / Ta ut soporna. / Släng soporna.
+Le sol est propre maintenant. | Golvet är rent nu. / Nu är golvet rent.
+Ils font trop de bruit. | De väsnas för mycket. / De för för mycket oväsen. / De låter för mycket.
+
+## Sortir en ville
+= aller au présent | går / åker
+musée | museum
+parc | park
+église | kyrka
+bibliothèque | bibliotek
+boulangerie | bageri
+piscine | simhall / bassäng / simbassäng
+quartier | kvarter / stadsdel / område
+bâtiment | byggnad
+coin | hörn
+foule | folkmassa / folksamling
+Où vas-tu ? | Vart går du? / Vart ska du? / Vart är du på väg?
+Je vais à la bibliothèque. | Jag går till biblioteket. / Jag ska till biblioteket.
+Ils vont au parc avec leur chien. | De går till parken med sin hund. / De går till parken med hunden.
+Allez-vous au musée ? | Går ni till museet? / Ska ni till museet?
+La boulangerie est au coin de la rue. | Bageriet ligger på hörnet. / Bageriet ligger i hörnet av gatan. / Bageriet ligger på hörnet av gatan. / Bageriet är på hörnet.
+Elle va au travail à pied. | Hon går till jobbet. / Hon går till arbetet. / Hon går till fots till jobbet.
+
+## Vouloir et choisir
+= vouloir au présent | vill
+choix | val
+choisir | välja
+envie | lust
+besoin | behov
+différent | annorlunda / olika
+même | samma
+autre | annan / annat / andra
+quelque chose | något / någonting
+assez | tillräckligt / nog
+seulement | bara / endast
+Que voulez-vous boire ? | Vad vill ni dricka?
+Il veut changer de travail. | Han vill byta jobb. / Han vill byta arbete.
+Nous voulons quelque chose de différent. | Vi vill ha något annat. / Vi vill ha något annorlunda.
+Je n'ai pas le choix. | Jag har inget val.
+Ils veulent la même chose. | De vill ha samma sak. / De vill samma sak.
+Veux-tu un autre verre d'eau ? | Vill du ha ett glas vatten till?
+
+## Être capable
+= pouvoir au présent | kan
+essayer | försöka / prova
+réussir | lyckas
+porter | bära
+pousser | trycka / putta / knuffa
+tirer | dra
+ouvrir | öppna
+fermer | stänga
+réparer | laga / reparera
+possible | möjlig / möjligt
+force | kraft / styrka
+Peux-tu ouvrir la fenêtre ? | Kan du öppna fönstret?
+Je ne peux pas venir ce soir. | Jag kan inte komma i kväll. / Jag kan inte komma ikväll.
+Nous pouvons essayer encore. | Vi kan försöka igen. / Vi kan försöka en gång till.
+Il peut réparer mon vélo. | Han kan laga min cykel. / Han kan reparera min cykel.
+C'est encore possible. | Det är fortfarande möjligt. / Det är ännu möjligt.
+Pouvez-vous fermer la porte ? | Kan ni stänga dörren?
+
+## Les obligations
+= devoir au présent | måste
+règle | regel
+devoirs | läxa / läxor
+effort | ansträngning
+erreur | misstag / fel
+examen | prov / tentamen / examen
+étudier | studera / plugga
+attendre | vänta
+aider | hjälpa
+interdit | förbjuden / förbjudet
+nécessaire | nödvändig / nödvändigt
+Je dois partir maintenant. | Jag måste gå nu. / Jag måste åka nu. / Nu måste jag gå.
+Nous devons étudier ce soir. | Vi måste plugga i kväll. / Vi måste studera i kväll. / Vi måste plugga ikväll. / Vi måste studera ikväll.
+Il est interdit de fumer ici. | Det är förbjudet att röka här. / Rökning är förbjuden här.
+Tu dois faire un effort. | Du måste anstränga dig. / Du måste göra en ansträngning.
+Ce n'est pas nécessaire. | Det är inte nödvändigt. / Det behövs inte.
+Ils doivent attendre le bus. | De måste vänta på bussen.
+
+## Conversations
+= parler au présent | pratar / talar
+voix | röst
+bavarder | småprata / prata / snacka
+expliquer | förklara
+répéter | upprepa / repetera
+répondre | svara
+demander | fråga
+comprendre | förstå
+lentement | långsamt / sakta
+silence | tystnad
+blague | skämt / vits
+Parle plus lentement, s'il te plaît. | Prata långsammare, tack. / Tala långsammare, tack. / Kan du prata långsammare? / Prata lite långsammare, tack.
+Elle parle trois langues. | Hon talar tre språk. / Hon pratar tre språk.
+De quoi parlez-vous ? | Vad pratar ni om? / Vad talar ni om?
+Ils parlent au téléphone. | De pratar i telefon. / De talar i telefon.
+Peux-tu m'expliquer cette règle ? | Kan du förklara den här regeln för mig? / Kan du förklara regeln för mig?
+Il ne répond jamais à mes messages. | Han svarar aldrig på mina meddelanden.
+
+## Bien manger
+= manger au présent | äter
+repas | måltid
+poulet | kyckling
+pâtes | pasta
+légume | grönsak
+haricots | bönor
+ail | vitlök
+miel | honung
+glace | glass
+goût | smak
+recette | recept
+Nous mangeons souvent du poulet. | Vi äter ofta kyckling.
+Elle ne mange pas assez. | Hon äter inte tillräckligt. / Hon äter för lite. / Hon äter inte nog.
+Tu manges trop vite. | Du äter för fort. / Du äter för snabbt.
+Ils mangent une glace au chocolat. | De äter en chokladglass. / De äter chokladglass.
+C'est la recette de ma grand-mère. | Det är min mormors recept. / Det är min farmors recept.
+Mangez-vous des légumes ? | Äter ni grönsaker?
+
+## Allées et venues
+= venir au présent | kommer
+partir | åka / ge sig av / resa iväg
+arriver | anlända / komma fram
+entrer | gå in / komma in
+sortir | gå ut
+rester | stanna
+monter | gå upp
+descendre | gå ner / gå ned
+tomber | falla / ramla
+visite | besök
+sortie | utgång
+D'où venez-vous ? | Varifrån kommer ni? / Var kommer ni ifrån?
+Il vient de partir. | Han har precis gått. / Han gick just. / Han har just gått. / Han gick precis.
+Viens-tu souvent ici ? | Kommer du ofta hit? / Kommer du hit ofta?
+Je reste à la maison. | Jag stannar hemma.
+Où est la sortie ? | Var är utgången?
+Nos voisins viennent souper. | Våra grannar kommer på middag. / Våra grannar kommer och äter middag.
+
+## Réfléchir
+= penser au présent | tänker
+esprit | sinne / förstånd
+raison | anledning / skäl
+doute | tvivel
+décision | beslut
+exemple | exempel
+opinion | åsikt
+imaginer | föreställa sig / tänka sig
+décider | bestämma / besluta
+sûr | säker
+utile | användbar / nyttig
+À quoi penses-tu ? | Vad tänker du på?
+Nous pensons à toi. | Vi tänker på dig.
+Je ne suis pas sûr. | Jag är inte säker.
+C'est une décision difficile. | Det är ett svårt beslut.
+Donne-moi un exemple. | Ge mig ett exempel.
+Il pense que c'est facile. | Han tycker att det är lätt. / Han tror att det är lätt. / Han tycker att det är enkelt. / Han tror att det är enkelt.
+
+## Les relations
+= aimer au présent | älskar
+couple | par
+mari | make / man
+épouse | hustru / fru / maka
+cousin | kusin
+parents | föräldrar
+baiser | kyss
+dispute | gräl / bråk
+pardonner | förlåta
+détester | hata
+jaloux | svartsjuk
+Ils s'aiment beaucoup. | De älskar varandra mycket. / De älskar varandra väldigt mycket.
+Elle aime son mari. | Hon älskar sin man. / Hon älskar sin make.
+Mes parents habitent loin. | Mina föräldrar bor långt bort. / Mina föräldrar bor långt borta. / Mina föräldrar bor långt härifrån.
+Pourquoi es-tu jaloux ? | Varför är du svartsjuk? / Varför är du avundsjuk?
+Je te pardonne. | Jag förlåter dig.
+Nous aimons nos enfants. | Vi älskar våra barn.
+
+## Lire et s'informer
+= lire au présent | läser
+journal | tidning
+nouvelles | nyheter
+page | sida
+auteur | författare
+roman | roman
+titre | titel
+lettre | brev
+phrase | mening
+intéressant | intressant
+fin | slut
+Je lis le journal chaque matin. | Jag läser tidningen varje morgon.
+Que lisez-vous ? | Vad läser ni?
+Ce roman est très intéressant. | Den här romanen är mycket intressant. / Den här romanen är väldigt intressant. / Romanen är mycket intressant.
+Il lit une histoire à sa fille. | Han läser en saga för sin dotter. / Han läser en berättelse för sin dotter. / Han läser en historia för sin dotter.
+Je n'aime pas la fin du film. | Jag tycker inte om slutet på filmen. / Jag gillar inte slutet på filmen. / Jag gillar inte filmens slut. / Jag tycker inte om filmens slut.
+As-tu lu les nouvelles ? | Har du läst nyheterna?
+
+## Écrire et créer
+= écrire au présent | skriver
+artiste | konstnär / artist
+peinture | målning / tavla
+dessin | teckning
+dessiner | rita / teckna
+peindre | måla
+poème | dikt
+crayon | blyertspenna / penna
+cahier | anteckningsbok / skrivbok / häfte
+créer | skapa
+œuvre | konstverk
+Elle écrit un livre. | Hon skriver en bok.
+Nous écrivons à nos amis. | Vi skriver till våra vänner. / Vi skriver till våra kompisar.
+Comment écris-tu ce mot ? | Hur skriver du det här ordet? / Hur stavar du det här ordet? / Hur skriver man det här ordet?
+Mon fils dessine très bien. | Min son ritar mycket bra. / Min son tecknar mycket bra. / Min son ritar väldigt bra. / Min son ritar jättebra.
+Cette peinture est célèbre. | Den här målningen är berömd. / Den här målningen är känd. / Den här tavlan är berömd. / Den här tavlan är känd.
+J'ai besoin d'un crayon et de papier. | Jag behöver en penna och papper. / Jag behöver en blyertspenna och papper.
+
+## Les sciences
+= savoir au présent | vet
+science | vetenskap
+scientifique | forskare / vetenskapsman
+recherche | forskning
+découvrir | upptäcka
+expérience | experiment / försök
+planète | planet
+espace | rymd / rymden
+énergie | energi
+résultat | resultat
+preuve | bevis
+Je ne sais pas. | Jag vet inte. / Det vet jag inte.
+Savez-vous où il est ? | Vet ni var han är?
+Elle sait tout. | Hon vet allt.
+La Terre est une planète. | Jorden är en planet.
+Les scientifiques cherchent une réponse. | Forskarna söker ett svar. / Forskare söker ett svar. / Forskarna letar efter ett svar. / Forskare letar efter ett svar.
+Nous savons la vérité. | Vi vet sanningen. / Vi känner till sanningen.
+
+## La justice
+= dire au présent | säger
+loi | lag
+juge | domare
+avocat | advokat
+prison | fängelse
+crime | brott
+témoin | vittne
+mensonge | lögn
+coupable | skyldig
+innocent | oskyldig
+droit | rättighet / rätt
+Que dis-tu ? | Vad säger du?
+Ils disent la vérité. | De säger sanningen. / De talar sanning.
+Le témoin dit qu'il est innocent. | Vittnet säger att han är oskyldig.
+La loi est la même pour tous. | Lagen är lika för alla. / Lagen är samma för alla. / Lagen är densamma för alla.
+J'ai besoin d'un avocat. | Jag behöver en advokat.
+Tu as le droit de dire non. | Du har rätt att säga nej.
+
+## Autour du monde
+= connaître au présent | känner
+peuple | folk
+culture | kultur
+tradition | tradition
+capitale | huvudstad
+village | by
+désert | öken
+côte | kust
+nord | norr / nord
+sud | söder / syd
+célèbre | berömd / känd
+Connais-tu cette ville ? | Känner du till den här staden? / Känner du till staden?
+Nous ne connaissons personne ici. | Vi känner ingen här. / Vi känner inte någon här.
+Quelle est la capitale de ce pays ? | Vad är huvudstaden i det här landet? / Vilken är huvudstaden i det här landet? / Vad heter huvudstaden i det här landet?
+Il connaît bien la culture italienne. | Han känner till den italienska kulturen väl. / Han känner till italiensk kultur väl. / Han kan den italienska kulturen väl.
+Le village est au nord. | Byn ligger i norr. / Byn är i norr.
+C'est une vieille tradition. | Det är en gammal tradition.
+
+## Prendre son temps
+= prendre au présent | tar
+temps | tid
+moment | ögonblick / stund
+pause | paus / rast
+horloge | klocka / ur
+calendrier | kalender / almanacka
+début | början
+prêt | redo / klar / färdig
+lent | långsam
+presque | nästan
+parfois | ibland
+Prends ton temps. | Ta god tid på dig. / Ta den tid du behöver. / Ta det lugnt.
+Nous prenons une pause. | Vi tar en paus. / Vi tar paus. / Vi tar rast.
+Es-tu prêt ? | Är du redo? / Är du klar? / Är du färdig?
+Il prend toujours le même chemin. | Han tar alltid samma väg.
+Il est presque midi. | Klockan är nästan tolv. / Det är nästan mitt på dagen.
+Je n'ai pas le temps aujourd'hui. | Jag har inte tid i dag. / Jag har inte tid idag. / I dag har jag inte tid.
+
+## La mémoire
+= se souvenir au présent | minns / kommer ihåg
+passé | det förflutna / förflutna
+image | bild
+détail | detalj
+visage | ansikte
+date | datum
+liste | lista
+parfait | perfekt
+mauvais | dålig / dåligt
+clair | klar / tydlig
+exactement | exakt / precis
+Te souviens-tu de moi ? | Minns du mig? / Kommer du ihåg mig?
+Je ne me souviens pas de son nom. | Jag minns inte hans namn. / Jag minns inte hennes namn. / Jag kommer inte ihåg hans namn. / Jag kommer inte ihåg hennes namn.
+J'ai une bonne mémoire. | Jag har bra minne. / Jag har ett bra minne. / Jag har gott minne.
+Il se souvient de chaque détail. | Han minns varje detalj. / Han kommer ihåg varje detalj.
+Fais une liste. | Gör en lista. / Skriv en lista.
+C'est exactement ce que je veux. | Det är exakt vad jag vill ha. / Det är precis vad jag vill ha. / Det är precis det jag vill ha. / Det är exakt det jag vill ha.
+
+## Bien dormir
+= dormir au présent | sover
+sommeil | sömn
+cauchemar | mardröm
+sieste | tupplur
+réveil | väckarklocka
+se réveiller | vakna
+se reposer | vila / vila sig
+rêver | drömma
+drap | lakan
+profond | djup
+sombre | mörk
+Dors-tu bien ? | Sover du bra? / Sover du gott?
+Les enfants dorment encore. | Barnen sover fortfarande. / Barnen sover ännu.
+J'ai sommeil. | Jag är sömnig. / Jag är trött.
+Nous dormons dans la même chambre. | Vi sover i samma rum. / Vi sover i samma sovrum.
+Il fait sombre dehors. | Det är mörkt ute. / Det är mörkt utomhus.
+Elle dort peu en été. | Hon sover lite på sommaren. / Hon sover inte mycket på sommaren. / På sommaren sover hon lite. / Hon sover lite om sommaren.
+
+## Souvenirs de voyage
+= voyager au passé composé | reste / har rest
+touriste | turist
+carte postale | vykort
+paysage | landskap
+appareil photo | kamera
+guide touristique | guide / reseledare
+aventure | äventyr
+château | slott
+sable | sand
+visiter | besöka
+magnifique | storslagen / underbar / praktfull
+Nous avons voyagé tout l'été. | Vi reste hela sommaren. / Vi har rest hela sommaren.
+As-tu visité le château ? | Besökte du slottet? / Har du besökt slottet?
+Le paysage était magnifique. | Landskapet var storslaget. / Landskapet var underbart. / Landskapet var fantastiskt.
+J'ai envoyé une carte postale. | Jag skickade ett vykort. / Jag har skickat ett vykort.
+Ils ont voyagé en train. | De reste med tåg. / De åkte tåg. / De har rest med tåg.
+Il y avait beaucoup de touristes. | Det var många turister. / Det fanns många turister. / Där var många turister.
+
+## Un repas mémorable
+= manger au passé composé | åt / har ätit
+nappe | bordsduk / duk
+bouteille | flaska
+crevette | räka
+champignon | svamp
+fruit | frukt
+tarte | paj
+piquant | stark / kryddstark
+sucré | söt
+salé | salt
+cru | rå
+Qu'avez-vous mangé hier soir ? | Vad åt ni i går kväll? / Vad åt ni igår kväll? / Vad åt ni i går?
+Elle a tout mangé. | Hon åt allt. / Hon har ätit allt. / Hon åt upp allt. / Hon har ätit upp allt.
+La soupe était trop salée. | Soppan var för salt.
+Nous avons bu une bonne bouteille. | Vi drack en god flaska. / Vi drack en bra flaska. / Vi har druckit en god flaska.
+Je n'ai jamais mangé de poisson cru. | Jag har aldrig ätit rå fisk.
+Ce plat est trop piquant pour moi. | Den här rätten är för stark för mig.
+
+## La fin de semaine dernière
+= aller au passé composé | gick / har gått
+fin de semaine | helg / veckoslut
+cinéma | bio / biograf
+concert | konsert
+spectacle | föreställning / show
+pique-nique | picknick
+promenade | promenad
+campagne | landsbygd / landet
+ferme | bondgård / gård
+amusant | rolig / kul
+ennuyeux | tråkig
+Où es-tu allé samedi ? | Vart gick du i lördags? / Vart gick du på lördagen? / Var var du i lördags?
+Nous sommes allés au cinéma. | Vi gick på bio. / Vi har gått på bio. / Vi gick till biografen.
+Le concert était très long. | Konserten var mycket lång. / Konserten var väldigt lång.
+Elle est allée chez sa sœur. | Hon gick till sin syster. / Hon har gått till sin syster. / Hon gick hem till sin syster.
+On s'est bien amusés. | Vi hade roligt. / Vi hade mycket roligt. / Vi hade kul. / Vi hade jättekul.
+Ils sont allés à la campagne. | De åkte till landet. / De åkte ut på landet. / De åkte till landsbygden. / De har åkt till landet.
+
+## Faire des courses
+= acheter au passé composé | köpte / har köpt
+client | kund
+vendeur | försäljare / expedit
+caisse | kassa
+reçu | kvitto
+rabais | rabatt
+taille | storlek
+qualité | kvalitet
+panier | korg
+échanger | byta
+gratuit | gratis
+J'ai acheté un nouveau manteau. | Jag köpte en ny kappa. / Jag har köpt en ny kappa. / Jag köpte en ny rock. / Jag har köpt en ny rock.
+Qu'as-tu acheté ? | Vad köpte du? / Vad har du köpt?
+Avez-vous une plus petite taille ? | Har ni en mindre storlek?
+Nous avons payé en argent comptant. | Vi betalade kontant. / Vi har betalat kontant.
+Elle a perdu le reçu. | Hon tappade kvittot. / Hon har tappat kvittot. / Hon har tappat bort kvittot. / Hon tappade bort kvittot.
+C'était gratuit. | Det var gratis.
+
+## Ce que j'ai vu
+= voir au passé composé | såg / har sett
+voir | se
+montrer | visa
+chercher | leta efter / söka
+trouver | hitta / finna
+ombre | skugga
+lumière | ljus
+fantôme | spöke
+étrange | konstig / märklig
+quelqu'un | någon
+personne | person
+As-tu vu mes clés ? | Har du sett mina nycklar? / Såg du mina nycklar?
+Nous avons vu un ours dans la forêt. | Vi såg en björn i skogen. / Vi har sett en björn i skogen.
+Je n'ai rien vu. | Jag såg ingenting. / Jag har inte sett något. / Jag har inte sett någonting. / Jag såg inget. / Jag såg inte något.
+Il a trouvé un chat. | Han hittade en katt. / Han har hittat en katt.
+Quelqu'un est venu ce matin. | Någon kom i morse. / Det kom någon i morse. / Någon har kommit i morse.
+Montre-moi la photo. | Visa mig bilden. / Visa mig fotot. / Visa mig kortet.
+
+## Les études
+= apprendre au passé composé | lärde mig, lärde dig, lärde sig, lärde oss, lärde er, lärde sig
+université | universitet
+cours | kurs / lektion
+diplôme | examen / diplom
+note | betyg
+mathématiques | matematik / matte
+géographie | geografi
+enseigner | undervisa / lära ut
+compter | räkna
+dictionnaire | ordbok / lexikon
+grammaire | grammatik
+J'ai appris beaucoup de mots. | Jag lärde mig många ord. / Jag har lärt mig många ord.
+Où avez-vous appris l'anglais ? | Var lärde ni er engelska? / Var har ni lärt er engelska?
+Elle a eu une bonne note. | Hon fick ett bra betyg. / Hon har fått ett bra betyg.
+Il a étudié la musique. | Han studerade musik. / Han har studerat musik. / Han läste musik.
+Nous avons fini nos devoirs. | Vi har gjort klart läxorna. / Vi har gjort våra läxor. / Vi gjorde klart läxorna. / Vi är klara med läxorna. / Vi har gjort läxorna.
+La grammaire n'est pas facile. | Grammatiken är inte lätt. / Grammatik är inte lätt. / Grammatiken är inte enkel. / Grammatik är inte enkelt.
+
+## Petits malheurs
+= perdre au passé composé | förlorade / tappade / har förlorat / har tappat
+casser | ha sönder / krossa / bryta
+brûler | bränna / brinna
+pleurer | gråta
+crier | skrika / ropa
+oubli | glömska / förbiseende
+sang | blod
+blessure | sår
+vide | tom
+plein | full
+mouillé | våt / blöt
+Il a perdu son téléphone. | Han tappade sin telefon. / Han har tappat sin telefon. / Han har tappat bort sin telefon. / Han förlorade sin telefon.
+J'ai cassé un verre. | Jag hade sönder ett glas. / Jag har haft sönder ett glas. / Jag krossade ett glas. / Jag har krossat ett glas.
+Nous avons manqué le train. | Vi missade tåget. / Vi har missat tåget.
+Pourquoi pleures-tu ? | Varför gråter du?
+Le frigo est vide. | Kylskåpet är tomt.
+Ils ont perdu le match. | De förlorade matchen. / De har förlorat matchen.
+
+## Quand j'étais petit
+= être à l'imparfait | var
+adolescent | tonåring
+naissance | födelse
+grandir | växa upp
+poupée | docka
+conte | saga
+roi | kung
+reine | drottning
+sage | snäll / lydig
+paresseux | lat
+bruyant | bullrig / högljudd
+J'étais un enfant timide. | Jag var ett blygt barn.
+Où étiez-vous hier ? | Var var ni i går? / Var var ni igår?
+Notre école était très petite. | Vår skola var mycket liten. / Vår skola var väldigt liten.
+Ils étaient toujours ensemble. | De var alltid tillsammans.
+Il était une fois un roi. | Det var en gång en kung.
+Tu étais plus calme avant. | Du var lugnare förr. / Du var lugnare tidigare. / Förr var du lugnare. / Du var lugnare förut.
+
+## Comme avant
+= avoir à l'imparfait | hade
+habitude | vana
+époque | tid / epok
+guerre | krig
+paix | fred
+usine | fabrik
+radio | radio
+moderne | modern
+ancien | forntida / gammal
+pauvre | fattig
+riche | rik
+Nous avions un petit jardin. | Vi hade en liten trädgård.
+Il avait les cheveux longs. | Han hade långt hår.
+J'avais peur du noir. | Jag var rädd för mörkret. / Jag var mörkrädd.
+Mes grands-parents avaient une ferme. | Mina farföräldrar hade en bondgård. / Mina morföräldrar hade en bondgård. / Mina farföräldrar hade en gård. / Mina morföräldrar hade en gård.
+La vie était plus simple. | Livet var enklare.
+Tu avais raison. | Du hade rätt.
+
+## Jeux d'enfants
+= jouer à l'imparfait | lekte / spelade
+jeu | spel / lek
+corde | rep
+sauter | hoppa
+cacher | gömma
+attraper | fånga
+lancer | kasta
+gagnant | vinnare
+tour | tur
+dehors | ute / utanför / utomhus
+dedans | inne / inomhus
+Nous jouions dehors tous les jours. | Vi lekte ute varje dag. / Vi lekte utomhus varje dag.
+C'est ton tour. | Det är din tur.
+Il jouait avec ses cousins. | Han lekte med sina kusiner.
+Lance-moi le ballon. | Kasta bollen till mig. / Kasta mig bollen.
+Les chats dormaient dedans. | Katterna sov inne. / Katterna sov inomhus.
+Qui est le gagnant ? | Vem är vinnaren?
+
+## Prochain voyage
+= voyager au futur | ska resa / kommer att resa
+réserver | boka
+itinéraire | resplan / resrutt
+sac à dos | ryggsäck
+tente | tält
+camping | campingplats / camping
+randonnée | vandring
+vague | våg
+visa | visum
+étape | etapp / steg
+retour | återresa / återkomst
+Un jour, je voyagerai en Italie. | En dag ska jag resa till Italien. / En dag kommer jag att resa till Italien. / Någon dag ska jag resa till Italien.
+Nous dormirons sous la tente. | Vi ska sova i tältet. / Vi kommer att sova i tältet. / Vi ska sova i tält. / Vi ska tälta.
+Quand partiras-tu ? | När åker du? / När ska du åka? / När kommer du att åka?
+Ils voyageront pendant six mois. | De ska resa i sex månader. / De kommer att resa i sex månader.
+Il faut réserver l'hôtel. | Vi måste boka hotellet. / Man måste boka hotellet. / Vi måste boka hotell.
+Mon sac à dos est trop lourd. | Min ryggsäck är för tung.
+
+## La carrière
+= travailler au futur | ska arbeta / kommer att arbeta / ska jobba / kommer att jobba
+entreprise | företag
+employé | anställd
+salaire | lön
+contrat | kontrakt / avtal
+entrevue | intervju / anställningsintervju
+succès | framgång
+ingénieur | ingenjör
+infirmière | sjuksköterska
+retraite | pension
+chômage | arbetslöshet
+Elle travaillera à l'hôpital. | Hon ska arbeta på sjukhuset. / Hon kommer att arbeta på sjukhuset. / Hon ska jobba på sjukhuset. / Hon kommer att jobba på sjukhuset.
+J'ai une entrevue lundi. | Jag har en intervju på måndag. / På måndag har jag en intervju.
+Nous travaillerons ensemble. | Vi ska arbeta tillsammans. / Vi kommer att arbeta tillsammans. / Vi ska jobba tillsammans. / Vi kommer att jobba tillsammans.
+Le salaire est trop bas. | Lönen är för låg.
+Il veut devenir ingénieur. | Han vill bli ingenjör.
+Cette entreprise a cent employés. | Det här företaget har hundra anställda. / Företaget har hundra anställda.
+
+## Prévisions
+= être au futur | kommer att vara / ska vara
+orage | åska / åskväder / oväder
+éclair | blixt
+brouillard | dimma
+température | temperatur
+degré | grad
+automne | höst
+saison | årstid
+humide | fuktig
+sec | torr
+arc-en-ciel | regnbåge
+Il fera beau demain. | Det blir fint väder i morgon. / Det blir fint väder imorgon. / I morgon blir det fint väder. / Det kommer att bli fint väder i morgon.
+Je serai là à huit heures. | Jag är där klockan åtta. / Jag kommer att vara där klockan åtta. / Jag ska vara där klockan åtta.
+L'hiver sera long. | Vintern blir lång. / Vintern kommer att bli lång. / Vintern kommer att vara lång.
+Nous serons en vacances en juillet. | Vi har semester i juli. / Vi kommer att ha semester i juli. / I juli har vi semester. / Vi kommer att vara på semester i juli.
+Il y aura un orage ce soir. | Det blir åska i kväll. / Det blir åska ikväll. / Det blir åskväder i kväll. / Det kommer att åska i kväll. / Det blir oväder i kväll.
+L'automne est ma saison préférée. | Hösten är min favoritårstid. / Höst är min favoritårstid.
+
+## La technologie
+= avoir au futur | kommer att ha / ska ha
+machine | maskin
+robot | robot
+clavier | tangentbord
+fichier | fil
+logiciel | program / programvara
+imprimer | skriva ut
+télécharger | ladda ner / ladda ned
+allumer | sätta på / slå på
+éteindre | stänga av / slå av
+invention | uppfinning
+Bientôt, nous aurons un robot. | Snart kommer vi att ha en robot. / Snart har vi en robot. / Vi kommer snart att ha en robot.
+Éteins ton téléphone. | Stäng av din telefon. / Stäng av telefonen. / Stäng av mobilen.
+Je n'arrive pas à ouvrir le fichier. | Jag kan inte öppna filen. / Jag lyckas inte öppna filen. / Jag får inte upp filen.
+Il aura un nouvel ordinateur. | Han kommer att ha en ny dator. / Han kommer att få en ny dator. / Han ska få en ny dator.
+Peux-tu imprimer cette page ? | Kan du skriva ut den här sidan?
+La machine fait un bruit étrange. | Maskinen låter konstigt. / Maskinen har ett konstigt ljud. / Maskinen gör ett konstigt ljud. / Maskinen låter märkligt.
+
+## Les rendez-vous
+= venir au futur | kommer / ska komma / kommer att komma
+rendez-vous | möte / avtalad tid / tid
+invitation | inbjudan
+accepter | acceptera / tacka ja
+refuser | vägra / tacka nej
+annuler | ställa in / avboka
+confirmer | bekräfta
+promettre | lova
+excuse | ursäkt
+libre | ledig
+ponctuel | punktlig
+Viendras-tu à la fête ? | Kommer du till festen? / Kommer du på festen? / Ska du komma till festen?
+Je viendrai avec plaisir. | Jag kommer gärna. / Jag kommer med glädje.
+Nous devons annuler le rendez-vous. | Vi måste ställa in mötet. / Vi måste avboka mötet. / Vi måste avboka tiden.
+Es-tu libre vendredi soir ? | Är du ledig på fredag kväll? / Är du ledig fredag kväll?
+Ils viendront plus tard. | De kommer senare. / De ska komma senare.
+Je te le promets. | Jag lovar dig. / Jag lovar. / Det lovar jag dig. / Jag lovar dig det.
+
+## Les bonnes résolutions
+= faire au futur | ska göra / kommer att göra
+arrêter | sluta / stanna
+améliorer | förbättra
+fumer | röka
+maigrir | gå ner i vikt / banta
+économiser | spara
+exercice | motion / övning
+objectif | mål
+sain | hälsosam / frisk / nyttig
+poids | vikt
+progrès | framsteg
+Cette année, je ferai du sport. | I år ska jag träna. / I år ska jag sporta. / I år ska jag idrotta. / I år kommer jag att träna.
+Il a arrêté de fumer. | Han har slutat röka. / Han slutade röka. / Han har slutat att röka.
+Nous ferons mieux la prochaine fois. | Vi ska göra det bättre nästa gång. / Nästa gång ska vi göra det bättre. / Vi gör det bättre nästa gång. / Nästa gång gör vi det bättre.
+Tu as fait beaucoup de progrès. | Du har gjort stora framsteg. / Du har gjort många framsteg.
+Que feras-tu après l'école ? | Vad ska du göra efter skolan? / Vad gör du efter skolan?
+Je veux économiser de l'argent. | Jag vill spara pengar. / Jag vill spara lite pengar.
+
+## Trouver un logement
+= vouloir au conditionnel | skulle vilja
+appartement | lägenhet
+loyer | hyra
+propriétaire | ägare / hyresvärd
+déménager | flytta
+meuble | möbel
+mur | vägg / mur
+toit | tak
+escalier | trappa
+salon | vardagsrum
+confortable | bekväm
+Je voudrais un appartement plus grand. | Jag skulle vilja ha en större lägenhet.
+Combien coûte le loyer ? | Vad kostar hyran? / Hur mycket är hyran? / Hur hög är hyran? / Hur mycket kostar hyran?
+Nous voudrions déménager bientôt. | Vi skulle vilja flytta snart.
+Ce fauteuil est très confortable. | Den här fåtöljen är mycket bekväm. / Den här fåtöljen är väldigt bekväm.
+Voudriez-vous visiter la maison ? | Skulle ni vilja se huset? / Skulle ni vilja besöka huset? / Skulle ni vilja titta på huset?
+Le salon donne sur le jardin. | Vardagsrummet vetter mot trädgården. / Vardagsrummet har utsikt över trädgården.
+
+## Donner des conseils
+= devoir au conditionnel | borde
+conseil | råd
+solution | lösning
+avantage | fördel
+risque | risk
+éviter | undvika
+proposer | föreslå
+prudent | försiktig
+honnête | ärlig
+inutile | onödig / värdelös
+plutôt | snarare / hellre
+Tu devrais dormir plus. | Du borde sova mer.
+Nous devrions partir tôt. | Vi borde åka tidigt. / Vi borde gå tidigt. / Vi borde ge oss av tidigt.
+Il devrait voir un médecin. | Han borde gå till läkaren. / Han borde gå till en läkare. / Han borde träffa en läkare. / Han borde gå till doktorn.
+C'est un bon conseil. | Det är ett bra råd. / Det är ett gott råd.
+Ne prends pas de risques. | Ta inga risker. / Ta inte några risker.
+Il y a toujours une solution. | Det finns alltid en lösning.
+
+## L'argent
+= pouvoir au conditionnel | skulle kunna
+dette | skuld
+prêt bancaire | lån / banklån
+impôt | skatt
+pièce de monnaie | mynt
+prêter | låna ut / låna
+rendre | lämna tillbaka / ge tillbaka
+dépenser | spendera
+gaspiller | slösa / slösa bort
+budget | budget
+valeur | värde
+Pourrais-tu me prêter dix dollars ? | Skulle du kunna låna mig tio dollar? / Kan du låna mig tio dollar? / Skulle du kunna låna ut tio dollar till mig?
+Nous dépensons trop. | Vi spenderar för mycket. / Vi gör av med för mycket pengar. / Vi spenderar för mycket pengar.
+Je te rendrai l'argent demain. | Jag ger dig pengarna tillbaka i morgon. / Jag ger tillbaka pengarna i morgon. / Jag lämnar tillbaka pengarna i morgon. / Du får tillbaka pengarna i morgon.
+On pourrait acheter une voiture. | Vi skulle kunna köpa en bil. / Man skulle kunna köpa en bil.
+Les impôts sont élevés. | Skatterna är höga. / Skatten är hög.
+Ne gaspille pas ton argent. | Slösa inte bort dina pengar. / Slösa inte dina pengar. / Slösa inte med dina pengar.
+
+## Si seulement
+= être au conditionnel | skulle vara
+souhait | önskan
+liberté | frihet
+bonheur | lycka
+courage | mod
+destin | öde
+magie | magi / trolleri
+impossible | omöjlig / omöjligt
+réel | verklig
+si | om
+sans | utan
+Ce serait parfait. | Det skulle vara perfekt. / Det vore perfekt.
+Sans toi, je serais perdu. | Utan dig skulle jag vara förlorad. / Utan dig skulle jag vara vilse. / Utan dig vore jag förlorad. / Jag skulle vara förlorad utan dig.
+Si j'étais riche, je voyagerais. | Om jag var rik skulle jag resa. / Om jag vore rik skulle jag resa.
+Rien n'est impossible. | Ingenting är omöjligt. / Inget är omöjligt.
+Fais un souhait. | Önska dig något. / Önska något.
+Nous serions plus heureux ici. | Vi skulle vara lyckligare här. / Vi vore lyckligare här.
+
+## Protéger la planète
+= faire au conditionnel | skulle göra
+environnement | miljö
+pollution | förorening / föroreningar
+climat | klimat
+déchets | avfall
+recycler | återvinna
+protéger | skydda
+air | luft
+plante | växt
+sauvage | vild
+survivre | överleva
+Que ferais-tu à ma place ? | Vad skulle du göra i mitt ställe? / Vad skulle du göra om du var jag? / Vad skulle du göra i min situation?
+Il faut protéger la nature. | Vi måste skydda naturen. / Man måste skydda naturen.
+Nous recyclons le papier et le verre. | Vi återvinner papper och glas.
+L'air est plus pur en montagne. | Luften är renare i bergen. / Luften är renare på berget. / I bergen är luften renare.
+Je ferais tout pour elle. | Jag skulle göra allt för henne. / Jag skulle göra vad som helst för henne.
+Les plantes ont besoin de lumière. | Växter behöver ljus. / Växterna behöver ljus.
+
+## Le bricolage
+= mettre au présent | lägger
+outil | verktyg
+marteau | hammare
+clou | spik
+vis | skruv
+échelle | stege
+colle | lim
+bois | trä
+métal | metall
+trou | hål
+mesurer | mäta
+Je mets le marteau sur la table. | Jag lägger hammaren på bordet.
+Il nous faut une échelle plus longue. | Vi behöver en längre stege.
+Où mets-tu les vis ? | Var lägger du skruvarna?
+Cette table est en bois. | Det här bordet är av trä. / Bordet är av trä. / Det här bordet är gjort av trä. / Bordet är gjort av trä.
+Mesure le mur avant de couper. | Mät väggen innan du skär. / Mät väggen innan du sågar.
+J'ai fait un trou dans le mur. | Jag har gjort ett hål i väggen. / Jag gjorde ett hål i väggen.
+
+## Les animaux sauvages
+= voir au présent | ser
+loup | varg
+renard | räv
+lion | lejon
+éléphant | elefant
+singe | apa
+serpent | orm
+tortue | sköldpadda
+abeille | bi
+papillon | fjäril
+araignée | spindel
+Vois-tu le renard derrière l'arbre ? | Ser du räven bakom trädet?
+Les lions dorment presque toute la journée. | Lejon sover nästan hela dagen. / Lejonen sover nästan hela dagen.
+Ma sœur a peur des araignées. | Min syster är rädd för spindlar.
+Un éléphant n'oublie jamais. | En elefant glömmer aldrig.
+Nous voyons des singes dans les arbres. | Vi ser apor i träden.
+Les abeilles font du miel. | Bin gör honung. / Bina gör honung.
+
+## Les cinq sens
+= entendre au présent | hör
+odeur | doft / lukt
+son | ljud
+toucher | röra / vidröra
+sentir une odeur | lukta
+goûter | smaka
+doux | mjuk / len
+dur | hård
+amer | bitter / besk
+lisse | slät
+aveugle | blind
+J'entends un bruit étrange. | Jag hör ett konstigt ljud. / Jag hör ett underligt ljud. / Jag hör ett märkligt ljud.
+Ces fleurs sentent très bon. | De här blommorna luktar mycket gott. / De här blommorna luktar väldigt gott. / De här blommorna doftar mycket gott. / De här blommorna doftar väldigt gott. / Blommorna luktar mycket gott. / Blommorna luktar väldigt gott. / Blommorna doftar mycket gott. / Blommorna doftar väldigt gott. / Dessa blommor luktar mycket gott. / Dessa blommor luktar väldigt gott. / Dessa blommor doftar mycket gott. / Dessa blommor doftar väldigt gott.
+Ne touche pas, c'est chaud ! | Rör inte, det är varmt! / Rör inte, det är hett! / Rör den inte, den är varm! / Rör den inte, den är het!
+Entends-tu la musique ? | Hör du musiken?
+Ce café est trop amer. | Det här kaffet är för bittert. / Det här kaffet är för beskt. / Kaffet är för bittert. / Kaffet är för beskt.
+Cette couverture est très douce. | Den här filten är mycket mjuk. / Den här filten är väldigt mjuk. / Filten är mycket mjuk. / Filten är väldigt mjuk.
+
+## Le jardinage
+= donner au présent | ger
+graine | frö
+herbe | gräs
+feuille | löv / blad
+racine | rot
+pelle | spade / skyffel
+arroser | vattna
+planter | plantera
+creuser | gräva
+mûr | mogen
+récolte | skörd
+Je donne de l'eau aux plantes. | Jag ger växterna vatten. / Jag ger vatten till växterna.
+N'oublie pas d'arroser les fleurs. | Glöm inte att vattna blommorna. / Glöm inte vattna blommorna.
+Les tomates sont enfin mûres. | Tomaterna är äntligen mogna.
+Nous avons planté un arbre hier. | Vi planterade ett träd i går. / I går planterade vi ett träd.
+Cet arbre donne beaucoup de fruits. | Det här trädet ger mycket frukt. / Trädet ger mycket frukt.
+Les feuilles tombent en automne. | Löven faller på hösten. / På hösten faller löven.
+
+## Sur la route
+= conduire au présent | kör
+conducteur | förare
+passager | passagerare
+métro | tunnelbana
+trottoir | trottoar
+feu de circulation | trafikljus
+embouteillage | trafikstockning / kö
+essence | bensin
+permis de conduire | körkort
+vitesse | hastighet / fart
+roue | hjul
+Elle conduit trop vite. | Hon kör för fort. / Hon kör för snabbt.
+Nous sommes pris dans un embouteillage. | Vi sitter fast i en trafikstockning. / Vi sitter fast i en kö. / Vi sitter fast i en bilkö. / Vi har fastnat i en trafikstockning. / Vi har fastnat i en kö. / Vi har fastnat i en bilkö.
+Le feu est rouge, arrête-toi. | Det är rött ljus, stanna. / Det är rött, stanna. / Ljuset är rött, stanna.
+Conduis-tu pour aller au travail ? | Kör du till jobbet? / Kör du till arbetet? / Kör du bil till jobbet? / Kör du bil till arbetet?
+Il n'y a plus d'essence. | Det finns ingen bensin kvar. / Bensinen är slut.
+J'ai perdu mon permis de conduire. | Jag har tappat mitt körkort. / Jag har förlorat mitt körkort. / Jag tappade mitt körkort.
+
+## Le caractère
+= devenir au présent | blir
+généreux | generös / givmild
+égoïste | egoistisk / självisk
+têtu | envis
+bavard | pratsam / pratig
+sérieux | allvarlig / seriös
+modeste | blygsam / anspråkslös
+poli | artig
+impoli | oartig / ohövlig
+sensible | känslig
+optimiste | optimistisk
+Tu deviens aussi têtu que ton père. | Du blir lika envis som din pappa. / Du blir lika envis som din far.
+Mon oncle est très généreux. | Min farbror är mycket generös. / Min farbror är mycket givmild. / Min farbror är väldigt generös. / Min farbror är väldigt givmild. / Min morbror är mycket generös. / Min morbror är mycket givmild. / Min morbror är väldigt generös. / Min morbror är väldigt givmild.
+Ne sois pas si égoïste. | Var inte så egoistisk. / Var inte så självisk.
+Elle est toujours polie. | Hon är alltid artig.
+Avec l'âge, on devient plus sage. | Med åldern blir man klokare. / Med åldern blir man visare. / Man blir klokare med åldern. / Man blir visare med åldern.
+Mon voisin est bavard mais gentil. | Min granne är pratsam men snäll. / Min granne är pratig men snäll.
+
+## La mode
+= porter un vêtement au présent | har på mig, har på dig, har på sig, har på oss, har på er, har på sig
+ceinture | bälte / skärp
+cravate | slips
+botte | stövel
+pyjama | pyjamas
+poche | ficka
+bouton | knapp
+laine | ull
+coton | bomull
+étroit | trång / tight / smal
+large | vid / bred
+Il porte une cravate tous les jours. | Han har slips varje dag. / Han har på sig slips varje dag. / Han bär slips varje dag.
+Ce pantalon est trop étroit. | De här byxorna är för trånga. / De här byxorna är för tighta. / Byxorna är för trånga. / Byxorna är för tighta.
+Qu'est-ce que tu portes ce soir ? | Vad har du på dig i kväll? / Vad ska du ha på dig i kväll?
+Mes clés sont dans ma poche. | Mina nycklar är i fickan. / Mina nycklar är i min ficka. / Mina nycklar ligger i fickan. / Mina nycklar ligger i min ficka.
+J'achète des chaussettes en laine. | Jag köper ullstrumpor. / Jag köper yllestrumpor. / Jag köper strumpor av ull.
+Nous portons des bottes en hiver. | Vi har stövlar på vintern. / Vi bär stövlar på vintern. / Vi har på oss stövlar på vintern. / På vintern har vi stövlar. / På vintern bär vi stövlar.
+
+## La salle de bain
+= se laver au présent | tvättar mig, tvättar dig, tvättar sig, tvättar oss, tvättar er, tvättar sig
+brosse à dents | tandborste
+dentifrice | tandkräm
+peigne | kam
+shampoing | schampo
+rasoir | rakhyvel / rakapparat
+robinet | kran
+baignoire | badkar
+toilettes | toalett
+parfum | parfym
+se brosser les dents | borsta tänderna
+Je me brosse les dents deux fois par jour. | Jag borstar tänderna två gånger om dagen. / Jag borstar tänderna två gånger per dag.
+Le robinet est encore ouvert. | Kranen är fortfarande öppen. / Kranen är fortfarande på.
+Lave-toi les mains avant de manger. | Tvätta händerna innan du äter. / Tvätta händerna före maten.
+Il n'y a plus de shampoing. | Det finns inget schampo kvar. / Schampot är slut.
+Excusez-moi, où sont les toilettes ? | Ursäkta, var är toaletten? / Ursäkta, var ligger toaletten? / Ursäkta, var finns toaletten? / Ursäkta mig, var är toaletten? / Ursäkta mig, var ligger toaletten? / Ursäkta mig, var finns toaletten?
+Elle se lave les cheveux le matin. | Hon tvättar håret på morgonen. / Hon tvättar håret på morgnarna.
+
+## La politique
+= choisir au présent | väljer
+président | president
+gouvernement | regering
+élection | val
+voter | rösta
+citoyen | medborgare
+manifestation | demonstration
+grève | strejk
+ministre | minister
+débat | debatt
+parti politique | politiskt parti / parti
+Nous votons dimanche prochain. | Vi röstar nästa söndag. / Vi röstar på söndag.
+Les citoyens choisissent leur président. | Medborgarna väljer sin president.
+Le gouvernement a changé. | Regeringen har förändrats. / Regeringen har ändrats. / Regeringen har bytts ut.
+Les employés sont en grève. | De anställda strejkar. / De anställda är i strejk.
+Qui va gagner l'élection ? | Vem kommer att vinna valet? / Vem ska vinna valet? / Vem vinner valet?
+Le débat commence à vingt heures. | Debatten börjar klockan tjugo. / Debatten börjar klockan åtta på kvällen. / Debatten börjar klockan åtta.
+
+## Le corps en détail
+= se sentir au présent | mår
+épaule | axel / skuldra
+genou | knä
+doigt | finger
+dos | rygg
+cou | hals / nacke
+ventre | mage
+peau | hud
+os | ben
+muscle | muskel
+cerveau | hjärna
+Je me sens beaucoup mieux. | Jag mår mycket bättre. / Jag känner mig mycket bättre.
+Il s'est cassé le doigt. | Han har brutit fingret. / Han har brutit sitt finger. / Han bröt fingret. / Han bröt sitt finger.
+J'ai mal à l'épaule droite. | Jag har ont i höger axel. / Jag har ont i högra axeln.
+Comment te sens-tu aujourd'hui ? | Hur mår du i dag? / Hur känner du dig i dag?
+Le cerveau n'est pas un muscle. | Hjärnan är inte en muskel. / Hjärnan är ingen muskel.
+Mon genou me fait mal quand je cours. | Jag får ont i knät när jag springer. / Jag får ont i knäet när jag springer. / Jag har ont i knät när jag springer. / Jag har ont i knäet när jag springer. / Mitt knä gör ont när jag springer.
+
+## Rois et chevaliers
+= vivre à l'imparfait | levde / bodde
+chevalier | riddare
+épée | svärd
+soldat | soldat
+bataille | slag / strid
+empire | imperium / rike
+trésor | skatt
+statue | staty
+ruine | ruin
+couronne | krona
+pierre | sten
+Le roi vivait dans ce château. | Kungen bodde i det här slottet. / Kungen bodde i slottet. / Kungen bodde på det här slottet. / Kungen bodde på slottet. / Kungen levde i det här slottet. / Kungen levde i slottet. / Kungen levde på det här slottet. / Kungen levde på slottet.
+Les chevaliers portaient une épée. | Riddarna bar svärd. / Riddarna bar ett svärd. / Riddarna hade svärd. / Riddarna hade ett svärd.
+Nous avons visité des ruines anciennes. | Vi besökte gamla ruiner. / Vi har besökt gamla ruiner.
+Cette statue a mille ans. | Den här statyn är tusen år gammal. / Statyn är tusen år gammal.
+Personne n'a trouvé le trésor. | Ingen har hittat skatten. / Ingen hittade skatten.
+Ces soldats vivaient loin de leur famille. | De här soldaterna levde långt från sin familj. / De här soldaterna levde långt från sina familjer. / De här soldaterna bodde långt från sin familj. / De här soldaterna bodde långt från sina familjer. / Soldaterna levde långt från sin familj. / Soldaterna levde långt från sina familjer. / Soldaterna bodde långt från sin familj. / Soldaterna bodde långt från sina familjer.
+
+## Contes et légendes
+= croire à l'imparfait | trodde
+dragon | drake
+sorcière | häxa
+prince | prins
+princesse | prinsessa
+géant | jätte
+fée | fe / älva
+monstre | monster
+légende | legend / sägen
+héros | hjälte
+courageux | modig
+Enfant, je croyais aux fées. | Som barn trodde jag på feer. / Som barn trodde jag på älvor. / När jag var barn trodde jag på feer. / När jag var barn trodde jag på älvor. / När jag var liten trodde jag på feer. / När jag var liten trodde jag på älvor.
+Il était une fois une princesse. | Det var en gång en prinsessa.
+Le dragon garde le trésor. | Draken vaktar skatten.
+La sorcière habite dans la forêt. | Häxan bor i skogen.
+Nous croyions à cette légende. | Vi trodde på den här legenden. / Vi trodde på legenden. / Vi trodde på den här sägnen.
+Le héros n'avait peur de rien. | Hjälten var inte rädd för någonting. / Hjälten var inte rädd för något.
+
+## Une journée ratée
+= oublier au plus-que-parfait | hade glömt
+panne | motorstopp / haveri
+pneu | däck
+coincé | fast / fastklämd
+en retard | sen / försenad
+glisser | halka / glida
+renverser | välta / spilla
+déchirer | riva sönder / riva
+tache | fläck
+malheureusement | tyvärr
+soudain | plötsligt
+J'avais oublié mon parapluie. | Jag hade glömt mitt paraply. / Jag hade glömt paraplyet.
+La voiture est tombée en panne. | Bilen har gått sönder. / Bilen gick sönder. / Bilen har fått motorstopp. / Bilen fick motorstopp.
+J'ai renversé du café sur ma chemise. | Jag har spillt kaffe på skjortan. / Jag har spillt kaffe på min skjorta. / Jag spillde kaffe på skjortan. / Jag spillde kaffe på min skjorta.
+Malheureusement, le train était déjà parti. | Tyvärr hade tåget redan gått. / Tyvärr hade tåget redan åkt. / Tyvärr hade tåget redan avgått.
+Elle avait oublié son mot de passe. | Hon hade glömt sitt lösenord.
+Soudain, il a commencé à pleuvoir. | Plötsligt började det regna. / Plötsligt började det att regna.
+
+## L'enquête
+= partir au plus-que-parfait | hade åkt / hade gått
+enquête | utredning
+détective | detektiv
+indice | ledtråd
+suspect | misstänkt
+empreinte | avtryck / fingeravtryck
+mystère | mysterium / gåta
+disparaître | försvinna
+suivre | följa / följa efter
+avouer | erkänna
+victime | offer
+Le voleur était déjà parti. | Tjuven hade redan gått. / Tjuven hade redan åkt. / Tjuven hade redan stuckit.
+Le détective cherche des indices. | Detektiven letar efter ledtrådar. / Detektiven söker ledtrådar. / Detektiven söker efter ledtrådar.
+Le suspect n'a rien dit. | Den misstänkte sa ingenting. / Den misstänkte sa inget. / Den misstänkte har inte sagt någonting. / Den misstänkte har inte sagt något. / Den misstänkta sa ingenting. / Den misstänkta sa inget. / Den misstänkta har inte sagt någonting. / Den misstänkta har inte sagt något.
+Quelqu'un nous suit. | Någon följer efter oss. / Någon förföljer oss.
+À minuit, tous les invités étaient partis. | Vid midnatt hade alla gäster gått. / Vid midnatt hade alla gäster åkt. / Vid midnatt hade alla gästerna gått. / Vid midnatt hade alla gästerna åkt.
+Ce mystère reste sans solution. | Det här mysteriet förblir olöst. / Mysteriet förblir olöst. / Det här mysteriet är fortfarande olöst. / Mysteriet är fortfarande olöst.
+
+## L'opération
+= dire au plus-que-parfait | hade sagt
+chirurgien | kirurg
+opération | operation
+ambulance | ambulans
+ordonnance | recept
+piqûre | spruta / injektion
+pansement | plåster / förband
+grippe | influensa
+guérir | bli frisk / läka
+respirer | andas
+béquille | krycka
+Le médecin avait dit de rester au lit. | Läkaren hade sagt att jag skulle stanna i sängen. / Läkaren hade sagt att jag skulle ligga kvar i sängen. / Doktorn hade sagt att jag skulle stanna i sängen. / Doktorn hade sagt att jag skulle ligga kvar i sängen.
+L'opération a duré trois heures. | Operationen tog tre timmar. / Operationen varade i tre timmar. / Operationen har tagit tre timmar.
+L'ambulance arrive dans cinq minutes. | Ambulansen kommer om fem minuter.
+Respirez lentement par le nez. | Andas långsamt genom näsan. / Andas sakta genom näsan.
+J'ai besoin d'une ordonnance. | Jag behöver ett recept.
+Il a la grippe depuis lundi. | Han har haft influensa sedan i måndags. / Han har haft influensa sedan måndag. / Han har influensa sedan i måndags. / Han har influensa sedan måndag.
+
+## Les liens familiaux
+= voir au plus-que-parfait | hade sett
+neveu | brorson / systerson
+beau-père | svärfar / styvfar
+belle-mère | svärmor / styvmor
+jumeau | tvilling
+ancêtre | förfader
+nièce | brorsdotter / systerdotter
+héritage | arv
+veuf | änkling
+adopter | adoptera
+ressembler | likna / vara lik
+Je n'avais jamais vu mon neveu. | Jag hade aldrig sett min brorson. / Jag hade aldrig sett min systerson.
+Ma nièce ressemble à sa grand-mère. | Min brorsdotter liknar sin farmor. / Min brorsdotter liknar sin mormor. / Min brorsdotter är lik sin farmor. / Min brorsdotter är lik sin mormor. / Min systerdotter liknar sin farmor. / Min systerdotter liknar sin mormor. / Min systerdotter är lik sin farmor. / Min systerdotter är lik sin mormor.
+Les jumeaux ont la même voix. | Tvillingarna har samma röst.
+Ils ont adopté un petit garçon. | De har adopterat en liten pojke. / De adopterade en liten pojke.
+Mon beau-père cuisine très bien. | Min svärfar lagar mycket god mat. / Min svärfar lagar väldigt god mat. / Min styvfar lagar mycket god mat. / Min styvfar lagar väldigt god mat.
+Nous avions déjà vu cette photo. | Vi hade redan sett den här bilden. / Vi hade redan sett det här fotot. / Vi hade redan sett bilden.
+
+## Les regrets
+= faire au conditionnel passé | skulle ha gjort / hade gjort
+regretter | ångra / ångra sig
+échec | misslyckande
+échouer | misslyckas
+honte | skam
+déçu | besviken
+conséquence | konsekvens / följd
+occasion | tillfälle / chans
+promesse | löfte
+corriger | rätta / korrigera
+abandonner | ge upp / överge
+À ta place, j'aurais fait la même chose. | I ditt ställe skulle jag ha gjort samma sak. / I ditt ställe skulle jag ha gjort detsamma. / I ditt ställe hade jag gjort samma sak. / I ditt ställe hade jag gjort detsamma.
+Je regrette ma décision. | Jag ångrar mitt beslut.
+N'abandonne pas maintenant ! | Ge inte upp nu!
+Elle est déçue du résultat. | Hon är besviken på resultatet. / Hon är besviken över resultatet.
+Qu'auriez-vous fait à notre place ? | Vad skulle ni ha gjort i vårt ställe? / Vad hade ni gjort i vårt ställe?
+Tu as tenu ta promesse. | Du har hållit ditt löfte. / Du höll ditt löfte.
+
+## Sur scène
+= chanter au conditionnel passé | skulle ha sjungit / hade sjungit
+scène | scen
+public | publik
+rôle | roll
+applaudir | applådera / klappa
+danseur | dansare
+orchestre | orkester
+rideau | ridå / gardin
+talent | talang / begåvning
+costume de scène | scenkostym / kostym
+micro | mikrofon / mick
+Le public applaudit longtemps. | Publiken applåderar länge. / Publiken klappar länge.
+Elle joue le rôle principal. | Hon spelar huvudrollen. / Hon har huvudrollen.
+Le rideau se lève à huit heures. | Ridån går upp klockan åtta.
+Ce danseur a beaucoup de talent. | Den här dansaren har mycket talang. / Den här dansaren är mycket begåvad. / Den här dansaren har stor talang. / Dansaren har mycket talang. / Dansaren är mycket begåvad. / Dansaren har stor talang.
+Sans micro, j'aurais chanté plus fort. | Utan mikrofon skulle jag ha sjungit högre. / Utan mikrofon skulle jag ha sjungit starkare. / Utan mikrofon hade jag sjungit högre. / Utan mikrofon hade jag sjungit starkare.
+L'orchestre répète depuis ce matin. | Orkestern har repeterat sedan i morse. / Orkestern har övat sedan i morse.
+
+## Le commerce
+= acheter au conditionnel passé | skulle ha köpt / hade köpt
+commande | beställning / order
+livraison | leverans
+facture | faktura / räkning
+fournisseur | leverantör
+entrepôt | lager / lagerlokal
+marque | märke / varumärke
+bénéfice | vinst
+concurrent | konkurrent
+investir | investera
+négocier | förhandla
+J'aurais acheté une autre marque. | Jag skulle ha köpt ett annat märke. / Jag hade köpt ett annat märke.
+La livraison est gratuite. | Leveransen är gratis. / Leveransen är kostnadsfri. / Frakten är gratis. / Frakten är kostnadsfri.
+Nous avons reçu votre commande. | Vi har fått er beställning. / Vi har fått er order. / Vi har fått din beställning. / Vi har fått din order. / Vi har tagit emot er beställning. / Vi har tagit emot er order. / Vi har tagit emot din beställning. / Vi har tagit emot din order. / Vi har mottagit er beställning. / Vi har mottagit er order. / Vi har mottagit din beställning. / Vi har mottagit din order.
+Le fournisseur a envoyé la facture. | Leverantören har skickat fakturan. / Leverantören har skickat räkningen. / Leverantören skickade fakturan. / Leverantören skickade räkningen.
+Aurais-tu acheté cette voiture ? | Skulle du ha köpt den här bilen? / Hade du köpt den här bilen?
+Il faut toujours négocier le prix. | Man måste alltid förhandla om priset. / Man ska alltid förhandla om priset. / Man bör alltid förhandla om priset.
+
+## Les grandes questions
+= être au conditionnel passé | skulle ha varit / hade varit
+vie | liv
+mort | död
+âme | själ
+réalité | verklighet
+hasard | slump
+sagesse | visdom / klokhet
+égalité | jämlikhet / jämställdhet
+justice | rättvisa
+philosophie | filosofi
+exister | finnas / existera
+Sans musique, la vie aurait été triste. | Utan musik skulle livet ha varit sorgligt. / Utan musik hade livet varit sorgligt.
+Je ne crois pas au hasard. | Jag tror inte på slumpen. / Jag tror inte på slump.
+Tout le monde cherche le bonheur. | Alla söker lyckan. / Alla söker lycka. / Alla letar efter lyckan. / Alla letar efter lycka.
+La justice devrait être la même pour tous. | Rättvisan borde vara densamma för alla. / Rättvisan borde vara samma för alla. / Rättvisan borde vara lika för alla.
+Cela aurait été plus simple. | Det skulle ha varit enklare. / Det skulle ha varit lättare. / Det hade varit enklare. / Det hade varit lättare.
+La vie est pleine de surprises. | Livet är fullt av överraskningar.
+
+## Dans la cuisine
+= boire au présent | dricker
+casserole | kastrull
+poêle à frire | stekpanna
+four | ugn
+réfrigérateur | kylskåp / kyl
+farine | mjöl
+bol | skål
+glaçon | isbit
+mélanger | blanda
+bouillir | koka
+éplucher | skala
+Je bois un verre d'eau avant le souper. | Jag dricker ett glas vatten före middagen. / Jag dricker ett glas vatten innan middagen.
+Le gâteau est encore au four. | Kakan är fortfarande i ugnen. / Kakan är ännu i ugnen. / Tårtan är fortfarande i ugnen. / Tårtan är ännu i ugnen.
+Mélange la farine et les œufs. | Blanda mjölet och äggen. / Blanda mjölet med äggen.
+L'eau bout déjà. | Vattnet kokar redan.
+Il n'y a rien dans le réfrigérateur. | Det finns ingenting i kylskåpet. / Det finns ingenting i kylen. / Det finns inget i kylskåpet. / Det finns inget i kylen.
+Tu bois trop de café. | Du dricker för mycket kaffe.
+
+## À la poste
+= attendre au présent | väntar
+timbre | frimärke
+enveloppe | kuvert
+colis | paket
+facteur | brevbärare
+boîte aux lettres | brevlåda
+code postal | postnummer
+file d'attente | kö
+guichet | lucka / kassa
+signature | underskrift / namnteckning
+peser | väga
+J'attends un colis important. | Jag väntar på ett viktigt paket.
+Le facteur passe tous les matins. | Brevbäraren kommer varje morgon.
+Combien pèse ce colis ? | Hur mycket väger det här paketet? / Hur mycket väger paketet? / Vad väger det här paketet? / Vad väger paketet?
+Écrivez votre adresse sur l'enveloppe. | Skriv er adress på kuvertet. / Skriv din adress på kuvertet.
+Nous attendons depuis une heure. | Vi har väntat i en timme.
+J'ai besoin de deux timbres pour le Canada. | Jag behöver två frimärken till Kanada.
+
+## Au verger et au potager
+= acheter au présent | köper
+poire | päron
+pêche | persika
+cerise | körsbär
+ananas | ananas
+pastèque | vattenmelon
+noix | valnöt / nöt
+concombre | gurka
+poivron | paprika
+chou | kål
+citrouille | pumpa
+J'achète des légumes frais chaque samedi. | Jag köper färska grönsaker varje lördag.
+Les cerises sont chères cette année. | Körsbären är dyra i år. / Körsbär är dyra i år.
+Cette pastèque pèse cinq kilos. | Den här vattenmelonen väger fem kilo. / Vattenmelonen väger fem kilo.
+Achètes-tu parfois de l'ananas ? | Köper du ibland ananas? / Köper du ananas ibland?
+Ma grand-mère fait une soupe à la citrouille. | Min mormor lagar en pumpasoppa. / Min mormor lagar pumpasoppa. / Min mormor gör en pumpasoppa. / Min mormor gör pumpasoppa. / Min farmor lagar en pumpasoppa. / Min farmor lagar pumpasoppa. / Min farmor gör en pumpasoppa. / Min farmor gör pumpasoppa. / Mormor lagar en pumpasoppa. / Mormor lagar pumpasoppa. / Mormor gör en pumpasoppa. / Mormor gör pumpasoppa. / Farmor lagar en pumpasoppa. / Farmor lagar pumpasoppa. / Farmor gör en pumpasoppa. / Farmor gör pumpasoppa.
+Coupe le concombre en petits morceaux. | Skär gurkan i små bitar.
+
+## Les pièces de la maison
+= ouvrir au présent | öppnar
+couloir | korridor / hall
+grenier | vind
+sous-sol | källare
+plafond | innertak / tak
+tapis | matta
+étagère | hylla
+tiroir | låda
+canapé | soffa
+chauffage | värme / uppvärmning
+serrure | lås
+J'ouvre la fenêtre quand il fait chaud. | Jag öppnar fönstret när det är varmt.
+Le chat dort sur le canapé. | Katten sover på soffan. / Katten sover i soffan.
+Le chauffage ne fonctionne plus. | Värmen fungerar inte längre.
+Les vieux jouets sont au grenier. | De gamla leksakerna är på vinden. / De gamla leksakerna ligger på vinden. / De gamla leksakerna finns på vinden.
+Pourquoi ouvres-tu ce tiroir ? | Varför öppnar du den här lådan? / Varför öppnar du lådan?
+La lampe est accrochée au plafond. | Lampan hänger i taket. / Lampan hänger från taket.
+
+## Les pays du monde
+= aller à l'imparfait | gick / åkte
+France | Frankrike
+Espagne | Spanien
+Allemagne | Tyskland
+Italie | Italien
+Angleterre | England
+Brésil | Brasilien
+États-Unis | USA / Förenta staterna
+Mexique | Mexiko
+Chine | Kina
+Japon | Japan
+Nous allions en Italie chaque été. | Vi åkte till Italien varje sommar. / Vi reste till Italien varje sommar. / Vi brukade åka till Italien varje sommar.
+Le Japon est un pays magnifique. | Japan är ett fantastiskt land. / Japan är ett underbart land. / Japan är ett vackert land.
+Il allait à l'école à pied. | Han gick till skolan. / Han brukade gå till skolan. / Han promenerade till skolan.
+Mon cousin vit en Allemagne. | Min kusin bor i Tyskland.
+Le Brésil est plus grand que le Mexique. | Brasilien är större än Mexiko.
+As-tu déjà visité la Chine ? | Har du någonsin besökt Kina? / Har du någon gång besökt Kina? / Har du redan besökt Kina? / Har du besökt Kina? / Har du någonsin varit i Kina? / Har du varit i Kina?
+
+## Les métiers
+= travailler à l'imparfait | arbetade / jobbade
+boulanger | bagare
+boucher | slaktare
+coiffeur | frisör
+plombier | rörmokare
+électricien | elektriker
+menuisier | snickare
+agriculteur | bonde / jordbrukare / lantbrukare
+pilote | pilot
+cuisinier | kock
+journaliste | journalist
+Mon grand-père travaillait à la ferme. | Min farfar arbetade på gården. / Min farfar arbetade på bondgården. / Min farfar arbetade på en gård. / Min farfar arbetade på en bondgård. / Min farfar jobbade på gården. / Min farfar jobbade på bondgården. / Min farfar jobbade på en gård. / Min farfar jobbade på en bondgård. / Min morfar arbetade på gården. / Min morfar arbetade på bondgården. / Min morfar arbetade på en gård. / Min morfar arbetade på en bondgård. / Min morfar jobbade på gården. / Min morfar jobbade på bondgården. / Min morfar jobbade på en gård. / Min morfar jobbade på en bondgård. / Farfar arbetade på gården. / Farfar arbetade på bondgården. / Farfar arbetade på en gård. / Farfar arbetade på en bondgård. / Farfar jobbade på gården. / Farfar jobbade på bondgården. / Farfar jobbade på en gård. / Farfar jobbade på en bondgård. / Morfar arbetade på gården. / Morfar arbetade på bondgården. / Morfar arbetade på en gård. / Morfar arbetade på en bondgård. / Morfar jobbade på gården. / Morfar jobbade på bondgården. / Morfar jobbade på en gård. / Morfar jobbade på en bondgård.
+Le boulanger se lève très tôt. | Bagaren går upp mycket tidigt. / Bagaren går upp väldigt tidigt. / Bagaren stiger upp mycket tidigt. / Bagaren stiger upp väldigt tidigt.
+Il faut appeler un plombier. | Vi måste ringa en rörmokare. / Vi måste ringa efter en rörmokare. / Man måste ringa en rörmokare. / Man måste ringa efter en rörmokare. / Du måste ringa en rörmokare. / Du måste ringa efter en rörmokare.
+Elle rêve de devenir pilote. | Hon drömmer om att bli pilot.
+Nous travaillions dans le même bureau. | Vi arbetade på samma kontor. / Vi jobbade på samma kontor.
+Mon coiffeur parle sans arrêt. | Min frisör pratar hela tiden. / Min frisör pratar oavbrutet. / Min frisör slutar aldrig prata.
+
+## Les animaux marins
+= nager à l'imparfait | simmade
+requin | haj
+baleine | val
+dauphin | delfin
+pieuvre | bläckfisk
+crabe | krabba
+méduse | manet
+homard | hummer
+phoque | säl
+coquillage | snäcka / snäckskal
+océan | ocean
+Les dauphins nageaient près du bateau. | Delfinerna simmade nära båten. / Delfinerna simmade i närheten av båten. / Delfinerna simmade bredvid båten.
+La baleine est le plus gros animal du monde. | Valen är världens största djur. / Valen är det största djuret i världen.
+Une pieuvre a trois cœurs. | En bläckfisk har tre hjärtan.
+Les enfants ramassent des coquillages. | Barnen plockar snäckor. / Barnen plockar snäckskal. / Barnen samlar snäckor. / Barnen samlar snäckskal.
+As-tu déjà vu un requin ? | Har du någonsin sett en haj? / Har du någon gång sett en haj? / Har du redan sett en haj? / Har du sett en haj?
+Je nageais mieux quand j'étais jeune. | Jag simmade bättre när jag var ung.
+
+## Au stade
+= jouer au présent | spelar / leker
+tennis | tennis
+basketball | basket / basketboll
+ski | skidåkning
+patinage | skridskoåkning
+natation | simning
+boxe | boxning
+médaille | medalj
+arbitre | domare
+entraîneur | tränare
+athlète | idrottare / friidrottare
+Je joue au tennis deux fois par semaine. | Jag spelar tennis två gånger i veckan.
+L'arbitre a fait une erreur. | Domaren gjorde ett misstag. / Domaren gjorde ett fel. / Domaren har gjort ett misstag. / Domaren har gjort ett fel.
+Elle a gagné une médaille d'or. | Hon vann en guldmedalj. / Hon har vunnit en guldmedalj. / Hon tog en guldmedalj.
+Notre équipe a changé d'entraîneur. | Vårt lag har bytt tränare. / Vårt lag har fått en ny tränare.
+À quoi jouez-vous le dimanche ? | Vad spelar ni på söndagarna? / Vad spelar ni på söndagar?
+Le ski est un sport cher. | Skidåkning är en dyr sport.
+
+## Le barbecue
+= être en train de cuisiner | håller på att laga mat / lagar mat
+saucisse | korv
+hamburger | hamburgare
+moutarde | senap
+sauce | sås
+épice | krydda
+maïs | majs
+fumée | rök
+charbon | kol / grillkol
+allumette | tändsticka
+grillé | grillad / grillat
+Mon père est en train de cuisiner dehors. | Min pappa håller på att laga mat ute. / Min pappa håller på att laga mat utomhus. / Min pappa lagar mat ute. / Min pappa lagar mat utomhus. / Min pappa står och lagar mat ute. / Min pappa står och lagar mat utomhus. / Pappa håller på att laga mat ute. / Pappa håller på att laga mat utomhus. / Pappa lagar mat ute. / Pappa lagar mat utomhus. / Pappa står och lagar mat ute. / Pappa står och lagar mat utomhus. / Min far håller på att laga mat ute. / Min far håller på att laga mat utomhus. / Min far lagar mat ute. / Min far lagar mat utomhus. / Min far står och lagar mat ute. / Min far står och lagar mat utomhus.
+Veux-tu de la moutarde sur ta saucisse ? | Vill du ha senap på korven? / Vill du ha senap på din korv?
+Il y a trop de fumée ici. | Det är för mycket rök här. / Det finns för mycket rök här.
+Cette sauce est vraiment piquante. | Den här såsen är verkligen stark. / Den här såsen är riktigt stark. / Såsen är verkligen stark. / Såsen är riktigt stark.
+Nous préférons le poisson grillé. | Vi föredrar grillad fisk. / Vi äter hellre grillad fisk.
+Qui a mangé le dernier hamburger ? | Vem åt upp den sista hamburgaren? / Vem har ätit upp den sista hamburgaren? / Vem åt den sista hamburgaren? / Vem har ätit den sista hamburgaren?
+
+## L'arrivée du bébé
+= être en train de dormir | ligger och sover / sover
+enceinte | gravid
+biberon | nappflaska
+couche | blöja
+poussette | barnvagn
+berceau | vagga
+garderie | förskola / dagis
+sourire | leende
+nourrir | mata / ge mat
+bercer | vyssja / vyssa
+petit-fils | sonson / dotterson / barnbarn
+Chut, le bébé est en train de dormir. | Schh, bebisen sover. / Schh, bebisen ligger och sover. / Schh, babyn sover. / Schh, babyn ligger och sover. / Schh, barnet sover. / Schh, barnet ligger och sover. / Sch, bebisen sover. / Sch, bebisen ligger och sover. / Sch, babyn sover. / Sch, babyn ligger och sover. / Sch, barnet sover. / Sch, barnet ligger och sover. / Tyst, bebisen sover. / Tyst, bebisen ligger och sover. / Tyst, babyn sover. / Tyst, babyn ligger och sover. / Tyst, barnet sover. / Tyst, barnet ligger och sover.
+Ma cousine est enceinte de six mois. | Min kusin är gravid i sjätte månaden. / Min kusin är i sjätte månaden.
+Il faut changer sa couche. | Vi måste byta blöja på honom. / Vi måste byta blöja på henne. / Vi måste byta hans blöja. / Vi måste byta hennes blöja. / Man måste byta blöja på honom. / Man måste byta blöja på henne. / Man måste byta hans blöja. / Man måste byta hennes blöja.
+Son premier sourire était pour moi. | Hans första leende var till mig. / Hans första leende var för mig. / Hennes första leende var till mig. / Hennes första leende var för mig.
+La garderie ouvre à sept heures. | Förskolan öppnar klockan sju. / Dagiset öppnar klockan sju. / Dagis öppnar klockan sju.
+Elle a les yeux de sa mère. | Hon har sin mammas ögon. / Hon har sin mors ögon.
+
+## La vie en ligne
+= être en train d'écrire | håller på att skriva / skriver / sitter och skriver
+réseau social | socialt nätverk / sociala medier
+application | app
+compte | konto
+lien | länk
+vidéo | video
+commentaire | kommentar
+partager | dela
+effacer | radera / ta bort
+sauvegarder | spara
+virus | virus
+Elle est en train d'écrire un commentaire. | Hon håller på att skriva en kommentar. / Hon skriver en kommentar. / Hon sitter och skriver en kommentar.
+N'ouvre pas ce lien ! | Öppna inte den här länken! / Öppna inte den där länken! / Öppna inte länken!
+J'ai effacé la photo par erreur. | Jag raderade bilden av misstag. / Jag raderade fotot av misstag. / Jag tog bort bilden av misstag. / Jag tog bort fotot av misstag. / Jag har raderat bilden av misstag. / Jag har raderat fotot av misstag. / Jag råkade radera bilden. / Jag råkade radera fotot.
+As-tu sauvegardé ton travail ? | Har du sparat ditt arbete? / Har du sparat ditt jobb? / Sparade du ditt arbete? / Sparade du ditt jobb?
+Cette application est gratuite. | Den här appen är gratis. / Appen är gratis.
+Tout le monde a partagé cette vidéo. | Alla har delat den här videon. / Alla har delat videon. / Alla delade den här videon. / Alla delade videon.
+
+## Quand la nature se fâche
+= courir au passé composé | sprang / har sprungit
+tremblement de terre | jordbävning
+inondation | översvämning
+incendie | brand
+ouragan | orkan
+volcan | vulkan
+sécheresse | torka
+secours | räddningstjänst / hjälp
+abri | skydd / skyddsrum
+détruire | förstöra
+sauver | rädda
+Nous avons couru vers la sortie. | Vi sprang mot utgången. / Vi sprang till utgången. / Vi har sprungit mot utgången. / Vi har sprungit till utgången.
+L'ouragan a détruit le toit. | Orkanen förstörde taket. / Orkanen har förstört taket.
+Les pompiers ont sauvé tout le monde. | Brandmännen räddade alla. / Brandmännen har räddat alla. / Brandkåren räddade alla. / Brandkåren har räddat alla.
+Ce volcan est encore actif. | Den här vulkanen är fortfarande aktiv. / Den här vulkanen är ännu aktiv. / Vulkanen är fortfarande aktiv. / Vulkanen är ännu aktiv.
+Il n'a pas plu depuis trois mois. | Det har inte regnat på tre månader. / Det har inte regnat i tre månader.
+As-tu senti le tremblement de terre ? | Kände du jordbävningen? / Har du känt jordbävningen?
+
+## Donner un coup de main
+= aider au passé composé | hjälpte / har hjälpt
+bénévole | volontär / frivillig
+association | förening / organisation
+don | gåva / donation
+sans-abri | hemlös
+communauté | gemenskap / samhälle
+réfugié | flykting
+soutenir | stödja / stötta
+organiser | organisera / ordna
+distribuer | dela ut
+vêtements usagés | begagnade kläder / second hand-kläder
+J'ai aidé ma voisine à déménager. | Jag hjälpte min granne att flytta. / Jag har hjälpt min granne att flytta.
+Les bénévoles distribuent des repas chauds. | Volontärerna delar ut varma måltider. / Volontärerna delar ut varm mat. / De frivilliga delar ut varma måltider. / De frivilliga delar ut varm mat.
+Cette association a besoin de dons. | Den här föreningen behöver gåvor. / Den här föreningen behöver donationer. / Den här föreningen behöver bidrag. / Föreningen behöver gåvor. / Föreningen behöver donationer. / Föreningen behöver bidrag.
+Nous donnons nos vieux vêtements. | Vi ger bort våra gamla kläder. / Vi skänker våra gamla kläder.
+Merci, tu m'as beaucoup aidé. | Tack, du har hjälpt mig mycket. / Tack, du har hjälpt mig jättemycket. / Tack, du hjälpte mig mycket. / Tack, du hjälpte mig jättemycket.
+Qui organise la fête du quartier ? | Vem organiserar kvartersfesten? / Vem organiserar grannfesten? / Vem ordnar kvartersfesten? / Vem ordnar grannfesten? / Vem anordnar kvartersfesten? / Vem anordnar grannfesten?
+
+## Les grandes émotions
+= comprendre au présent | förstår
+joie | glädje
+tristesse | sorg / ledsenhet
+colère | ilska / vrede
+fierté | stolthet
+solitude | ensamhet
+nostalgie | nostalgi
+soulagé | lättad
+gêné | generad / besvärad
+stressé | stressad
+ému | rörd / gripen
+Je comprends ta colère. | Jag förstår din ilska.
+Elle a pleuré de joie. | Hon grät av glädje. / Hon har gråtit av glädje.
+Je suis soulagé, l'examen est fini. | Jag är lättad, provet är över. / Jag är lättad, tentan är över.
+Ils ne comprennent pas ma blague. | De förstår inte mitt skämt. / De fattar inte mitt skämt.
+Pourquoi es-tu si stressé ? | Varför är du så stressad?
+Sa lettre m'a beaucoup ému. | Hans brev rörde mig mycket. / Hans brev rörde mig djupt. / Hennes brev rörde mig mycket. / Hennes brev rörde mig djupt.
+
+## L'art de discuter
+= répondre au présent | svarar
+conversation | samtal / konversation
+désaccord | oenighet
+argument | argument
+point de vue | synpunkt / ståndpunkt / åsikt
+malentendu | missförstånd
+respect | respekt
+convaincre | övertyga
+interrompre | avbryta
+critiquer | kritisera
+s'excuser | be om ursäkt / ursäkta sig
+Tu ne réponds jamais à mes questions. | Du svarar aldrig på mina frågor.
+Ne m'interromps pas, s'il te plaît. | Avbryt mig inte, tack. / Avbryt mig inte, är du snäll. / Snälla, avbryt mig inte. / Var snäll och avbryt mig inte.
+C'était seulement un malentendu. | Det var bara ett missförstånd. / Det var endast ett missförstånd.
+Je respecte ton point de vue. | Jag respekterar din synpunkt. / Jag respekterar din åsikt. / Jag respekterar din ståndpunkt.
+Il a réussi à me convaincre. | Han lyckades övertyga mig. / Han har lyckats övertyga mig.
+Elle s'est excusée après la dispute. | Hon bad om ursäkt efter grälet. / Hon bad om ursäkt efter bråket. / Hon har bett om ursäkt efter grälet. / Hon har bett om ursäkt efter bråket. / Hon ursäktade sig efter grälet. / Hon ursäktade sig efter bråket.
+
+## Se faire beau
+= dire au conditionnel | skulle säga
+barbe | skägg
+moustache | mustasch
+frange | lugg
+maquillage | smink / makeup
+ongle | nagel
+boucle d'oreille | örhänge
+collier | halsband
+bracelet | armband
+élégant | elegant
+se raser | raka sig
+Je dirais que cette robe te va bien. | Jag skulle säga att den här klänningen passar dig. / Jag skulle säga att den här klänningen klär dig. / Jag skulle säga att klänningen passar dig. / Jag skulle säga att klänningen klär dig.
+Que dirais-tu d'une nouvelle coiffure ? | Vad skulle du säga om en ny frisyr? / Vad sägs om en ny frisyr?
+Il se rase tous les deux jours. | Han rakar sig varannan dag.
+Tu as une feuille dans la barbe. | Du har ett löv i skägget. / Du har ett löv i ditt skägg. / Du har ett blad i skägget. / Du har ett blad i ditt skägg.
+Ce collier appartenait à ma grand-mère. | Det här halsbandet tillhörde min mormor. / Det här halsbandet tillhörde min farmor. / Det här halsbandet tillhörde mormor. / Det här halsbandet tillhörde farmor. / Halsbandet tillhörde min mormor. / Halsbandet tillhörde min farmor. / Halsbandet tillhörde mormor. / Halsbandet tillhörde farmor.
+Vous êtes très élégante ce soir. | Ni är mycket elegant i kväll. / Ni är mycket elegant ikväll. / Ni är väldigt elegant i kväll. / Ni är väldigt elegant ikväll. / Du är mycket elegant i kväll. / Du är mycket elegant ikväll. / Du är väldigt elegant i kväll. / Du är väldigt elegant ikväll.
+
+## Les étoiles
+= aller au conditionnel | skulle gå / skulle åka / skulle resa
+univers | universum
+galaxie | galax
+fusée | raket
+astronaute | astronaut
+télescope | teleskop
+satellite | satellit
+extraterrestre | utomjording
+gravité | gravitation / tyngdkraft
+infini | oändlig / oändligt
+observer | observera / iaktta
+Irais-tu sur la Lune ? | Skulle du åka till månen? / Skulle du resa till månen?
+La fusée part dans dix secondes. | Raketen lyfter om tio sekunder. / Raketen startar om tio sekunder. / Raketen avgår om tio sekunder. / Raketen åker om tio sekunder.
+Nous observons les étoiles avec un télescope. | Vi observerar stjärnorna med ett teleskop. / Vi iakttar stjärnorna med ett teleskop. / Vi tittar på stjärnorna med ett teleskop.
+Les extraterrestres existent-ils ? | Finns det utomjordingar? / Existerar utomjordingar?
+Sans gravité, tout flotterait. | Utan gravitation skulle allt sväva. / Utan gravitation skulle allt flyta. / Utan tyngdkraft skulle allt sväva. / Utan tyngdkraft skulle allt flyta.
+J'irais plus loin si je pouvais. | Jag skulle åka längre om jag kunde. / Jag skulle gå längre om jag kunde. / Jag skulle resa längre om jag kunde.
+
+## En mer
+= arriver au futur antérieur | kommer att ha kommit fram / ska ha kommit fram
+capitaine | kapten
+équipage | besättning
+port | hamn
+ancre | ankare
+voile | segel
+phare | fyr
+tempête | storm
+marée | tidvatten
+naviguer | segla / navigera
+gilet de sauvetage | flytväst / räddningsväst
+Demain à midi, nous serons arrivés. | I morgon klockan tolv kommer vi att ha kommit fram. / I morgon klockan tolv har vi kommit fram. / I morgon klockan tolv är vi framme. / I morgon vid lunchtid kommer vi att ha kommit fram. / I morgon vid lunchtid har vi kommit fram. / I morgon vid lunchtid är vi framme. / I morgon mitt på dagen kommer vi att ha kommit fram. / I morgon mitt på dagen har vi kommit fram. / I morgon mitt på dagen är vi framme. / Imorgon klockan tolv kommer vi att ha kommit fram. / Imorgon klockan tolv har vi kommit fram. / Imorgon klockan tolv är vi framme. / Imorgon vid lunchtid kommer vi att ha kommit fram. / Imorgon vid lunchtid har vi kommit fram. / Imorgon vid lunchtid är vi framme. / Imorgon mitt på dagen kommer vi att ha kommit fram. / Imorgon mitt på dagen har vi kommit fram. / Imorgon mitt på dagen är vi framme.
+La tempête a duré toute la nuit. | Stormen varade hela natten. / Stormen pågick hela natten. / Stormen höll i sig hela natten.
+Le capitaine connaît bien ce port. | Kaptenen känner den här hamnen väl. / Kaptenen känner den här hamnen bra. / Kaptenen känner hamnen väl. / Kaptenen känner hamnen bra.
+On voit le phare de très loin. | Man ser fyren på långt håll. / Man ser fyren på mycket långt håll. / Vi ser fyren på långt håll. / Vi ser fyren på mycket långt håll. / Fyren syns på långt håll. / Fyren syns på mycket långt håll.
+Mettez vos gilets de sauvetage ! | Ta på er flytvästarna! / Ta på er era flytvästar! / Sätt på er flytvästarna! / Sätt på er era flytvästar!
+La marée monte vite. | Tidvattnet stiger snabbt. / Tidvattnet stiger fort. / Vattnet stiger snabbt. / Vattnet stiger fort.
+
+## Le chantier
+= finir au futur antérieur | kommer att ha gjort klart / kommer att ha avslutat / ska ha gjort klart
+construire | bygga
+démolir | riva
+brique | tegelsten / tegel
+ciment | cement
+grue | lyftkran / kran
+casque | hjälm
+architecte | arkitekt
+ouvrier | arbetare / byggarbetare
+tunnel | tunnel
+solide | stabil / stadig / solid
+Ils auront fini le pont en juin. | De kommer att ha gjort klart bron i juni. / De kommer att ha byggt klart bron i juni. / De kommer att ha avslutat bron i juni. / De kommer att vara klara med bron i juni.
+Le casque est obligatoire ici. | Hjälm är obligatoriskt här. / Hjälm är obligatorisk här.
+L'architecte a dessiné une maison ronde. | Arkitekten ritade ett runt hus. / Arkitekten har ritat ett runt hus.
+On construit une école près de chez nous. | De bygger en skola nära oss. / De bygger en skola nära vårt hus. / De bygger en skola i närheten av oss. / Man bygger en skola nära oss. / Man bygger en skola nära vårt hus. / Man bygger en skola i närheten av oss.
+Ce mur n'est pas assez solide. | Den här väggen är inte tillräckligt stabil. / Den här väggen är inte tillräckligt stadig. / Den här väggen är inte tillräckligt solid. / Väggen är inte tillräckligt stabil. / Väggen är inte tillräckligt stadig. / Väggen är inte tillräckligt solid. / Den här muren är inte tillräckligt stabil. / Den här muren är inte tillräckligt stadig. / Den här muren är inte tillräckligt solid. / Muren är inte tillräckligt stabil. / Muren är inte tillräckligt stadig. / Muren är inte tillräckligt solid.
+Quand auras-tu fini les travaux ? | När kommer du att ha gjort klart arbetet? / När kommer du att ha gjort klart bygget? / När kommer du att ha avslutat arbetet? / När kommer du att ha avslutat bygget? / När kommer du att vara klar med arbetet? / När kommer du att vara klar med bygget? / När är du klar med arbetet? / När är du klar med bygget?
+
+## Les mots de liaison
+= faire à l'imparfait | gjorde
+parce que | eftersom / för att / därför att
+donc | alltså / så / därför
+cependant | dock / emellertid / däremot
+malgré | trots
+pendant | under
+d'abord | först
+ensuite | sedan / därefter
+enfin | äntligen / slutligen / till slut
+sinon | annars
+surtout | framför allt / särskilt / speciellt
+Je reste ici parce qu'il pleut. | Jag stannar här eftersom det regnar. / Jag stannar här för att det regnar. / Jag stannar här därför att det regnar.
+Que faisiez-vous pendant l'orage ? | Vad gjorde ni under åskvädret? / Vad gjorde ni under ovädret? / Vad gjorde ni under stormen?
+Nous sommes sortis malgré le froid. | Vi gick ut trots kylan. / Vi gick ut trots kölden. / Vi har gått ut trots kylan. / Vi har gått ut trots kölden.
+D'abord on mange, ensuite on discute. | Först äter vi, sedan pratar vi. / Först äter vi, sedan diskuterar vi.
+Dépêche-toi, sinon nous serons en retard. | Skynda dig, annars blir vi sena. / Skynda dig, annars kommer vi för sent.
+J'aime les langues, surtout celle-ci. | Jag gillar språk, särskilt det här. / Jag gillar språk, framför allt det här. / Jag gillar språk, speciellt det här. / Jag tycker om språk, särskilt det här. / Jag tycker om språk, framför allt det här. / Jag tycker om språk, speciellt det här. / Jag älskar språk, särskilt det här. / Jag älskar språk, framför allt det här. / Jag älskar språk, speciellt det här.

@@ -1,0 +1,2258 @@
+## Saluer
+bonjour | bon dia
+salut | hola
+bonsoir | bon vespre / bona tarda
+bonne nuit | bona nit
+au revoir | adéu / a reveure
+oui | sí
+non | no
+merci | gràcies / mercès
+bienvenue | benvingut / benvinguda
+à demain | fins demà
+Salut, Ana. | Hola, Ana.
+Merci, bonne nuit. | Gràcies, bona nit.
+Comment vas-tu ? | Com estàs?
+Je vais bien, merci. | Estic bé, gràcies. / Bé, gràcies.
+Et toi ? | I tu?
+Au revoir, à demain. | Adéu, fins demà.
+
+## Se présenter
+je | jo
+nom | nom
+ami | amic
+homme | home
+femme | dona
+enfant | nen / infant
+pays | país
+langue | llengua / idioma
+ici | aquí
+aussi | també
+Je m'appelle Léa. | Em dic Léa.
+Comment t'appelles-tu ? | Com et dius?
+Je viens du Canada. | Soc del Canadà. / Vinc del Canadà.
+J'habite ici. | Visc aquí.
+Je parle français. | Parlo francès.
+Elle est mon amie. | Ella és la meva amiga. / És la meva amiga.
+
+## La politesse
+s'il te plaît | si us plau / sisplau
+pardon | perdó / perdona
+de rien | de res
+monsieur | senyor
+madame | senyora
+bien sûr | és clar / esclar
+peut-être | potser
+aide | ajuda
+question | pregunta
+réponse | resposta
+Excuse-moi, je suis en retard. | Perdona, faig tard. / Perdó, faig tard. / Perdona, arribo tard.
+Je ne comprends pas. | No ho entenc. / No entenc.
+Peux-tu répéter ? | Pots repetir? / Ho pots repetir? / Pots repetir-ho?
+Parles-tu français ? | Parles francès?
+J'ai une question. | Tinc una pregunta.
+Merci pour ton aide. | Gràcies per la teva ajuda.
+
+## Au café
+eau | aigua
+café | cafè
+thé | te
+lait | llet
+pain | pa
+sucre | sucre
+jus | suc
+gâteau | pastís
+tasse | tassa
+verre | got
+Je veux un café. | Vull un cafè.
+Un thé avec du lait, s'il te plaît. | Un te amb llet, si us plau. / Un te amb llet, sisplau.
+L'eau est froide. | L'aigua és freda.
+Je bois du jus. | Bec suc.
+Le gâteau est très bon. | El pastís és molt bo.
+Sans sucre, merci. | Sense sucre, gràcies.
+
+## La famille
+mère | mare
+père | pare
+frère | germà
+sœur | germana
+fils | fill
+fille | filla
+grand-mère | àvia
+grand-père | avi
+oncle | oncle
+bébé | nadó / bebè
+J'ai deux frères. | Tinc dos germans.
+Ma mère s'appelle Rosa. | La meva mare es diu Rosa.
+As-tu des enfants ? | Tens fills?
+Ma sœur est petite. | La meva germana és petita. / La meva germana és baixa.
+Le bébé dort. | El nadó dorm. / El bebè dorm.
+J'aime ma famille. | Estimo la meva família.
+
+## Les nombres
+un | un / u
+deux | dos
+trois | tres
+quatre | quatre
+cinq | cinc
+six | sis
+sept | set
+huit | vuit
+neuf | nou
+dix | deu
+J'ai trois livres. | Tinc tres llibres.
+Quel âge as-tu ? | Quants anys tens?
+J'ai vingt ans. | Tinc vint anys.
+Deux et deux font quatre. | Dos i dos fan quatre.
+Il y a cinq chaises. | Hi ha cinc cadires.
+Combien de personnes ? | Quantes persones?
+
+## Au restaurant
+menu | menú / carta
+addition | compte
+viande | carn
+poisson | peix
+soupe | sopa
+riz | arròs
+dessert | postres
+assiette | plat
+fourchette | forquilla
+serveur | cambrer
+L'addition, s'il te plaît. | El compte, si us plau. / El compte, sisplau.
+Je voudrais du poisson. | Voldria peix.
+La soupe est chaude. | La sopa és calenta.
+Une table pour deux. | Una taula per a dos.
+Je ne mange pas de viande. | No menjo carn.
+C'est délicieux. | És deliciós. / És boníssim.
+
+## Dire ce qu'on aime
+aimer | agradar / estimar
+manger | menjar
+boire | beure
+lire | llegir
+danser | ballar
+chanter | cantar
+jouer | jugar
+dormir | dormir
+beaucoup | molt
+rien | res
+J'aime lire. | M'agrada llegir.
+Je n'aime pas danser. | No m'agrada ballar.
+Aimes-tu le chocolat ? | T'agrada la xocolata?
+Nous aimons chanter. | Ens agrada cantar.
+Je préfère le thé. | Prefereixo el te.
+Il joue avec le chien. | Juga amb el gos. / Ell juga amb el gos.
+
+## La maison
+maison | casa
+porte | porta
+fenêtre | finestra
+table | taula
+chaise | cadira
+lit | llit
+cuisine | cuina
+clé | clau
+jardin | jardí
+chambre | habitació
+La maison est grande. | La casa és gran.
+Ouvre la porte. | Obre la porta.
+Ferme la fenêtre. | Tanca la finestra.
+Le chat est sur le lit. | El gat és al llit. / El gat és sobre el llit.
+Où sont mes clés ? | On són les meves claus?
+Ma chambre est petite. | La meva habitació és petita.
+
+## Les couleurs
+rouge | vermell
+bleu | blau
+vert | verd
+jaune | groc
+noir | negre
+blanc | blanc
+gris | gris
+rose | rosa
+brun | marró
+couleur | color
+Le ciel est bleu. | El cel és blau.
+J'ai une voiture rouge. | Tinc un cotxe vermell.
+Quelle est ta couleur préférée ? | Quin és el teu color preferit?
+La fleur est jaune. | La flor és groga.
+Le chat noir dort. | El gat negre dorm.
+Je préfère le vert. | Prefereixo el verd.
+
+## Les animaux
+chien | gos
+chat | gat
+oiseau | ocell
+cheval | cavall
+vache | vaca
+cochon | porc
+souris | ratolí
+lapin | conill
+mouton | ovella
+ours | os
+Mon chien est vieux. | El meu gos és vell.
+L'oiseau chante. | L'ocell canta.
+Les chevaux courent vite. | Els cavalls corren ràpid. / Els cavalls corren de pressa.
+As-tu un animal ? | Tens algun animal? / Tens un animal?
+Le lapin mange une carotte. | El conill menja una pastanaga.
+J'ai peur des souris. | Tinc por dels ratolins.
+
+## En ville
+rue | carrer
+ville | ciutat
+magasin | botiga
+banque | banc
+pont | pont
+gauche | esquerra
+droite | dreta
+près | a prop
+loin | lluny
+place | plaça
+Où sont les toilettes ? | On són els lavabos? / On és el lavabo?
+Tourne à gauche. | Gira a l'esquerra.
+La banque est près d'ici. | El banc és a prop d'aquí.
+Je suis perdu. | M'he perdut. / Estic perdut. / Estic perduda.
+C'est loin ? | És lluny?
+La ville est belle. | La ciutat és bonica.
+
+## Se déplacer
+train | tren
+autobus | autobús
+voiture | cotxe
+vélo | bicicleta
+avion | avió
+bateau | vaixell / barca
+gare | estació
+billet | bitllet
+arrêt | parada
+route | carretera
+Je prends le train. | Agafo el tren.
+Le bus arrive. | Arriba l'autobús. / L'autobús arriba. / Ve l'autobús.
+Je vais au travail à vélo. | Vaig a la feina amb bicicleta. / Vaig a la feina en bicicleta.
+Où est la gare ? | On és l'estació?
+Deux billets, s'il te plaît. | Dos bitllets, si us plau. / Dos bitllets, sisplau.
+La voiture est neuve. | El cotxe és nou.
+
+## Le temps qui passe
+aujourd'hui | avui
+demain | demà
+hier | ahir
+maintenant | ara
+plus tard | més tard
+heure | hora
+minute | minut
+matin | matí
+nuit | nit
+toujours | sempre
+Quelle heure est-il ? | Quina hora és?
+Il est tard. | És tard.
+Je travaille aujourd'hui. | Avui treballo. / Treballo avui.
+On se voit demain. | Ens veiem demà.
+Attends une minute. | Espera un minut.
+Elle est toujours en retard. | Ella sempre arriba tard. / Sempre arriba tard. / Sempre fa tard.
+
+## La semaine
+lundi | dilluns
+mardi | dimarts
+mercredi | dimecres
+jeudi | dijous
+vendredi | divendres
+samedi | dissabte
+dimanche | diumenge
+semaine | setmana
+mois | mes
+année | any
+Quel jour sommes-nous ? | Quin dia és avui? / Quin dia som avui?
+Je ne travaille pas le dimanche. | No treballo els diumenges. / No treballo el diumenge.
+À lundi ! | Fins dilluns!
+La semaine a sept jours. | La setmana té set dies.
+Mon anniversaire est samedi. | El meu aniversari és dissabte. / El meu aniversari és el dissabte.
+Cette année, je voyage. | Aquest any viatjo. / Enguany viatjo.
+
+## La météo
+soleil | sol
+pluie | pluja
+neige | neu
+vent | vent
+nuage | núvol
+chaud | calor / calent
+froid | fred
+été | estiu
+hiver | hivern
+printemps | primavera
+Il fait froid. | Fa fred.
+Il pleut aujourd'hui. | Avui plou. / Plou avui.
+J'aime l'été. | M'agrada l'estiu.
+Quel temps fait-il ? | Quin temps fa?
+La neige est blanche. | La neu és blanca.
+Prends ton parapluie. | Agafa el paraigua. / Agafa el teu paraigua.
+
+## Les vêtements
+chemise | camisa
+pantalon | pantalons
+robe | vestit
+chaussure | sabata
+chapeau | barret
+manteau | abric
+jupe | faldilla
+chaussette | mitjó
+gant | guant
+sac | bossa
+Cette robe est belle. | Aquest vestit és bonic.
+Je porte un manteau. | Porto un abric.
+Mes chaussures sont sales. | Les meves sabates són brutes. / Les meves sabates estan brutes.
+C'est trop grand. | És massa gran.
+Où est mon chapeau ? | On és el meu barret?
+J'achète une chemise. | Compro una camisa.
+
+## Le corps
+tête | cap
+main | mà
+pied | peu
+œil | ull
+bouche | boca
+nez | nas
+oreille | orella
+bras | braç
+jambe | cama
+cœur | cor
+J'ai mal à la tête. | Em fa mal el cap. / Tinc mal de cap.
+Elle a les yeux verts. | Té els ulls verds. / Ella té els ulls verds.
+Donne-moi la main. | Dona'm la mà.
+Ouvre la bouche. | Obre la boca.
+Mon bras est cassé. | Tinc el braç trencat.
+Lave-toi les mains. | Renta't les mans.
+
+## Chez le médecin
+médecin | metge
+malade | malalt
+fièvre | febre
+douleur | dolor
+hôpital | hospital
+médicament | medicament
+pharmacie | farmàcia
+toux | tos
+santé | salut
+dent | dent
+Je suis malade. | Estic malalt. / Estic malalta.
+J'ai de la fièvre. | Tinc febre.
+J'ai besoin d'un médecin. | Necessito un metge.
+Où est la pharmacie ? | On és la farmàcia?
+Prends ce médicament. | Pren aquest medicament. / Pren-te aquest medicament.
+Je me sens mieux. | Em trobo millor. / Em sento millor.
+
+## Les émotions
+heureux | feliç
+triste | trist
+fatigué | cansat
+en colère | enfadat
+peur | por
+faim | gana / fam
+soif | set
+amour | amor
+surpris | sorprès
+calme | tranquil / calmat
+Je suis fatigué. | Estic cansat. / Estic cansada.
+J'ai faim. | Tinc gana. / Tinc fam.
+Pourquoi es-tu triste ? | Per què estàs trist? / Per què estàs trista?
+N'aie pas peur. | No tinguis por.
+Je suis très heureux. | Soc molt feliç. / Estic molt feliç.
+Il est en colère contre moi. | Està enfadat amb mi. / Ell està enfadat amb mi.
+
+## Ma journée
+se lever | llevar-se / aixecar-se
+petit-déjeuner | esmorzar
+dîner | dinar
+souper | sopar
+douche | dutxa
+midi | migdia
+marcher | caminar
+travailler | treballar
+rentrer | tornar a casa
+tôt | d'hora / aviat
+Je me lève à sept heures. | Em llevo a les set. / M'aixeco a les set.
+Je prends une douche. | Em dutxo. / Prenc una dutxa.
+Nous mangeons à midi. | Mengem al migdia. / Dinem al migdia.
+Je rentre à la maison. | Torno a casa.
+Je dors huit heures. | Dormo vuit hores.
+Que fais-tu ce soir ? | Què fas aquesta nit? / Què fas aquest vespre?
+
+## Le travail
+travail | feina / treball
+bureau | oficina / despatx
+patron | cap / patró
+collègue | company de feina / col·lega
+réunion | reunió
+argent | diners
+ordinateur | ordinador
+occupé | ocupat
+métier | ofici
+vacances | vacances
+Où travailles-tu ? | On treballes?
+Je travaille dans un bureau. | Treballo en una oficina.
+Mon patron est gentil. | El meu cap és amable. / El meu cap és simpàtic.
+J'ai une réunion demain. | Demà tinc una reunió. / Tinc una reunió demà.
+Elle est très occupée. | Ella està molt ocupada. / Està molt ocupada.
+Je suis en vacances. | Estic de vacances. / Soc de vacances.
+
+## À l'école
+école | escola
+livre | llibre
+stylo | bolígraf / boli
+papier | paper
+professeur | professor
+élève | alumne
+écrire | escriure
+apprendre | aprendre
+mot | paraula / mot
+facile | fàcil
+J'apprends l'espagnol. | Aprenc espanyol. / Aprenc castellà.
+C'est facile. | És fàcil.
+Le livre est sur la table. | El llibre és a la taula. / El llibre és sobre la taula.
+Que veut dire ce mot ? | Què vol dir aquesta paraula? / Què significa aquesta paraula?
+Écris ton nom. | Escriu el teu nom.
+Les élèves lisent. | Els alumnes llegeixen.
+
+## Faire des achats
+prix | preu
+cher | car
+pas cher | barat
+acheter | comprar
+vendre | vendre
+payer | pagar
+carte | targeta
+marché | mercat
+ouvert | obert
+fermé | tancat
+Combien ça coûte ? | Quant costa? / Quant val?
+C'est trop cher. | És massa car.
+Puis-je payer par carte ? | Puc pagar amb targeta?
+Le magasin est fermé. | La botiga està tancada. / La botiga és tancada.
+Je cherche un cadeau. | Busco un regal.
+Je prends celui-ci. | Em quedo aquest. / M'enduc aquest.
+
+## Cuisiner
+sel | sal
+poivre | pebre
+œuf | ou
+beurre | mantega
+fromage | formatge
+huile | oli
+couteau | ganivet
+cuillère | cullera
+couper | tallar
+cuisiner | cuinar
+Il manque du sel. | Hi falta sal. / Falta sal.
+Je cuisine pour mes amis. | Cuino per als meus amics. / Cuino pels meus amics.
+Coupe le pain. | Talla el pa.
+Le souper est prêt. | El sopar està a punt. / El sopar és a punt. / El sopar està llest.
+Il y a des œufs dans le frigo. | Hi ha ous a la nevera.
+Le couteau est propre. | El ganivet està net. / El ganivet és net.
+
+## Fruits et légumes
+pomme | poma
+banane | plàtan / banana
+fraise | maduixa
+citron | llimona
+raisin | raïm
+tomate | tomàquet
+pomme de terre | patata
+carotte | pastanaga
+oignon | ceba
+salade | amanida
+Je mange une pomme. | Menjo una poma.
+Les fraises sont rouges. | Les maduixes són vermelles.
+J'achète des légumes. | Compro verdures. / Compro verdura.
+La salade est fraîche. | L'amanida és fresca.
+Il n'aime pas les oignons. | No li agraden les cebes. / No li agrada la ceba.
+Un kilo de tomates, s'il te plaît. | Un quilo de tomàquets, si us plau. / Un quilo de tomàquets, sisplau.
+
+## Partir en voyage
+voyage | viatge
+valise | maleta
+passeport | passaport
+carte routière | mapa
+plage | platja
+montagne | muntanya
+île | illa
+monde | món
+étranger | estranger
+photo | foto / fotografia
+Je voyage seul. | Viatjo sol. / Viatjo sola.
+Nous allons à la plage. | Anem a la platja.
+Ma valise est lourde. | La meva maleta pesa molt. / La meva maleta és pesada.
+J'ai perdu mon passeport. | He perdut el passaport. / He perdut el meu passaport.
+Peux-tu prendre une photo ? | Pots fer una foto?
+Les montagnes sont hautes. | Les muntanyes són altes.
+
+## À l'hôtel
+hôtel | hotel
+réservation | reserva
+ascenseur | ascensor
+étage | pis / planta
+serviette | tovallola
+oreiller | coixí
+couverture | manta
+bruit | soroll
+propre | net
+sale | brut
+J'ai une réservation. | Tinc una reserva.
+Avez-vous une chambre libre ? | Té una habitació lliure? / Tenen una habitació lliure?
+L'ascenseur ne marche pas. | L'ascensor no funciona.
+Le petit-déjeuner est inclus. | L'esmorzar està inclòs. / L'esmorzar és inclòs.
+Il y a trop de bruit. | Hi ha massa soroll.
+Je reste trois nuits. | Em quedo tres nits.
+
+## À l'aéroport
+aéroport | aeroport
+vol | vol
+porte d'embarquement | porta d'embarcament
+bagage | equipatge
+retard | retard
+arrivée | arribada
+départ | sortida
+siège | seient
+frontière | frontera
+douane | duana
+Mon vol est en retard. | El meu vol va amb retard. / El meu vol té retard.
+L'avion part à six heures. | L'avió surt a les sis.
+Je n'ai rien à déclarer. | No tinc res a declarar. / No tinc res per declarar.
+Où sont les bagages ? | On és l'equipatge?
+Un siège près de la fenêtre. | Un seient a prop de la finestra. / Un seient al costat de la finestra.
+Bon voyage ! | Bon viatge!
+
+## La nature
+arbre | arbre
+fleur | flor
+forêt | bosc
+rivière | riu
+mer | mar
+lac | llac
+ciel | cel
+étoile | estrella
+lune | lluna
+terre | terra
+La mer est calme. | El mar està tranquil. / El mar està en calma. / La mar està en calma.
+Je marche dans la forêt. | Camino pel bosc.
+Regarde les étoiles. | Mira les estrelles. / Mira els estels.
+L'arbre est très haut. | L'arbre és molt alt.
+Nous nageons dans le lac. | Nedem al llac.
+La lune est belle ce soir. | La lluna és bonica aquesta nit. / La lluna està bonica aquesta nit.
+
+## Le sport
+sport | esport
+ballon | pilota
+équipe | equip
+match | partit
+courir | córrer
+nager | nedar
+gagner | guanyar
+perdre | perdre
+fort | fort
+rapide | ràpid
+Je joue au soccer. | Jugo a futbol.
+Notre équipe a gagné. | El nostre equip ha guanyat.
+Elle court chaque matin. | Ella corre cada matí. / Corre cada matí.
+Sais-tu nager ? | Saps nedar?
+Le match commence à huit heures. | El partit comença a les vuit.
+Tu es très rapide. | Ets molt ràpid. / Ets molt ràpida.
+
+## Musique et cinéma
+musique | música
+chanson | cançó
+film | pel·lícula
+guitare | guitarra
+piano | piano
+acteur | actor
+histoire | història
+théâtre | teatre
+écouter | escoltar
+regarder | mirar
+J'écoute de la musique. | Escolto música.
+Le film est ennuyeux. | La pel·lícula és avorrida.
+Elle joue du piano. | Ella toca el piano. / Toca el piano.
+C'est ma chanson préférée. | És la meva cançó preferida.
+Nous regardons un film. | Mirem una pel·lícula.
+Raconte-moi une histoire. | Explica'm una història. / Explica'm un conte.
+
+## Téléphone et internet
+téléphone | telèfon
+message | missatge
+courriel | correu electrònic / correu
+appel | trucada
+écran | pantalla
+batterie | bateria
+mot de passe | contrasenya
+site web | lloc web / pàgina web
+appeler | trucar
+envoyer | enviar
+Appelle-moi demain. | Truca'm demà.
+Mon téléphone ne marche pas. | El meu telèfon no funciona.
+Quel est ton numéro ? | Quin és el teu número?
+Je t'envoie un message. | T'envio un missatge.
+J'ai oublié mon mot de passe. | He oblidat la contrasenya. / He oblidat la meva contrasenya.
+As-tu internet ici ? | Tens internet aquí?
+
+## Décrire quelqu'un
+grand | gran / alt
+petit | petit / baix
+jeune | jove
+vieux | vell
+beau | bonic / maco
+gentil | amable
+drôle | divertit
+intelligent | intel·ligent
+timide | tímid
+cheveux | cabells / cabell
+Mon frère est grand. | El meu germà és alt.
+Elle a les cheveux longs. | Té els cabells llargs. / Ella té els cabells llargs.
+Il est drôle et intelligent. | És divertit i intel·ligent. / Ell és divertit i intel·ligent.
+Comment est-elle ? | Com és ella? / Com és?
+Tu es très gentil. | Ets molt amable.
+Je suis un peu timide. | Soc una mica tímid. / Soc una mica tímida.
+
+## Entre amis
+inviter | convidar
+rire | riure
+parler | parlar
+rencontrer | conèixer / trobar
+ensemble | junts
+seul | sol
+secret | secret
+vérité | veritat
+voisin | veí
+confiance | confiança
+Mes amis arrivent bientôt. | Els meus amics arriben aviat.
+Veux-tu venir avec moi ? | Vols venir amb mi?
+Nous rions beaucoup ensemble. | Riem molt junts.
+C'est un secret. | És un secret.
+Dis-moi la vérité. | Digue'm la veritat.
+Tu me manques. | Et trobo a faltar.
+
+## Faire la fête
+fête | festa
+cadeau | regal
+anniversaire | aniversari
+bougie | espelma
+invité | convidat
+vin | vi
+bière | cervesa
+Noël | Nadal
+mariage | casament / boda
+minuit | mitjanit
+Joyeux anniversaire ! | Per molts anys! / Feliç aniversari!
+Merci pour le cadeau. | Gràcies pel regal.
+La fête commence à minuit. | La festa comença a mitjanit.
+Combien d'invités viennent ? | Quants convidats venen?
+Bonne année ! | Feliç any nou! / Bon any!
+Tout le monde danse. | Tothom balla.
+
+## Raconter le passé
+avant | abans
+après | després
+déjà | ja
+jamais | mai
+souvent | sovint
+dernier | últim / darrer
+souvenir | record
+enfance | infància / infantesa
+siècle | segle
+oublier | oblidar
+J'ai mangé une pizza. | He menjat una pizza. / Vaig menjar una pizza.
+Hier, il a plu. | Ahir va ploure. / Va ploure ahir.
+Elle est déjà partie. | Ella ja ha marxat. / Ja ha marxat. / Ja se n'ha anat.
+Je n'ai jamais vu la mer. | No he vist mai el mar. / Mai no he vist el mar.
+Qu'as-tu fait hier ? | Què vas fer ahir?
+Nous étions jeunes. | Érem joves.
+
+## Parler de l'avenir
+bientôt | aviat
+rêve | somni
+projet | projecte
+avenir | futur
+espoir | esperança
+chance | sort
+commencer | començar
+finir | acabar
+changer | canviar
+prochain | pròxim / proper
+Je vais voyager demain. | Demà viatjaré. / Viatjaré demà.
+Que veux-tu faire plus tard ? | Què vols fer més endavant? / Què vols fer més tard?
+J'ai un rêve. | Tinc un somni.
+Bonne chance ! | Bona sort!
+Je veux apprendre une langue. | Vull aprendre una llengua. / Vull aprendre un idioma.
+Elle arrivera bientôt. | Arribarà aviat. / Ella arribarà aviat.
+
+## Donner son avis
+penser | pensar
+croire | creure
+savoir | saber
+vrai | cert / veritable
+faux | fals
+important | important
+idée | idea
+problème | problema
+difficile | difícil
+meilleur | millor
+Je pense que oui. | Crec que sí. / Penso que sí.
+Tu as raison. | Tens raó.
+C'est une bonne idée. | És una bona idea.
+Je ne suis pas d'accord. | No hi estic d'acord. / No estic d'acord.
+Qu'en penses-tu ? | Què en penses?
+Ce n'est pas un problème. | No és un problema. / No és cap problema.
+
+## En cas d'urgence
+urgence | emergència / urgència
+police | policia
+feu | foc
+danger | perill
+voleur | lladre
+accident | accident
+pompier | bomber
+blessé | ferit
+attention | atenció / compte
+vite | de pressa / ràpid
+Appelle la police ! | Truca a la policia!
+On m'a volé mon sac. | M'han robat la bossa.
+Il y a eu un accident. | Hi ha hagut un accident.
+Peux-tu m'aider ? | Em pots ajudar? / Pots ajudar-me?
+C'est dangereux. | És perillós.
+Tout va bien maintenant. | Ara tot va bé. / Tot va bé ara.
+
+## Parler de soi
+= être au présent | soc, ets, és, som, sou, són
+prénom | nom / nom de pila
+nom de famille | cognom
+adresse | adreça
+âge | edat
+adulte | adult
+marié | casat
+célibataire | solter
+fier | orgullós
+patient | pacient
+curieux | curiós
+Nous sommes mariés. | Estem casats. / Nosaltres estem casats. / Som casats. / Nosaltres som casats. / Estem casades.
+Je suis fier de toi. | Estic orgullós de tu. / Estic orgullosa de tu.
+Es-tu célibataire ? | Ets solter? / Ets soltera? / Estàs solter? / Estàs soltera?
+Ils ne sont pas patients. | Ells no són pacients. / No són pacients. / Elles no són pacients. / No tenen paciència.
+Quelle est ton adresse ? | Quina és la teva adreça? / Quina adreça tens?
+C'est un enfant curieux. | És un nen curiós. / És una nena curiosa. / És un infant curiós.
+
+## Ce qu'on possède
+= avoir au présent | tinc, tens, té, tenim, teniu, tenen
+montre | rellotge
+parapluie | paraigua
+lunettes | ulleres
+bague | anell
+portefeuille | cartera / moneder
+miroir | mirall
+lampe | làmpada / llum
+boîte | caixa / capsa
+jouet | joguina
+chose | cosa
+Nous avons une grande maison. | Tenim una casa gran. / Nosaltres tenim una casa gran.
+Elle a de nouvelles lunettes. | Ella té ulleres noves. / Té ulleres noves. / Ella té unes ulleres noves. / Té unes ulleres noves.
+Vous avez beaucoup de choses. | Teniu moltes coses. / Vosaltres teniu moltes coses. / Vostè té moltes coses. / Vostès tenen moltes coses.
+Il n'a pas de montre. | Ell no té rellotge. / No té rellotge. / Ell no té cap rellotge. / No té cap rellotge.
+As-tu un parapluie ? | Tens un paraigua? / Tens paraigua?
+Les enfants ont trop de jouets. | Els nens tenen massa joguines. / Els infants tenen massa joguines.
+
+## Le ménage
+= faire au présent | faig, fas, fa, fem, feu, fan
+nettoyer | netejar
+laver | rentar
+ranger | endreçar / ordenar
+vaisselle | plats / vaixella
+lessive | bugada / roba bruta
+poubelle | escombraries / brossa / cubell de la brossa
+balai | escombra
+savon | sabó
+sol | terra
+poussière | pols
+Que fais-tu ? | Què fas? / Què estàs fent?
+Il fait la vaisselle. | Ell renta els plats. / Renta els plats.
+Nous faisons le ménage le samedi. | Fem neteja els dissabtes. / Nosaltres fem neteja els dissabtes. / Netegem els dissabtes. / Nosaltres netegem els dissabtes. / Netegem la casa els dissabtes. / Nosaltres netegem la casa els dissabtes. / Els dissabtes fem neteja. / Els dissabtes netegem.
+Sors la poubelle. | Treu les escombraries. / Treu la brossa. / Baixa les escombraries. / Baixa la brossa.
+Le sol est propre maintenant. | El terra està net ara. / Ara el terra està net. / El terra és net ara.
+Ils font trop de bruit. | Ells fan massa soroll. / Fan massa soroll.
+
+## Sortir en ville
+= aller au présent | vaig, vas, va, anem, aneu, van
+musée | museu
+parc | parc
+église | església
+bibliothèque | biblioteca
+boulangerie | fleca / forn / forn de pa
+piscine | piscina
+quartier | barri
+bâtiment | edifici
+coin | cantonada / racó
+foule | multitud / gentada
+Où vas-tu ? | On vas?
+Je vais à la bibliothèque. | Vaig a la biblioteca.
+Ils vont au parc avec leur chien. | Ells van al parc amb el seu gos. / Van al parc amb el seu gos. / Ells van al parc amb el gos. / Van al parc amb el gos.
+Allez-vous au musée ? | Aneu al museu? / Va al museu? / Van al museu?
+La boulangerie est au coin de la rue. | La fleca és a la cantonada. / La fleca és a la cantonada del carrer. / El forn és a la cantonada. / La fleca està a la cantonada.
+Elle va au travail à pied. | Ella va a la feina a peu. / Va a la feina a peu. / Ella va a peu a la feina. / Va a peu a la feina. / Ella va a la feina caminant. / Va a la feina caminant. / Ella va caminant a la feina. / Va caminant a la feina.
+
+## Vouloir et choisir
+= vouloir au présent | vull, vols, vol, volem, voleu, volen
+choix | elecció / tria / opció
+choisir | triar / escollir
+envie | ganes / desig
+besoin | necessitat
+différent | diferent
+même | mateix
+autre | altre
+quelque chose | alguna cosa / quelcom
+assez | prou / bastant
+seulement | només / solament
+Que voulez-vous boire ? | Què voleu beure? / Què vol beure? / Què volen beure?
+Il veut changer de travail. | Ell vol canviar de feina. / Vol canviar de feina.
+Nous voulons quelque chose de différent. | Volem alguna cosa diferent. / Nosaltres volem alguna cosa diferent. / Volem una cosa diferent. / Nosaltres volem una cosa diferent. / Volem quelcom diferent. / Nosaltres volem quelcom diferent.
+Je n'ai pas le choix. | No tinc elecció. / No tinc opció. / No tinc cap opció. / No tinc més remei. / No tinc alternativa.
+Ils veulent la même chose. | Ells volen el mateix. / Volen el mateix. / Ells volen la mateixa cosa. / Volen la mateixa cosa.
+Veux-tu un autre verre d'eau ? | Vols un altre got d'aigua?
+
+## Être capable
+= pouvoir au présent | puc, pots, pot, podem, podeu, poden
+essayer | provar / intentar
+réussir | aconseguir / tenir èxit / reeixir
+porter | portar / carregar
+pousser | empènyer
+tirer | estirar
+ouvrir | obrir
+fermer | tancar
+réparer | reparar / arreglar
+possible | possible
+force | força
+Peux-tu ouvrir la fenêtre ? | Pots obrir la finestra?
+Je ne peux pas venir ce soir. | No puc venir aquesta nit. / No puc venir aquest vespre. / Aquesta nit no puc venir. / Aquest vespre no puc venir.
+Nous pouvons essayer encore. | Podem tornar-ho a provar. / Nosaltres podem tornar-ho a provar. / Podem provar-ho una altra vegada. / Nosaltres podem provar-ho una altra vegada. / Podem intentar-ho una altra vegada. / Nosaltres podem intentar-ho una altra vegada. / Podem tornar-ho a intentar. / Nosaltres podem tornar-ho a intentar. / Ho podem tornar a provar.
+Il peut réparer mon vélo. | Ell pot arreglar la meva bicicleta. / Pot arreglar la meva bicicleta. / Ell pot reparar la meva bicicleta. / Pot reparar la meva bicicleta. / Ell pot arreglar la meva bici. / Pot arreglar la meva bici.
+C'est encore possible. | Encara és possible. / És possible encara.
+Pouvez-vous fermer la porte ? | Podeu tancar la porta? / Pot tancar la porta? / Poden tancar la porta?
+
+## Les obligations
+= devoir au présent | he de, has de, ha de, hem de, heu de, han de
+règle | regla / norma
+devoirs | deures
+effort | esforç
+erreur | error / falta / equivocació
+examen | examen
+étudier | estudiar
+attendre | esperar
+aider | ajudar
+interdit | prohibit
+nécessaire | necessari
+Je dois partir maintenant. | He de marxar ara. / Ara he de marxar. / Me n'he d'anar ara. / Ara me n'he d'anar.
+Nous devons étudier ce soir. | Hem d'estudiar aquesta nit. / Nosaltres hem d'estudiar aquesta nit. / Hem d'estudiar aquest vespre. / Nosaltres hem d'estudiar aquest vespre. / Aquesta nit hem d'estudiar. / Aquest vespre hem d'estudiar.
+Il est interdit de fumer ici. | Està prohibit fumar aquí. / És prohibit fumar aquí. / Aquí està prohibit fumar. / Prohibit fumar aquí.
+Tu dois faire un effort. | Has de fer un esforç. / Tu has de fer un esforç. / T'has d'esforçar. / Tu t'has d'esforçar.
+Ce n'est pas nécessaire. | No és necessari. / No cal. / Això no és necessari.
+Ils doivent attendre le bus. | Ells han d'esperar l'autobús. / Han d'esperar l'autobús. / Ells han d'esperar el bus. / Han d'esperar el bus.
+
+## Conversations
+= parler au présent | parlo, parles, parla, parlem, parleu, parlen
+voix | veu
+bavarder | xerrar
+expliquer | explicar
+répéter | repetir
+répondre | respondre / contestar
+demander | preguntar / demanar
+comprendre | entendre / comprendre
+lentement | lentament / a poc a poc
+silence | silenci
+blague | broma / acudit
+Parle plus lentement, s'il te plaît. | Parla més a poc a poc, si us plau. / Parla més lentament, si us plau. / Si us plau, parla més a poc a poc. / Parla més a poc a poc, sisplau.
+Elle parle trois langues. | Ella parla tres llengües. / Parla tres llengües. / Ella parla tres idiomes. / Parla tres idiomes.
+De quoi parlez-vous ? | De què parleu? / De què esteu parlant? / De què parla? / De què parlen?
+Ils parlent au téléphone. | Ells parlen per telèfon. / Parlen per telèfon. / Ells estan parlant per telèfon. / Estan parlant per telèfon.
+Peux-tu m'expliquer cette règle ? | Pots explicar-me aquesta regla? / Em pots explicar aquesta regla? / Em pots explicar aquesta norma? / Pots explicar-me aquesta norma?
+Il ne répond jamais à mes messages. | Ell no respon mai els meus missatges. / No respon mai els meus missatges. / Ell mai respon els meus missatges. / Mai respon els meus missatges. / Ell no respon mai als meus missatges. / No respon mai als meus missatges. / Ell no contesta mai els meus missatges. / No contesta mai els meus missatges.
+
+## Bien manger
+= manger au présent | menjo, menges, menja, mengem, mengeu, mengen
+repas | àpat / menjar
+poulet | pollastre
+pâtes | pasta
+légume | verdura
+haricots | mongetes / fesols
+ail | all
+miel | mel
+glace | gelat
+goût | gust / sabor
+recette | recepta
+Nous mangeons souvent du poulet. | Mengem pollastre sovint. / Nosaltres mengem pollastre sovint. / Sovint mengem pollastre. / Nosaltres sovint mengem pollastre. / Mengem sovint pollastre. / Nosaltres mengem sovint pollastre.
+Elle ne mange pas assez. | Ella no menja prou. / No menja prou. / Ella menja massa poc. / Menja massa poc.
+Tu manges trop vite. | Menges massa de pressa. / Tu menges massa de pressa. / Menges massa ràpid. / Tu menges massa ràpid.
+Ils mangent une glace au chocolat. | Ells mengen un gelat de xocolata. / Mengen un gelat de xocolata. / Ells mengen gelat de xocolata. / Mengen gelat de xocolata. / Ells estan menjant un gelat de xocolata. / Estan menjant un gelat de xocolata.
+C'est la recette de ma grand-mère. | És la recepta de la meva àvia. / Aquesta és la recepta de la meva àvia.
+Mangez-vous des légumes ? | Mengeu verdura? / Mengeu verdures? / Menja verdura? / Menja verdures?
+
+## Allées et venues
+= venir au présent | vinc, vens, ve, venim, veniu, venen
+partir | marxar / anar-se'n / partir
+arriver | arribar
+entrer | entrar
+sortir | sortir
+rester | quedar-se
+monter | pujar
+descendre | baixar
+tomber | caure
+visite | visita
+sortie | sortida
+D'où venez-vous ? | D'on veniu? / D'on sou? / D'on ve? / D'on és vostè?
+Il vient de partir. | Ell acaba de marxar. / Acaba de marxar. / Ell se n'acaba d'anar. / Se n'acaba d'anar. / Ell acaba de sortir. / Acaba de sortir.
+Viens-tu souvent ici ? | Vens sovint aquí? / Vens aquí sovint? / Hi vens sovint?
+Je reste à la maison. | Em quedo a casa. / Jo em quedo a casa.
+Où est la sortie ? | On és la sortida?
+Nos voisins viennent souper. | Els nostres veïns venen a sopar.
+
+## Réfléchir
+= penser au présent | penso, penses, pensa, pensem, penseu, pensen
+esprit | ment / esperit
+raison | raó / motiu
+doute | dubte
+décision | decisió
+exemple | exemple
+opinion | opinió
+imaginer | imaginar / imaginar-se
+décider | decidir
+sûr | segur
+utile | útil
+À quoi penses-tu ? | En què penses? / En què estàs pensant?
+Nous pensons à toi. | Pensem en tu. / Nosaltres pensem en tu. / Estem pensant en tu. / Nosaltres estem pensant en tu.
+Je ne suis pas sûr. | No n'estic segur. / No estic segur. / No n'estic segura. / No estic segura.
+C'est une décision difficile. | És una decisió difícil.
+Donne-moi un exemple. | Dona'm un exemple. / Posa'm un exemple.
+Il pense que c'est facile. | Ell pensa que és fàcil. / Pensa que és fàcil. / Ell creu que és fàcil. / Creu que és fàcil.
+
+## Les relations
+= aimer au présent | estimo, estimes, estima, estimem, estimeu, estimen
+couple | parella
+mari | marit / home
+épouse | esposa / dona / muller
+cousin | cosí
+parents | pares
+baiser | petó
+dispute | baralla / discussió
+pardonner | perdonar
+détester | odiar / detestar
+jaloux | gelós
+Ils s'aiment beaucoup. | Ells s'estimen molt. / S'estimen molt.
+Elle aime son mari. | Ella estima el seu marit. / Estima el seu marit. / Ella s'estima el seu marit. / S'estima el seu marit. / Ella estima el seu home. / Estima el seu home.
+Mes parents habitent loin. | Els meus pares viuen lluny.
+Pourquoi es-tu jaloux ? | Per què estàs gelós? / Per què estàs gelosa? / Per què ets gelós? / Per què ets gelosa?
+Je te pardonne. | Et perdono.
+Nous aimons nos enfants. | Estimem els nostres fills. / Nosaltres estimem els nostres fills. / Ens estimem els nostres fills. / Nosaltres ens estimem els nostres fills.
+
+## Lire et s'informer
+= lire au présent | llegeixo, llegeixes, llegeix, llegim, llegiu, llegeixen
+journal | diari
+nouvelles | notícies
+page | pàgina
+auteur | autor
+roman | novel·la
+titre | títol
+lettre | carta
+phrase | frase / oració
+intéressant | interessant
+fin | final / fi
+Je lis le journal chaque matin. | Llegeixo el diari cada matí. / Cada matí llegeixo el diari.
+Que lisez-vous ? | Què llegiu? / Què esteu llegint? / Què llegeix? / Què llegeixen?
+Ce roman est très intéressant. | Aquesta novel·la és molt interessant.
+Il lit une histoire à sa fille. | Ell llegeix una història a la seva filla. / Llegeix una història a la seva filla. / Ell llegeix un conte a la seva filla. / Llegeix un conte a la seva filla. / Ell li llegeix un conte a la seva filla. / Li llegeix un conte a la seva filla.
+Je n'aime pas la fin du film. | No m'agrada el final de la pel·lícula.
+As-tu lu les nouvelles ? | Has llegit les notícies?
+
+## Écrire et créer
+= écrire au présent | escric, escrius, escriu, escrivim, escriviu, escriuen
+artiste | artista
+peinture | pintura / quadre
+dessin | dibuix
+dessiner | dibuixar
+peindre | pintar
+poème | poema
+crayon | llapis
+cahier | quadern / llibreta
+créer | crear
+œuvre | obra / obra d'art
+Elle écrit un livre. | Ella escriu un llibre. / Escriu un llibre. / Ella està escrivint un llibre. / Està escrivint un llibre.
+Nous écrivons à nos amis. | Escrivim als nostres amics. / Nosaltres escrivim als nostres amics. / Estem escrivint als nostres amics. / Nosaltres estem escrivint als nostres amics.
+Comment écris-tu ce mot ? | Com escrius aquesta paraula? / Com s'escriu aquesta paraula?
+Mon fils dessine très bien. | El meu fill dibuixa molt bé.
+Cette peinture est célèbre. | Aquesta pintura és famosa. / Aquest quadre és famós. / Aquesta pintura és cèlebre.
+J'ai besoin d'un crayon et de papier. | Necessito un llapis i paper.
+
+## Les sciences
+= savoir au présent | sé, saps, sap, sabem, sabeu, saben
+science | ciència
+scientifique | científic
+recherche | recerca / investigació
+découvrir | descobrir
+expérience | experiment
+planète | planeta
+espace | espai
+énergie | energia
+résultat | resultat
+preuve | prova
+Je ne sais pas. | No ho sé.
+Savez-vous où il est ? | Sabeu on és? / Sap on és? / Saben on és? / Sabeu on és ell?
+Elle sait tout. | Ella ho sap tot. / Ho sap tot. / Ella sap tot. / Sap tot.
+La Terre est une planète. | La Terra és un planeta.
+Les scientifiques cherchent une réponse. | Els científics busquen una resposta. / Els científics cerquen una resposta.
+Nous savons la vérité. | Sabem la veritat. / Nosaltres sabem la veritat.
+
+## La justice
+= dire au présent | dic, dius, diu, diem, dieu, diuen
+loi | llei
+juge | jutge
+avocat | advocat
+prison | presó
+crime | crim / delicte
+témoin | testimoni
+mensonge | mentida
+coupable | culpable
+innocent | innocent
+droit | dret
+Que dis-tu ? | Què dius? / Què estàs dient?
+Ils disent la vérité. | Ells diuen la veritat. / Diuen la veritat.
+Le témoin dit qu'il est innocent. | El testimoni diu que és innocent. / El testimoni diu que ell és innocent.
+La loi est la même pour tous. | La llei és la mateixa per a tothom. / La llei és igual per a tothom. / La llei és la mateixa per a tots. / La llei és igual per a tots.
+J'ai besoin d'un avocat. | Necessito un advocat.
+Tu as le droit de dire non. | Tens dret a dir que no. / Tu tens dret a dir que no. / Tens dret a dir no. / Tu tens dret a dir no. / Tens el dret de dir no. / Tu tens el dret de dir no. / Tens el dret de dir que no. / Tu tens el dret de dir que no.
+
+## Autour du monde
+= connaître au présent | conec, coneixes, coneix, coneixem, coneixeu, coneixen
+peuple | poble
+culture | cultura
+tradition | tradició
+capitale | capital
+village | poble / poblet / vila
+désert | desert
+côte | costa
+nord | nord
+sud | sud
+célèbre | famós / cèlebre
+Connais-tu cette ville ? | Coneixes aquesta ciutat?
+Nous ne connaissons personne ici. | No coneixem ningú aquí. / Nosaltres no coneixem ningú aquí. / Aquí no coneixem ningú.
+Quelle est la capitale de ce pays ? | Quina és la capital d'aquest país?
+Il connaît bien la culture italienne. | Ell coneix bé la cultura italiana. / Coneix bé la cultura italiana. / Ell coneix molt bé la cultura italiana. / Coneix molt bé la cultura italiana.
+Le village est au nord. | El poble és al nord. / El poble està al nord.
+C'est une vieille tradition. | És una tradició antiga. / És una vella tradició. / És una antiga tradició.
+
+## Prendre son temps
+= prendre au présent | agafo / prenc, agafes / prens, agafa / pren, agafem / prenem, agafeu / preneu, agafen / prenen
+temps | temps
+moment | moment / instant
+pause | pausa / descans
+horloge | rellotge
+calendrier | calendari
+début | començament / principi / inici
+prêt | llest / preparat / a punt
+lent | lent
+presque | gairebé / quasi
+parfois | de vegades / a vegades
+Prends ton temps. | Pren-t'ho amb calma. / No tinguis pressa. / Pren-te el teu temps.
+Nous prenons une pause. | Fem una pausa. / Nosaltres fem una pausa. / Fem un descans. / Nosaltres fem un descans.
+Es-tu prêt ? | Estàs llest? / Estàs llesta? / Estàs a punt? / Estàs preparat? / Estàs preparada?
+Il prend toujours le même chemin. | Ell sempre agafa el mateix camí. / Sempre agafa el mateix camí. / Ell agafa sempre el mateix camí. / Agafa sempre el mateix camí. / Ell sempre pren el mateix camí. / Sempre pren el mateix camí.
+Il est presque midi. | És gairebé migdia. / Són gairebé les dotze. / És quasi migdia. / Gairebé és migdia.
+Je n'ai pas le temps aujourd'hui. | No tinc temps avui. / Avui no tinc temps.
+
+## La mémoire
+= se souvenir au présent | recordo, recordes, recorda, recordem, recordeu, recorden
+passé | passat
+image | imatge
+détail | detall
+visage | cara / rostre
+date | data
+liste | llista
+parfait | perfecte
+mauvais | dolent / mal
+clair | clar
+exactement | exactament
+Te souviens-tu de moi ? | Et recordes de mi? / Em recordes?
+Je ne me souviens pas de son nom. | No recordo el seu nom. / No em recordo del seu nom.
+J'ai une bonne mémoire. | Tinc bona memòria. / Tinc una bona memòria.
+Il se souvient de chaque détail. | Ell recorda cada detall. / Recorda cada detall. / Ell recorda tots els detalls. / Recorda tots els detalls. / Ell es recorda de cada detall. / Es recorda de cada detall.
+Fais une liste. | Fes una llista.
+C'est exactement ce que je veux. | És exactament el que vull. / Això és exactament el que vull.
+
+## Bien dormir
+= dormir au présent | dormo, dorms, dorm, dormim, dormiu, dormen
+sommeil | son
+cauchemar | malson
+sieste | migdiada
+réveil | despertador
+se réveiller | despertar-se
+se reposer | descansar / reposar
+rêver | somiar
+drap | llençol
+profond | profund
+sombre | fosc
+Dors-tu bien ? | Dorms bé?
+Les enfants dorment encore. | Els nens encara dormen. / Els nens dormen encara. / Els infants encara dormen.
+J'ai sommeil. | Tinc son.
+Nous dormons dans la même chambre. | Dormim a la mateixa habitació. / Nosaltres dormim a la mateixa habitació. / Dormim en la mateixa habitació. / Nosaltres dormim en la mateixa habitació.
+Il fait sombre dehors. | Fora és fosc. / És fosc fora. / Fora està fosc. / És fosc a fora. / A fora és fosc.
+Elle dort peu en été. | Ella dorm poc a l'estiu. / Dorm poc a l'estiu. / Ella a l'estiu dorm poc. / A l'estiu dorm poc. / Ella no dorm gaire a l'estiu. / No dorm gaire a l'estiu.
+
+## Souvenirs de voyage
+= voyager au passé composé | vaig viatjar / he viatjat, vas viatjar / has viatjat, va viatjar / ha viatjat, vam viatjar / hem viatjat, vau viatjar / heu viatjat, van viatjar / han viatjat
+touriste | turista
+carte postale | postal
+paysage | paisatge
+appareil photo | càmera / càmera de fotos
+guide touristique | guia / guia turístic
+aventure | aventura
+château | castell
+sable | sorra / arena
+visiter | visitar
+magnifique | magnífic
+Nous avons voyagé tout l'été. | Vam viatjar tot l'estiu. / Nosaltres vam viatjar tot l'estiu. / Hem viatjat tot l'estiu. / Nosaltres hem viatjat tot l'estiu.
+As-tu visité le château ? | Vas visitar el castell? / Has visitat el castell?
+Le paysage était magnifique. | El paisatge era magnífic. / El paisatge era preciós.
+J'ai envoyé une carte postale. | Vaig enviar una postal. / He enviat una postal.
+Ils ont voyagé en train. | Ells van viatjar amb tren. / Van viatjar amb tren. / Ells van viatjar en tren. / Van viatjar en tren. / Ells han viatjat amb tren. / Han viatjat amb tren. / Ells han viatjat en tren. / Han viatjat en tren.
+Il y avait beaucoup de touristes. | Hi havia molts turistes.
+
+## Un repas mémorable
+= manger au passé composé | vaig menjar / he menjat, vas menjar / has menjat, va menjar / ha menjat, vam menjar / hem menjat, vau menjar / heu menjat, van menjar / han menjat
+nappe | estovalles
+bouteille | ampolla
+crevette | gamba
+champignon | bolet / xampinyó
+fruit | fruita
+tarte | tarta / pastís
+piquant | picant
+sucré | dolç
+salé | salat
+cru | cru
+Qu'avez-vous mangé hier soir ? | Què vau menjar ahir a la nit? / Què va menjar ahir a la nit? / Què vau menjar anit? / Què vau sopar ahir a la nit?
+Elle a tout mangé. | Ella s'ho va menjar tot. / S'ho va menjar tot. / Ella s'ho ha menjat tot. / S'ho ha menjat tot. / Ella ho va menjar tot. / Ho va menjar tot. / Ella ho ha menjat tot. / Ho ha menjat tot.
+La soupe était trop salée. | La sopa era massa salada. / La sopa estava massa salada.
+Nous avons bu une bonne bouteille. | Vam beure una bona ampolla. / Nosaltres vam beure una bona ampolla. / Hem begut una bona ampolla. / Nosaltres hem begut una bona ampolla. / Ens vam beure una bona ampolla.
+Je n'ai jamais mangé de poisson cru. | No he menjat mai peix cru. / Mai he menjat peix cru. / Mai no he menjat peix cru.
+Ce plat est trop piquant pour moi. | Aquest plat és massa picant per a mi. / Aquest plat és massa picant per mi.
+
+## La fin de semaine dernière
+= aller au passé composé | vaig anar / he anat, vas anar / has anat, va anar / ha anat, vam anar / hem anat, vau anar / heu anat, van anar / han anat
+fin de semaine | cap de setmana
+cinéma | cinema
+concert | concert
+spectacle | espectacle
+pique-nique | pícnic
+promenade | passeig
+campagne | camp
+ferme | granja
+amusant | divertit
+ennuyeux | avorrit
+Où es-tu allé samedi ? | On vas anar dissabte? / On has anat dissabte?
+Nous sommes allés au cinéma. | Vam anar al cinema. / Nosaltres vam anar al cinema. / Hem anat al cinema. / Nosaltres hem anat al cinema.
+Le concert était très long. | El concert va ser molt llarg. / El concert era molt llarg.
+Elle est allée chez sa sœur. | Ella va anar a casa de la seva germana. / Va anar a casa de la seva germana. / Ella ha anat a casa de la seva germana. / Ha anat a casa de la seva germana.
+On s'est bien amusés. | Ens ho vam passar bé. / Ens ho vam passar molt bé. / Ens hem divertit molt. / Ens vam divertir molt. / Ens ho hem passat bé.
+Ils sont allés à la campagne. | Ells van anar al camp. / Van anar al camp. / Ells han anat al camp. / Han anat al camp.
+
+## Faire des courses
+= acheter au passé composé | vaig comprar / he comprat, vas comprar / has comprat, va comprar / ha comprat, vam comprar / hem comprat, vau comprar / heu comprat, van comprar / han comprat
+client | client
+vendeur | venedor
+caisse | caixa
+reçu | rebut / tiquet
+rabais | descompte / rebaixa
+taille | talla / mida
+qualité | qualitat
+panier | cistell / cistella
+échanger | canviar / intercanviar
+gratuit | gratuït / gratis
+J'ai acheté un nouveau manteau. | Vaig comprar un abric nou. / He comprat un abric nou. / M'he comprat un abric nou.
+Qu'as-tu acheté ? | Què vas comprar? / Què has comprat?
+Avez-vous une plus petite taille ? | Té una talla més petita? / Teniu una talla més petita? / Tenen una talla més petita?
+Nous avons payé en argent comptant. | Vam pagar en efectiu. / Nosaltres vam pagar en efectiu. / Hem pagat en efectiu. / Nosaltres hem pagat en efectiu.
+Elle a perdu le reçu. | Ella va perdre el rebut. / Va perdre el rebut. / Ella ha perdut el rebut. / Ha perdut el rebut. / Ella ha perdut el tiquet. / Ha perdut el tiquet. / Ella va perdre el tiquet. / Va perdre el tiquet.
+C'était gratuit. | Era gratuït. / Era gratis. / Va ser gratis.
+
+## Ce que j'ai vu
+= voir au passé composé | vaig veure / he vist, vas veure / has vist, va veure / ha vist, vam veure / hem vist, vau veure / heu vist, van veure / han vist
+voir | veure
+montrer | mostrar / ensenyar
+chercher | buscar / cercar
+trouver | trobar
+ombre | ombra
+lumière | llum
+fantôme | fantasma
+étrange | estrany
+quelqu'un | algú
+personne | persona
+As-tu vu mes clés ? | Has vist les meves claus? / Vas veure les meves claus?
+Nous avons vu un ours dans la forêt. | Vam veure un os al bosc. / Nosaltres vam veure un os al bosc. / Hem vist un os al bosc. / Nosaltres hem vist un os al bosc.
+Je n'ai rien vu. | No vaig veure res. / No he vist res.
+Il a trouvé un chat. | Ell va trobar un gat. / Va trobar un gat. / Ell ha trobat un gat. / Ha trobat un gat.
+Quelqu'un est venu ce matin. | Algú ha vingut aquest matí. / Aquest matí ha vingut algú.
+Montre-moi la photo. | Ensenya'm la foto. / Mostra'm la foto.
+
+## Les études
+= apprendre au passé composé | vaig aprendre / he après, vas aprendre / has après, va aprendre / ha après, vam aprendre / hem après, vau aprendre / heu après, van aprendre / han après
+université | universitat
+cours | classe / curs
+diplôme | títol / diploma
+note | nota
+mathématiques | matemàtiques
+géographie | geografia
+enseigner | ensenyar
+compter | comptar
+dictionnaire | diccionari
+grammaire | gramàtica
+J'ai appris beaucoup de mots. | Vaig aprendre moltes paraules. / He après moltes paraules.
+Où avez-vous appris l'anglais ? | On vau aprendre anglès? / On heu après anglès? / On va aprendre anglès? / On ha après anglès?
+Elle a eu une bonne note. | Ella va treure una bona nota. / Va treure una bona nota. / Ella ha tret una bona nota. / Ha tret una bona nota. / Ella va tenir una bona nota. / Va tenir una bona nota.
+Il a étudié la musique. | Ell va estudiar música. / Va estudiar música. / Ell ha estudiat música. / Ha estudiat música.
+Nous avons fini nos devoirs. | Hem acabat els deures. / Nosaltres hem acabat els deures. / Vam acabar els deures. / Nosaltres vam acabar els deures. / Hem acabat els nostres deures. / Nosaltres hem acabat els nostres deures.
+La grammaire n'est pas facile. | La gramàtica no és fàcil.
+
+## Petits malheurs
+= perdre au passé composé | vaig perdre / he perdut, vas perdre / has perdut, va perdre / ha perdut, vam perdre / hem perdut, vau perdre / heu perdut, van perdre / han perdut
+casser | trencar
+brûler | cremar
+pleurer | plorar
+crier | cridar
+oubli | oblit
+sang | sang
+blessure | ferida
+vide | buit
+plein | ple
+mouillé | mullat / moll
+Il a perdu son téléphone. | Ell va perdre el telèfon. / Va perdre el telèfon. / Ell ha perdut el telèfon. / Ha perdut el telèfon. / Ell va perdre el seu telèfon. / Va perdre el seu telèfon. / Ell ha perdut el seu telèfon. / Ha perdut el seu telèfon.
+J'ai cassé un verre. | Vaig trencar un got. / He trencat un got.
+Nous avons manqué le train. | Vam perdre el tren. / Nosaltres vam perdre el tren. / Hem perdut el tren. / Nosaltres hem perdut el tren.
+Pourquoi pleures-tu ? | Per què plores? / Per què estàs plorant?
+Le frigo est vide. | La nevera és buida. / La nevera està buida.
+Ils ont perdu le match. | Ells van perdre el partit. / Van perdre el partit. / Ells han perdut el partit. / Han perdut el partit.
+
+## Quand j'étais petit
+= être à l'imparfait | era, eres, era, érem, éreu, eren
+adolescent | adolescent
+naissance | naixement
+grandir | créixer
+poupée | nina
+conte | conte
+roi | rei
+reine | reina
+sage | obedient / bon minyó
+paresseux | gandul / mandrós
+bruyant | sorollós
+J'étais un enfant timide. | Era un nen tímid. / Jo era un nen tímid. / Era una nena tímida. / Jo era una nena tímida.
+Où étiez-vous hier ? | On éreu ahir? / On era ahir? / On eren ahir?
+Notre école était très petite. | La nostra escola era molt petita.
+Ils étaient toujours ensemble. | Ells sempre estaven junts. / Sempre estaven junts. / Ells estaven sempre junts. / Estaven sempre junts. / Ells sempre anaven junts. / Sempre anaven junts.
+Il était une fois un roi. | Hi havia una vegada un rei. / Una vegada hi havia un rei.
+Tu étais plus calme avant. | Abans eres més tranquil. / Tu abans eres més tranquil. / Eres més tranquil abans. / Tu eres més tranquil abans. / Abans eres més tranquil·la.
+
+## Comme avant
+= avoir à l'imparfait | tenia, tenies, tenia, teníem, teníeu, tenien
+habitude | costum / hàbit
+époque | època
+guerre | guerra
+paix | pau
+usine | fàbrica
+radio | ràdio
+moderne | modern
+ancien | antic
+pauvre | pobre
+riche | ric
+Nous avions un petit jardin. | Teníem un jardí petit. / Nosaltres teníem un jardí petit. / Teníem un petit jardí. / Nosaltres teníem un petit jardí.
+Il avait les cheveux longs. | Ell tenia els cabells llargs. / Tenia els cabells llargs. / Ell tenia el cabell llarg. / Tenia el cabell llarg.
+J'avais peur du noir. | Tenia por de la foscor. / Jo tenia por de la foscor. / Em feia por la foscor.
+Mes grands-parents avaient une ferme. | Els meus avis tenien una granja.
+La vie était plus simple. | La vida era més senzilla. / La vida era més simple.
+Tu avais raison. | Tenies raó. / Tu tenies raó.
+
+## Jeux d'enfants
+= jouer à l'imparfait | jugava, jugaves, jugava, jugàvem, jugàveu, jugaven
+jeu | joc
+corde | corda
+sauter | saltar
+cacher | amagar
+attraper | atrapar / agafar
+lancer | llançar / tirar
+gagnant | guanyador
+tour | torn
+dehors | a fora / fora
+dedans | a dins / dins
+Nous jouions dehors tous les jours. | Jugàvem a fora cada dia. / Nosaltres jugàvem a fora cada dia. / Jugàvem fora cada dia. / Nosaltres jugàvem fora cada dia. / Jugàvem a fora tots els dies. / Nosaltres jugàvem a fora tots els dies. / Cada dia jugàvem a fora.
+C'est ton tour. | És el teu torn. / Et toca a tu.
+Il jouait avec ses cousins. | Ell jugava amb els seus cosins. / Jugava amb els seus cosins.
+Lance-moi le ballon. | Llança'm la pilota. / Tira'm la pilota. / Passa'm la pilota.
+Les chats dormaient dedans. | Els gats dormien a dins. / Els gats dormien dins.
+Qui est le gagnant ? | Qui és el guanyador?
+
+## Prochain voyage
+= voyager au futur | viatjaré, viatjaràs, viatjarà, viatjarem, viatjareu, viatjaran
+réserver | reservar
+itinéraire | itinerari
+sac à dos | motxilla
+tente | tenda
+camping | càmping
+randonnée | excursió / caminada
+vague | onada / ona
+visa | visat
+étape | etapa
+retour | tornada / retorn
+Un jour, je voyagerai en Italie. | Un dia viatjaré a Itàlia. / Algun dia viatjaré a Itàlia. / Un dia viatjaré per Itàlia.
+Nous dormirons sous la tente. | Dormirem a la tenda. / Nosaltres dormirem a la tenda. / Dormirem en una tenda. / Nosaltres dormirem en una tenda. / Dormirem sota la tenda. / Nosaltres dormirem sota la tenda.
+Quand partiras-tu ? | Quan marxaràs? / Quan te n'aniràs? / Quan sortiràs?
+Ils voyageront pendant six mois. | Ells viatjaran durant sis mesos. / Viatjaran durant sis mesos. / Ells viatjaran sis mesos. / Viatjaran sis mesos.
+Il faut réserver l'hôtel. | Cal reservar l'hotel. / Hem de reservar l'hotel. / S'ha de reservar l'hotel.
+Mon sac à dos est trop lourd. | La meva motxilla pesa massa. / La meva motxilla és massa pesada.
+
+## La carrière
+= travailler au futur | treballaré, treballaràs, treballarà, treballarem, treballareu, treballaran
+entreprise | empresa
+employé | empleat / treballador
+salaire | sou / salari
+contrat | contracte
+entrevue | entrevista
+succès | èxit
+ingénieur | enginyer
+infirmière | infermera
+retraite | jubilació
+chômage | atur
+Elle travaillera à l'hôpital. | Ella treballarà a l'hospital. / Treballarà a l'hospital.
+J'ai une entrevue lundi. | Tinc una entrevista dilluns. / Dilluns tinc una entrevista.
+Nous travaillerons ensemble. | Treballarem junts. / Nosaltres treballarem junts. / Treballarem juntes. / Nosaltres treballarem juntes. / Treballarem plegats. / Nosaltres treballarem plegats.
+Le salaire est trop bas. | El sou és massa baix. / El salari és massa baix.
+Il veut devenir ingénieur. | Ell vol ser enginyer. / Vol ser enginyer. / Ell vol esdevenir enginyer. / Vol esdevenir enginyer.
+Cette entreprise a cent employés. | Aquesta empresa té cent empleats. / Aquesta empresa té cent treballadors.
+
+## Prévisions
+= être au futur | seré, seràs, serà, serem, sereu, seran
+orage | tempesta
+éclair | llampec / llamp
+brouillard | boira
+température | temperatura
+degré | grau
+automne | tardor
+saison | estació
+humide | humit
+sec | sec
+arc-en-ciel | arc de Sant Martí / arc iris
+Il fera beau demain. | Demà farà bon temps. / Farà bon temps demà. / Demà farà bo.
+Je serai là à huit heures. | Seré allà a les vuit. / Hi seré a les vuit. / A les vuit seré allà.
+L'hiver sera long. | L'hivern serà llarg.
+Nous serons en vacances en juillet. | Estarem de vacances al juliol. / Nosaltres estarem de vacances al juliol. / Serem de vacances al juliol. / Nosaltres serem de vacances al juliol. / Al juliol estarem de vacances. / Estarem de vacances el juliol. / Nosaltres estarem de vacances el juliol.
+Il y aura un orage ce soir. | Aquesta nit hi haurà una tempesta. / Aquest vespre hi haurà una tempesta. / Hi haurà una tempesta aquesta nit. / Hi haurà una tempesta aquest vespre. / Aquesta nit hi haurà tempesta.
+L'automne est ma saison préférée. | La tardor és la meva estació preferida.
+
+## La technologie
+= avoir au futur | tindré, tindràs, tindrà, tindrem, tindreu, tindran
+machine | màquina
+robot | robot
+clavier | teclat
+fichier | fitxer / arxiu
+logiciel | programa / programari
+imprimer | imprimir
+télécharger | descarregar / baixar
+allumer | encendre
+éteindre | apagar
+invention | invent / invenció
+Bientôt, nous aurons un robot. | Aviat tindrem un robot. / Tindrem un robot aviat. / Nosaltres tindrem un robot aviat.
+Éteins ton téléphone. | Apaga el telèfon. / Apaga el teu telèfon. / Apaga el mòbil.
+Je n'arrive pas à ouvrir le fichier. | No puc obrir el fitxer. / No aconsegueixo obrir el fitxer. / No puc obrir l'arxiu.
+Il aura un nouvel ordinateur. | Ell tindrà un ordinador nou. / Tindrà un ordinador nou. / Ell tindrà un nou ordinador. / Tindrà un nou ordinador.
+Peux-tu imprimer cette page ? | Pots imprimir aquesta pàgina?
+La machine fait un bruit étrange. | La màquina fa un soroll estrany.
+
+## Les rendez-vous
+= venir au futur | vindré, vindràs, vindrà, vindrem, vindreu, vindran
+rendez-vous | cita
+invitation | invitació
+accepter | acceptar
+refuser | rebutjar / refusar
+annuler | cancel·lar / anul·lar
+confirmer | confirmar
+promettre | prometre
+excuse | excusa
+libre | lliure / disponible
+ponctuel | puntual
+Viendras-tu à la fête ? | Vindràs a la festa?
+Je viendrai avec plaisir. | Vindré amb molt de gust. / Vindré amb gust. / Vindré encantat. / Vindré encantada.
+Nous devons annuler le rendez-vous. | Hem de cancel·lar la cita. / Nosaltres hem de cancel·lar la cita. / Hem d'anul·lar la cita. / Nosaltres hem d'anul·lar la cita.
+Es-tu libre vendredi soir ? | Estàs lliure divendres a la nit? / Ets lliure divendres a la nit? / Estàs lliure divendres al vespre? / Ets lliure divendres al vespre?
+Ils viendront plus tard. | Ells vindran més tard. / Vindran més tard.
+Je te le promets. | T'ho prometo.
+
+## Les bonnes résolutions
+= faire au futur | faré, faràs, farà, farem, fareu, faran
+arrêter | parar / deixar de
+améliorer | millorar
+fumer | fumar
+maigrir | aprimar-se / perdre pes
+économiser | estalviar
+exercice | exercici
+objectif | objectiu
+sain | sa / saludable
+poids | pes
+progrès | progrés
+Cette année, je ferai du sport. | Aquest any faré esport. / Enguany faré esport.
+Il a arrêté de fumer. | Ell ha deixat de fumar. / Ha deixat de fumar. / Ell va deixar de fumar. / Va deixar de fumar.
+Nous ferons mieux la prochaine fois. | Ho farem millor la pròxima vegada. / Nosaltres ho farem millor la pròxima vegada. / La pròxima vegada ho farem millor. / Ho farem millor la propera vegada. / Nosaltres ho farem millor la propera vegada.
+Tu as fait beaucoup de progrès. | Has fet molts progressos. / Tu has fet molts progressos. / Has progressat molt. / Tu has progressat molt. / Has millorat molt. / Tu has millorat molt.
+Que feras-tu après l'école ? | Què faràs després de l'escola? / Què faràs després de classe?
+Je veux économiser de l'argent. | Vull estalviar diners. / Vull estalviar.
+
+## Trouver un logement
+= vouloir au conditionnel | voldria, voldries, voldria, voldríem, voldríeu, voldrien
+appartement | apartament / pis
+loyer | lloguer
+propriétaire | propietari
+déménager | mudar-se / traslladar-se
+meuble | moble
+mur | paret / mur
+toit | teulada / sostre
+escalier | escala
+salon | sala d'estar / saló
+confortable | còmode / confortable
+Je voudrais un appartement plus grand. | Voldria un apartament més gran. / Voldria un pis més gran. / M'agradaria un apartament més gran.
+Combien coûte le loyer ? | Quant costa el lloguer? / Quant és el lloguer? / Quant val el lloguer?
+Nous voudrions déménager bientôt. | Voldríem mudar-nos aviat. / Nosaltres voldríem mudar-nos aviat. / Ens voldríem mudar aviat. / Voldríem traslladar-nos aviat. / Nosaltres voldríem traslladar-nos aviat.
+Ce fauteuil est très confortable. | Aquesta butaca és molt còmoda. / Aquest sofà és molt còmode. / Aquesta butaca és molt confortable.
+Voudriez-vous visiter la maison ? | Voldria visitar la casa? / Voldríeu visitar la casa? / Voldrien visitar la casa?
+Le salon donne sur le jardin. | La sala d'estar dona al jardí. / El saló dona al jardí.
+
+## Donner des conseils
+= devoir au conditionnel | hauria de, hauries de, hauria de, hauríem de, hauríeu de, haurien de
+conseil | consell
+solution | solució
+avantage | avantatge
+risque | risc
+éviter | evitar
+proposer | proposar / suggerir
+prudent | prudent
+honnête | honest / honrat
+inutile | inútil
+plutôt | més aviat
+Tu devrais dormir plus. | Hauries de dormir més. / Tu hauries de dormir més.
+Nous devrions partir tôt. | Hauríem de marxar d'hora. / Nosaltres hauríem de marxar d'hora. / Hauríem de sortir d'hora. / Nosaltres hauríem de sortir d'hora. / Hauríem de marxar aviat. / Nosaltres hauríem de marxar aviat.
+Il devrait voir un médecin. | Ell hauria d'anar al metge. / Hauria d'anar al metge. / Ell hauria de veure un metge. / Hauria de veure un metge.
+C'est un bon conseil. | És un bon consell.
+Ne prends pas de risques. | No corris riscos. / No prenguis riscos. / No t'arrisquis.
+Il y a toujours une solution. | Sempre hi ha una solució. / Hi ha sempre una solució.
+
+## L'argent
+= pouvoir au conditionnel | podria, podries, podria, podríem, podríeu, podrien
+dette | deute
+prêt bancaire | préstec
+impôt | impost
+pièce de monnaie | moneda
+prêter | prestar / deixar
+rendre | tornar / retornar
+dépenser | gastar
+gaspiller | malgastar
+budget | pressupost
+valeur | valor
+Pourrais-tu me prêter dix dollars ? | Em podries prestar deu dòlars? / Podries prestar-me deu dòlars? / Em podries deixar deu dòlars? / Podries deixar-me deu dòlars?
+Nous dépensons trop. | Gastem massa. / Nosaltres gastem massa. / Gastem massa diners. / Nosaltres gastem massa diners.
+Je te rendrai l'argent demain. | Et tornaré els diners demà. / Demà et tornaré els diners.
+On pourrait acheter une voiture. | Podríem comprar un cotxe. / Nosaltres podríem comprar un cotxe. / Es podria comprar un cotxe.
+Les impôts sont élevés. | Els impostos són alts. / Els impostos són elevats.
+Ne gaspille pas ton argent. | No malgastis els teus diners. / No malgastis els diners.
+
+## Si seulement
+= être au conditionnel | seria, series, seria, seríem, seríeu, serien
+souhait | desig
+liberté | llibertat
+bonheur | felicitat
+courage | coratge / valor
+destin | destí
+magie | màgia
+impossible | impossible
+réel | real
+si | si
+sans | sense
+Ce serait parfait. | Seria perfecte. / Això seria perfecte.
+Sans toi, je serais perdu. | Sense tu, estaria perdut. / Sense tu, estaria perduda. / Sense tu, jo estaria perdut. / Estaria perdut sense tu.
+Si j'étais riche, je voyagerais. | Si fos ric, viatjaria. / Si jo fos ric, viatjaria. / Si fos rica, viatjaria.
+Rien n'est impossible. | Res no és impossible. / Res és impossible. / No hi ha res impossible.
+Fais un souhait. | Demana un desig. / Fes un desig.
+Nous serions plus heureux ici. | Seríem més feliços aquí. / Nosaltres seríem més feliços aquí. / Aquí seríem més feliços.
+
+## Protéger la planète
+= faire au conditionnel | faria, faries, faria, faríem, faríeu, farien
+environnement | medi ambient
+pollution | contaminació
+climat | clima
+déchets | residus / deixalles
+recycler | reciclar
+protéger | protegir
+air | aire
+plante | planta
+sauvage | salvatge
+survivre | sobreviure
+Que ferais-tu à ma place ? | Què faries al meu lloc? / Què faries tu al meu lloc? / Què faries en el meu lloc?
+Il faut protéger la nature. | Cal protegir la natura. / Hem de protegir la natura. / S'ha de protegir la natura.
+Nous recyclons le papier et le verre. | Reciclem el paper i el vidre. / Nosaltres reciclem el paper i el vidre. / Reciclem paper i vidre. / Nosaltres reciclem paper i vidre.
+L'air est plus pur en montagne. | L'aire és més pur a la muntanya. / A la muntanya l'aire és més pur. / L'aire és més net a la muntanya.
+Je ferais tout pour elle. | Ho faria tot per ella. / Faria qualsevol cosa per ella. / Jo ho faria tot per ella.
+Les plantes ont besoin de lumière. | Les plantes necessiten llum.
+
+## Le bricolage
+= mettre au présent | poso, poses, posa, posem, poseu, posen
+outil | eina
+marteau | martell
+clou | clau
+vis | cargol
+échelle | escala
+colle | cola
+bois | fusta
+métal | metall
+trou | forat
+mesurer | mesurar / amidar
+Je mets le marteau sur la table. | Poso el martell a la taula. / Jo poso el martell a la taula. / Poso el martell sobre la taula. / Jo poso el martell sobre la taula. / Poso el martell damunt la taula. / Jo poso el martell damunt la taula.
+Il nous faut une échelle plus longue. | Necessitem una escala més llarga. / Ens cal una escala més llarga.
+Où mets-tu les vis ? | On poses els cargols?
+Cette table est en bois. | Aquesta taula és de fusta.
+Mesure le mur avant de couper. | Mesura la paret abans de tallar. / Amida la paret abans de tallar.
+J'ai fait un trou dans le mur. | He fet un forat a la paret. / Jo he fet un forat a la paret. / Vaig fer un forat a la paret. / Jo vaig fer un forat a la paret.
+
+## Les animaux sauvages
+= voir au présent | veig, veus, veu, veiem, veieu, veuen
+loup | llop
+renard | guineu / guilla
+lion | lleó
+éléphant | elefant
+singe | mico / simi
+serpent | serp
+tortue | tortuga
+abeille | abella
+papillon | papallona
+araignée | aranya
+Vois-tu le renard derrière l'arbre ? | Veus la guineu darrere l'arbre? / Veus la guineu darrere de l'arbre? / Veus la guilla darrere l'arbre? / Veus la guilla darrere de l'arbre?
+Les lions dorment presque toute la journée. | Els lleons dormen gairebé tot el dia. / Els lleons dormen quasi tot el dia.
+Ma sœur a peur des araignées. | La meva germana té por de les aranyes. / Ma germana té por de les aranyes.
+Un éléphant n'oublie jamais. | Un elefant no oblida mai. / Un elefant mai no oblida.
+Nous voyons des singes dans les arbres. | Veiem micos als arbres. / Nosaltres veiem micos als arbres. / Veiem simis als arbres. / Nosaltres veiem simis als arbres.
+Les abeilles font du miel. | Les abelles fan mel.
+
+## Les cinq sens
+= entendre au présent | sento, sents, sent, sentim, sentiu, senten
+odeur | olor
+son | so
+toucher | tocar
+sentir une odeur | olorar / ensumar
+goûter | tastar
+doux | suau
+dur | dur
+amer | amarg
+lisse | llis
+aveugle | cec
+J'entends un bruit étrange. | Sento un soroll estrany. / Jo sento un soroll estrany.
+Ces fleurs sentent très bon. | Aquestes flors fan molt bona olor.
+Ne touche pas, c'est chaud ! | No ho toquis, està calent! / No ho toquis, crema! / No ho toquis, que crema! / No toquis, està calent! / No toquis, que crema!
+Entends-tu la musique ? | Sents la música?
+Ce café est trop amer. | Aquest cafè és massa amarg.
+Cette couverture est très douce. | Aquesta manta és molt suau.
+
+## Le jardinage
+= donner au présent | dono, dones, dona, donem, doneu, donen
+graine | llavor
+herbe | herba
+feuille | fulla
+racine | arrel
+pelle | pala
+arroser | regar
+planter | plantar
+creuser | cavar / excavar
+mûr | madur
+récolte | collita
+Je donne de l'eau aux plantes. | Dono aigua a les plantes. / Jo dono aigua a les plantes.
+N'oublie pas d'arroser les fleurs. | No t'oblidis de regar les flors. / No oblidis regar les flors. / No oblidis de regar les flors.
+Les tomates sont enfin mûres. | Els tomàquets per fi són madurs. / Per fi els tomàquets són madurs. / Els tomàquets són madurs per fi.
+Nous avons planté un arbre hier. | Vam plantar un arbre ahir. / Nosaltres vam plantar un arbre ahir. / Ahir vam plantar un arbre.
+Cet arbre donne beaucoup de fruits. | Aquest arbre dona molta fruita. / Aquest arbre dona molts fruits. / Aquest arbre fa molta fruita. / Aquest arbre fa molts fruits.
+Les feuilles tombent en automne. | Les fulles cauen a la tardor. / A la tardor cauen les fulles.
+
+## Sur la route
+= conduire au présent | condueixo, condueixes, condueix, conduïm, conduïu, condueixen
+conducteur | conductor
+passager | passatger
+métro | metro
+trottoir | vorera
+feu de circulation | semàfor
+embouteillage | embús / embotellament
+essence | gasolina / benzina
+permis de conduire | carnet de conduir / permís de conduir
+vitesse | velocitat
+roue | roda
+Elle conduit trop vite. | Condueix massa ràpid. / Condueix massa de pressa. / Ella condueix massa ràpid. / Ella condueix massa de pressa.
+Nous sommes pris dans un embouteillage. | Estem atrapats en un embús. / Nosaltres estem atrapats en un embús. / Estem atrapats en un embotellament. / Nosaltres estem atrapats en un embotellament.
+Le feu est rouge, arrête-toi. | El semàfor és vermell, para. / El semàfor és vermell, atura't. / El semàfor està en vermell, para. / El semàfor està en vermell, atura't.
+Conduis-tu pour aller au travail ? | Condueixes per anar a la feina? / Vas a la feina en cotxe? / Vas en cotxe a la feina?
+Il n'y a plus d'essence. | Ja no queda gasolina. / Ja no queda benzina. / No queda gasolina. / No queda benzina. / Ja no hi ha gasolina. / Ja no hi ha benzina.
+J'ai perdu mon permis de conduire. | He perdut el carnet de conduir. / Jo he perdut el carnet de conduir. / He perdut el permís de conduir. / Jo he perdut el permís de conduir. / Vaig perdre el carnet de conduir. / Jo vaig perdre el carnet de conduir. / Vaig perdre el permís de conduir. / Jo vaig perdre el permís de conduir.
+
+## Le caractère
+= devenir au présent | em torno, et tornes, es torna, ens tornem, us torneu, es tornen
+généreux | generós
+égoïste | egoista
+têtu | tossut
+bavard | xerraire
+sérieux | seriós
+modeste | modest
+poli | educat / cortès
+impoli | maleducat
+sensible | sensible
+optimiste | optimista
+Tu deviens aussi têtu que ton père. | Et tornes tan tossut com el teu pare. / Tu et tornes tan tossut com el teu pare. / Et tornes tan tossut com ton pare. / Tu et tornes tan tossut com ton pare. / Et tornes tan tossuda com el teu pare. / Tu et tornes tan tossuda com el teu pare. / Et tornes tan tossuda com ton pare. / Tu et tornes tan tossuda com ton pare.
+Mon oncle est très généreux. | El meu oncle és molt generós. / El meu tiet és molt generós.
+Ne sois pas si égoïste. | No siguis tan egoista.
+Elle est toujours polie. | Sempre és educada. / Sempre és cortesa. / Ella sempre és educada. / Ella sempre és cortesa. / És sempre educada. / És sempre cortesa.
+Avec l'âge, on devient plus sage. | Amb l'edat, un es torna més savi. / Amb l'edat, ens tornem més savis. / Amb l'edat, et tornes més savi.
+Mon voisin est bavard mais gentil. | El meu veí és xerraire però amable.
+
+## La mode
+= porter un vêtement au présent | porto, portes, porta, portem, porteu, porten
+ceinture | cinturó
+cravate | corbata
+botte | bota
+pyjama | pijama
+poche | butxaca
+bouton | botó
+laine | llana
+coton | cotó
+étroit | estret
+large | ample
+Il porte une cravate tous les jours. | Porta corbata cada dia. / Porta corbata tots els dies. / Porta una corbata cada dia. / Porta una corbata tots els dies. / Ell porta corbata cada dia. / Ell porta corbata tots els dies. / Ell porta una corbata cada dia. / Ell porta una corbata tots els dies.
+Ce pantalon est trop étroit. | Aquests pantalons són massa estrets.
+Qu'est-ce que tu portes ce soir ? | Què portes aquest vespre? / Què portes aquesta nit? / Què et poses aquest vespre? / Què et poses aquesta nit?
+Mes clés sont dans ma poche. | Les meves claus són a la butxaca. / Les meves claus són a la meva butxaca. / Tinc les claus a la butxaca.
+J'achète des chaussettes en laine. | Compro mitjons de llana. / Jo compro mitjons de llana.
+Nous portons des bottes en hiver. | Portem botes a l'hivern. / Nosaltres portem botes a l'hivern. / A l'hivern portem botes.
+
+## La salle de bain
+= se laver au présent | em rento, et rentes, es renta, ens rentem, us renteu, es renten
+brosse à dents | raspall de dents
+dentifrice | pasta de dents / dentifrici
+peigne | pinta
+shampoing | xampú
+rasoir | maquineta d'afaitar / navalla d'afaitar
+robinet | aixeta
+baignoire | banyera
+toilettes | lavabo / vàter
+parfum | perfum
+se brosser les dents | raspallar-se les dents / rentar-se les dents
+Je me brosse les dents deux fois par jour. | Em raspallo les dents dues vegades al dia. / Jo em raspallo les dents dues vegades al dia. / Em raspallo les dents dos cops al dia. / Jo em raspallo les dents dos cops al dia. / Em rento les dents dues vegades al dia. / Jo em rento les dents dues vegades al dia. / Em rento les dents dos cops al dia. / Jo em rento les dents dos cops al dia.
+Le robinet est encore ouvert. | L'aixeta encara és oberta. / L'aixeta encara està oberta.
+Lave-toi les mains avant de manger. | Renta't les mans abans de menjar.
+Il n'y a plus de shampoing. | Ja no queda xampú. / No queda xampú. / Ja no hi ha xampú.
+Excusez-moi, où sont les toilettes ? | Perdoni, on són els lavabos? / Disculpi, on són els lavabos? / Perdoni, on és el lavabo? / Disculpi, on és el lavabo?
+Elle se lave les cheveux le matin. | Es renta els cabells al matí. / Es renta el cabell al matí. / Ella es renta els cabells al matí. / Ella es renta el cabell al matí.
+
+## La politique
+= choisir au présent | trio, tries, tria, triem, trieu, trien
+président | president
+gouvernement | govern
+élection | elecció / eleccions
+voter | votar
+citoyen | ciutadà
+manifestation | manifestació
+grève | vaga
+ministre | ministre
+débat | debat
+parti politique | partit polític / partit
+Nous votons dimanche prochain. | Votem diumenge vinent. / Nosaltres votem diumenge vinent. / Votem el diumenge vinent. / Nosaltres votem el diumenge vinent. / Votem diumenge que ve. / Nosaltres votem diumenge que ve. / Diumenge vinent votem.
+Les citoyens choisissent leur président. | Els ciutadans trien el seu president. / Els ciutadans escullen el seu president.
+Le gouvernement a changé. | El govern ha canviat. / El govern va canviar.
+Les employés sont en grève. | Els empleats fan vaga. / Els empleats estan en vaga. / Els treballadors fan vaga. / Els treballadors estan en vaga.
+Qui va gagner l'élection ? | Qui guanyarà les eleccions? / Qui guanyarà l'elecció?
+Le débat commence à vingt heures. | El debat comença a les vuit del vespre. / El debat comença a les vint. / El debat comença a les vuit.
+
+## Le corps en détail
+= se sentir au présent | em trobo / em sento, et trobes / et sents, es troba / es sent, ens trobem / ens sentim, us trobeu / us sentiu, es troben / es senten
+épaule | espatlla
+genou | genoll
+doigt | dit
+dos | esquena
+cou | coll
+ventre | panxa / ventre
+peau | pell
+os | os
+muscle | múscul
+cerveau | cervell
+Je me sens beaucoup mieux. | Em trobo molt millor. / Jo em trobo molt millor. / Em sento molt millor. / Jo em sento molt millor.
+Il s'est cassé le doigt. | S'ha trencat el dit. / Ell s'ha trencat el dit. / Es va trencar el dit. / Ell es va trencar el dit.
+J'ai mal à l'épaule droite. | Em fa mal l'espatlla dreta. / Tinc mal a l'espatlla dreta. / Jo tinc mal a l'espatlla dreta.
+Comment te sens-tu aujourd'hui ? | Com et trobes avui? / Com et sents avui?
+Le cerveau n'est pas un muscle. | El cervell no és un múscul.
+Mon genou me fait mal quand je cours. | Em fa mal el genoll quan corro.
+
+## Rois et chevaliers
+= vivre à l'imparfait | vivia, vivies, vivia, vivíem, vivíeu, vivien
+chevalier | cavaller
+épée | espasa
+soldat | soldat
+bataille | batalla
+empire | imperi
+trésor | tresor
+statue | estàtua
+ruine | ruïna
+couronne | corona
+pierre | pedra
+Le roi vivait dans ce château. | El rei vivia en aquest castell.
+Les chevaliers portaient une épée. | Els cavallers portaven una espasa. / Els cavallers portaven espasa. / Els cavallers duien una espasa. / Els cavallers duien espasa.
+Nous avons visité des ruines anciennes. | Vam visitar unes ruïnes antigues. / Nosaltres vam visitar unes ruïnes antigues. / Vam visitar ruïnes antigues. / Nosaltres vam visitar ruïnes antigues. / Hem visitat unes ruïnes antigues. / Nosaltres hem visitat unes ruïnes antigues. / Hem visitat ruïnes antigues. / Nosaltres hem visitat ruïnes antigues.
+Cette statue a mille ans. | Aquesta estàtua té mil anys.
+Personne n'a trouvé le trésor. | Ningú no ha trobat el tresor. / Ningú ha trobat el tresor. / Ningú no va trobar el tresor.
+Ces soldats vivaient loin de leur famille. | Aquests soldats vivien lluny de la seva família. / Aquests soldats vivien lluny de la família.
+
+## Contes et légendes
+= croire à l'imparfait | creia, creies, creia, crèiem, crèieu, creien
+dragon | drac
+sorcière | bruixa
+prince | príncep
+princesse | princesa
+géant | gegant
+fée | fada
+monstre | monstre
+légende | llegenda
+héros | heroi
+courageux | valent
+Enfant, je croyais aux fées. | De petit, creia en les fades. / De petita, creia en les fades. / Quan era petit, creia en les fades. / Quan era petita, creia en les fades.
+Il était une fois une princesse. | Hi havia una vegada una princesa.
+Le dragon garde le trésor. | El drac guarda el tresor. / El drac vigila el tresor.
+La sorcière habite dans la forêt. | La bruixa viu al bosc.
+Nous croyions à cette légende. | Crèiem en aquesta llegenda. / Nosaltres crèiem en aquesta llegenda.
+Le héros n'avait peur de rien. | L'heroi no tenia por de res.
+
+## Une journée ratée
+= oublier au plus-que-parfait | havia oblidat, havies oblidat, havia oblidat, havíem oblidat, havíeu oblidat, havien oblidat
+panne | avaria
+pneu | pneumàtic
+coincé | encallat / atrapat
+en retard | amb retard / tard
+glisser | relliscar
+renverser | tombar / vessar
+déchirer | estripar / esquinçar
+tache | taca
+malheureusement | malauradament / per desgràcia
+soudain | de sobte / de cop
+J'avais oublié mon parapluie. | Havia oblidat el paraigua. / Jo havia oblidat el paraigua. / Havia oblidat el meu paraigua. / Jo havia oblidat el meu paraigua. / M'havia oblidat el paraigua. / Jo m'havia oblidat el paraigua. / M'havia oblidat el meu paraigua. / Jo m'havia oblidat el meu paraigua.
+La voiture est tombée en panne. | El cotxe s'ha espatllat. / El cotxe es va espatllar. / El cotxe s'ha avariat. / El cotxe ha tingut una avaria.
+J'ai renversé du café sur ma chemise. | He vessat cafè a la camisa. / Jo he vessat cafè a la camisa. / He vessat cafè a la meva camisa. / Jo he vessat cafè a la meva camisa. / He vessat cafè sobre la camisa. / Jo he vessat cafè sobre la camisa. / Vaig vessar cafè a la camisa. / Jo vaig vessar cafè a la camisa. / Vaig vessar cafè a la meva camisa. / Jo vaig vessar cafè a la meva camisa. / Vaig vessar cafè sobre la camisa. / Jo vaig vessar cafè sobre la camisa. / M'he vessat cafè a la camisa. / Jo m'he vessat cafè a la camisa. / M'he vessat cafè a la meva camisa. / Jo m'he vessat cafè a la meva camisa. / M'he vessat cafè sobre la camisa. / Jo m'he vessat cafè sobre la camisa.
+Malheureusement, le train était déjà parti. | Malauradament, el tren ja havia marxat. / Malauradament, el tren ja havia sortit. / Per desgràcia, el tren ja havia marxat. / Per desgràcia, el tren ja havia sortit.
+Elle avait oublié son mot de passe. | Havia oblidat la contrasenya. / Havia oblidat la seva contrasenya. / Ella havia oblidat la contrasenya. / Ella havia oblidat la seva contrasenya. / S'havia oblidat la contrasenya. / S'havia oblidat la seva contrasenya.
+Soudain, il a commencé à pleuvoir. | De sobte, va començar a ploure. / De sobte, ha començat a ploure. / De cop, va començar a ploure. / De cop, ha començat a ploure.
+
+## L'enquête
+= partir au plus-que-parfait | havia marxat, havies marxat, havia marxat, havíem marxat, havíeu marxat, havien marxat
+enquête | investigació
+détective | detectiu
+indice | pista / indici
+suspect | sospitós
+empreinte | empremta
+mystère | misteri
+disparaître | desaparèixer
+suivre | seguir
+avouer | confessar
+victime | víctima
+Le voleur était déjà parti. | El lladre ja havia marxat. / El lladre ja se n'havia anat.
+Le détective cherche des indices. | El detectiu busca pistes. / El detectiu busca indicis. / El detectiu cerca pistes. / El detectiu cerca indicis.
+Le suspect n'a rien dit. | El sospitós no ha dit res. / El sospitós no va dir res.
+Quelqu'un nous suit. | Algú ens segueix.
+À minuit, tous les invités étaient partis. | A mitjanit, tots els convidats havien marxat. / A mitjanit, tots els convidats ja havien marxat.
+Ce mystère reste sans solution. | Aquest misteri continua sense solució. / Aquest misteri queda sense solució. / Aquest misteri segueix sense solució.
+
+## L'opération
+= dire au plus-que-parfait | havia dit, havies dit, havia dit, havíem dit, havíeu dit, havien dit
+chirurgien | cirurgià
+opération | operació
+ambulance | ambulància
+ordonnance | recepta
+piqûre | injecció / punxada
+pansement | tireta / bena / apòsit
+grippe | grip
+guérir | curar-se / guarir
+respirer | respirar
+béquille | crossa
+Le médecin avait dit de rester au lit. | El metge havia dit que em quedés al llit. / El metge havia dit que s'havia de quedar al llit. / El metge havia dit que m'havia de quedar al llit.
+L'opération a duré trois heures. | L'operació ha durat tres hores. / L'operació va durar tres hores.
+L'ambulance arrive dans cinq minutes. | L'ambulància arriba d'aquí a cinc minuts. / L'ambulància arriba en cinc minuts. / L'ambulància arribarà d'aquí a cinc minuts. / L'ambulància arribarà en cinc minuts.
+Respirez lentement par le nez. | Respiri lentament pel nas. / Respiri a poc a poc pel nas. / Respireu lentament pel nas. / Respireu a poc a poc pel nas.
+J'ai besoin d'une ordonnance. | Necessito una recepta. / Jo necessito una recepta. / Em cal una recepta.
+Il a la grippe depuis lundi. | Té la grip des de dilluns. / Té grip des de dilluns. / Ell té la grip des de dilluns. / Ell té grip des de dilluns.
+
+## Les liens familiaux
+= voir au plus-que-parfait | havia vist, havies vist, havia vist, havíem vist, havíeu vist, havien vist
+neveu | nebot
+beau-père | sogre / padrastre
+belle-mère | sogra / madrastra
+jumeau | bessó
+ancêtre | avantpassat
+nièce | neboda
+héritage | herència
+veuf | vidu
+adopter | adoptar
+ressembler | assemblar-se
+Je n'avais jamais vu mon neveu. | No havia vist mai el meu nebot. / Jo no havia vist mai el meu nebot. / Mai no havia vist el meu nebot. / Jo mai no havia vist el meu nebot.
+Ma nièce ressemble à sa grand-mère. | La meva neboda s'assembla a la seva àvia. / La meva neboda s'assembla a l'àvia.
+Les jumeaux ont la même voix. | Els bessons tenen la mateixa veu.
+Ils ont adopté un petit garçon. | Han adoptat un nen petit. / Han adoptat un nen. / Ells han adoptat un nen petit. / Ells han adoptat un nen. / Van adoptar un nen petit. / Van adoptar un nen.
+Mon beau-père cuisine très bien. | El meu sogre cuina molt bé. / El meu padrastre cuina molt bé.
+Nous avions déjà vu cette photo. | Ja havíem vist aquesta foto. / Nosaltres ja havíem vist aquesta foto. / Ja havíem vist aquesta fotografia. / Nosaltres ja havíem vist aquesta fotografia.
+
+## Les regrets
+= faire au conditionnel passé | hauria fet, hauries fet, hauria fet, hauríem fet, hauríeu fet, haurien fet
+regretter | penedir-se / lamentar
+échec | fracàs
+échouer | fracassar
+honte | vergonya
+déçu | decebut
+conséquence | conseqüència
+occasion | ocasió / oportunitat
+promesse | promesa
+corriger | corregir
+abandonner | abandonar / rendir-se
+À ta place, j'aurais fait la même chose. | Al teu lloc, hauria fet el mateix. / Al teu lloc, jo hauria fet el mateix.
+Je regrette ma décision. | Em penedeixo de la meva decisió. / Jo em penedeixo de la meva decisió. / Lamento la meva decisió. / Jo lamento la meva decisió.
+N'abandonne pas maintenant ! | No abandonis ara! / No et rendeixis ara! / Ara no abandonis! / Ara no et rendeixis!
+Elle est déçue du résultat. | Està decebuda pel resultat. / Està decebuda amb el resultat. / Ella està decebuda pel resultat. / Ella està decebuda amb el resultat.
+Qu'auriez-vous fait à notre place ? | Què hauríeu fet al nostre lloc? / Què hauríeu fet en el nostre lloc? / Què hauria fet al nostre lloc? / Què hauria fet en el nostre lloc?
+Tu as tenu ta promesse. | Has complert la teva promesa. / Tu has complert la teva promesa. / Has complert la promesa. / Tu has complert la promesa. / Vas complir la teva promesa. / Tu vas complir la teva promesa. / Vas complir la promesa. / Tu vas complir la promesa. / Has mantingut la teva promesa. / Tu has mantingut la teva promesa. / Has mantingut la promesa. / Tu has mantingut la promesa.
+
+## Sur scène
+= chanter au conditionnel passé | hauria cantat, hauries cantat, hauria cantat, hauríem cantat, hauríeu cantat, haurien cantat
+scène | escenari
+public | públic
+rôle | paper / rol
+applaudir | aplaudir
+danseur | ballarí
+orchestre | orquestra
+rideau | teló / cortina
+talent | talent
+costume de scène | vestit d'escena / vestuari
+micro | micròfon
+Le public applaudit longtemps. | El públic aplaudeix molta estona. / El públic aplaudeix durant molta estona. / El públic aplaudeix llargament.
+Elle joue le rôle principal. | Fa el paper principal. / Ella fa el paper principal. / Interpreta el paper principal. / Ella interpreta el paper principal.
+Le rideau se lève à huit heures. | El teló s'aixeca a les vuit. / El teló puja a les vuit.
+Ce danseur a beaucoup de talent. | Aquest ballarí té molt de talent. / Aquest ballarí té molt talent.
+Sans micro, j'aurais chanté plus fort. | Sense micròfon, hauria cantat més fort. / Sense micròfon, jo hauria cantat més fort.
+L'orchestre répète depuis ce matin. | L'orquestra assaja des d'aquest matí. / L'orquestra assaja des del matí.
+
+## Le commerce
+= acheter au conditionnel passé | hauria comprat, hauries comprat, hauria comprat, hauríem comprat, hauríeu comprat, haurien comprat
+commande | comanda
+livraison | lliurament / entrega
+facture | factura
+fournisseur | proveïdor
+entrepôt | magatzem
+marque | marca
+bénéfice | benefici / guany
+concurrent | competidor
+investir | invertir
+négocier | negociar
+J'aurais acheté une autre marque. | Hauria comprat una altra marca. / Jo hauria comprat una altra marca. / Hauria comprat d'una altra marca. / Jo hauria comprat d'una altra marca.
+La livraison est gratuite. | El lliurament és gratuït. / L'entrega és gratuïta. / El lliurament és gratis. / L'entrega és gratis.
+Nous avons reçu votre commande. | Hem rebut la seva comanda. / Nosaltres hem rebut la seva comanda. / Hem rebut la vostra comanda. / Nosaltres hem rebut la vostra comanda.
+Le fournisseur a envoyé la facture. | El proveïdor ha enviat la factura. / El proveïdor va enviar la factura.
+Aurais-tu acheté cette voiture ? | Hauries comprat aquest cotxe?
+Il faut toujours négocier le prix. | Sempre cal negociar el preu. / Cal sempre negociar el preu. / Sempre s'ha de negociar el preu. / Sempre s'ha de negociar sempre el preu. / S'ha de negociar el preu. / S'ha de negociar sempre el preu.
+
+## Les grandes questions
+= être au conditionnel passé | hauria estat / hauria sigut, hauries estat / hauries sigut, hauria estat / hauria sigut, hauríem estat / hauríem sigut, hauríeu estat / hauríeu sigut, haurien estat / haurien sigut
+vie | vida
+mort | mort
+âme | ànima
+réalité | realitat
+hasard | atzar / casualitat
+sagesse | saviesa
+égalité | igualtat
+justice | justícia
+philosophie | filosofia
+exister | existir
+Sans musique, la vie aurait été triste. | Sense música, la vida hauria estat trista. / Sense música, la vida hauria sigut trista.
+Je ne crois pas au hasard. | No crec en l'atzar. / Jo no crec en l'atzar. / No crec en la casualitat. / Jo no crec en la casualitat. / No crec en les casualitats. / Jo no crec en les casualitats.
+Tout le monde cherche le bonheur. | Tothom busca la felicitat. / Tothom cerca la felicitat.
+La justice devrait être la même pour tous. | La justícia hauria de ser la mateixa per a tothom. / La justícia hauria de ser la mateixa per tothom. / La justícia hauria de ser igual per a tothom. / La justícia hauria de ser igual per tothom.
+Cela aurait été plus simple. | Això hauria estat més senzill. / Això hauria estat més simple. / Això hauria estat més fàcil. / Això hauria sigut més senzill. / Això hauria sigut més simple. / Això hauria sigut més fàcil. / Hauria estat més senzill. / Hauria estat més simple. / Hauria estat més fàcil. / Hauria sigut més senzill. / Hauria sigut més simple. / Hauria sigut més fàcil.
+La vie est pleine de surprises. | La vida és plena de sorpreses. / La vida està plena de sorpreses.
+
+## Dans la cuisine
+= boire au présent | bec, beus, beu, bevem, beveu, beuen
+casserole | olla / cassola
+poêle à frire | paella
+four | forn
+réfrigérateur | nevera / frigorífic
+farine | farina
+bol | bol
+glaçon | glaçó
+mélanger | barrejar / mesclar
+bouillir | bullir
+éplucher | pelar
+Je bois un verre d'eau avant le souper. | Bec un got d'aigua abans de sopar. / Jo bec un got d'aigua abans de sopar. / Bec un got d'aigua abans del sopar. / Jo bec un got d'aigua abans del sopar.
+Le gâteau est encore au four. | El pastís encara és al forn. / El pastís és encara al forn.
+Mélange la farine et les œufs. | Barreja la farina i els ous. / Barreja la farina amb els ous. / Mescla la farina i els ous. / Mescla la farina amb els ous.
+L'eau bout déjà. | L'aigua ja bull.
+Il n'y a rien dans le réfrigérateur. | No hi ha res a la nevera. / No hi ha res al frigorífic.
+Tu bois trop de café. | Beus massa cafè. / Tu beus massa cafè.
+
+## À la poste
+= attendre au présent | espero, esperes, espera, esperem, espereu, esperen
+timbre | segell
+enveloppe | sobre
+colis | paquet
+facteur | carter
+boîte aux lettres | bústia
+code postal | codi postal
+file d'attente | cua
+guichet | finestreta / taquilla
+signature | signatura / firma
+peser | pesar
+J'attends un colis important. | Espero un paquet important. / Jo espero un paquet important.
+Le facteur passe tous les matins. | El carter passa cada matí. / El carter passa cada dia al matí. / El carter ve cada matí. / El carter ve cada dia al matí.
+Combien pèse ce colis ? | Quant pesa aquest paquet?
+Écrivez votre adresse sur l'enveloppe. | Escriviu la vostra adreça al sobre. / Escriviu la vostra adreça en el sobre. / Escrigui la seva adreça al sobre. / Escrigui la seva adreça en el sobre.
+Nous attendons depuis une heure. | Esperem des de fa una hora. / Nosaltres esperem des de fa una hora. / Fa una hora que esperem.
+J'ai besoin de deux timbres pour le Canada. | Necessito dos segells per al Canadà. / Jo necessito dos segells per al Canadà.
+
+## Au verger et au potager
+= acheter au présent | compro, compres, compra, comprem, compreu, compren
+poire | pera
+pêche | préssec
+cerise | cirera
+ananas | pinya
+pastèque | síndria
+noix | nou
+concombre | cogombre
+poivron | pebrot
+chou | col
+citrouille | carbassa / carabassa
+J'achète des légumes frais chaque samedi. | Compro verdura fresca cada dissabte. / Jo compro verdura fresca cada dissabte. / Compro verdures fresques cada dissabte. / Jo compro verdures fresques cada dissabte.
+Les cerises sont chères cette année. | Les cireres són cares aquest any. / Les cireres són cares enguany.
+Cette pastèque pèse cinq kilos. | Aquesta síndria pesa cinc quilos. / Aquesta síndria pesa cinc kilos.
+Achètes-tu parfois de l'ananas ? | Compres pinya de vegades? / Compres pinya a vegades? / De vegades compres pinya?
+Ma grand-mère fait une soupe à la citrouille. | La meva àvia fa una sopa de carbassa. / La meva àvia fa sopa de carbassa. / La meva iaia fa una sopa de carbassa. / La meva iaia fa sopa de carbassa.
+Coupe le concombre en petits morceaux. | Talla el cogombre a trossos petits. / Talla el cogombre en trossos petits. / Talla el cogombre a trossets.
+
+## Les pièces de la maison
+= ouvrir au présent | obro, obres, obre, obrim, obriu, obren
+couloir | passadís
+grenier | golfes
+sous-sol | soterrani
+plafond | sostre
+tapis | catifa
+étagère | prestatge / prestatgeria
+tiroir | calaix
+canapé | sofà
+chauffage | calefacció
+serrure | pany
+J'ouvre la fenêtre quand il fait chaud. | Obro la finestra quan fa calor. / Jo obro la finestra quan fa calor.
+Le chat dort sur le canapé. | El gat dorm al sofà. / El gat dorm sobre el sofà. / El gat dorm damunt del sofà.
+Le chauffage ne fonctionne plus. | La calefacció ja no funciona.
+Les vieux jouets sont au grenier. | Les joguines velles són a les golfes. / Les velles joguines són a les golfes.
+Pourquoi ouvres-tu ce tiroir ? | Per què obres aquest calaix?
+La lampe est accrochée au plafond. | El llum penja del sostre. / La làmpada penja del sostre. / La làmpada està penjada del sostre. / La làmpada està penjada al sostre.
+
+## Les pays du monde
+= aller à l'imparfait | anava, anaves, anava, anàvem, anàveu, anaven
+France | França
+Espagne | Espanya
+Allemagne | Alemanya
+Italie | Itàlia
+Angleterre | Anglaterra
+Brésil | Brasil / el Brasil
+États-Unis | Estats Units / els Estats Units
+Mexique | Mèxic
+Chine | Xina / la Xina
+Japon | Japó / el Japó
+Nous allions en Italie chaque été. | Anàvem a Itàlia cada estiu. / Nosaltres anàvem a Itàlia cada estiu. / Cada estiu anàvem a Itàlia. / Nosaltres cada estiu anàvem a Itàlia.
+Le Japon est un pays magnifique. | El Japó és un país magnífic. / El Japó és un país meravellós. / El Japó és un país preciós. / Japó és un país magnífic. / Japó és un país meravellós. / Japó és un país preciós.
+Il allait à l'école à pied. | Anava a l'escola a peu. / Anava a l'escola caminant. / Anava a escola a peu. / Anava a escola caminant. / Ell anava a l'escola a peu. / Ell anava a l'escola caminant. / Ell anava a escola a peu. / Ell anava a escola caminant.
+Mon cousin vit en Allemagne. | El meu cosí viu a Alemanya.
+Le Brésil est plus grand que le Mexique. | El Brasil és més gran que Mèxic. / Brasil és més gran que Mèxic.
+As-tu déjà visité la Chine ? | Ja has visitat la Xina? / Has visitat mai la Xina? / Has estat mai a la Xina? / Ja has estat a la Xina?
+
+## Les métiers
+= travailler à l'imparfait | treballava, treballaves, treballava, treballàvem, treballàveu, treballaven
+boulanger | forner
+boucher | carnisser
+coiffeur | perruquer
+plombier | lampista / fontaner
+électricien | electricista
+menuisier | fuster
+agriculteur | agricultor / pagès
+pilote | pilot
+cuisinier | cuiner
+journaliste | periodista
+Mon grand-père travaillait à la ferme. | El meu avi treballava a la granja. / El meu iaio treballava a la granja.
+Le boulanger se lève très tôt. | El forner es lleva molt d'hora. / El forner es lleva molt aviat. / El forner s'aixeca molt d'hora. / El forner s'aixeca molt aviat.
+Il faut appeler un plombier. | Cal trucar a un lampista. / Cal avisar un lampista. / Cal trucar un lampista. / S'ha de trucar a un lampista. / S'ha de avisar un lampista. / S'ha de trucar un lampista. / Hem de trucar a un lampista. / Hem de avisar un lampista. / Hem de trucar un lampista.
+Elle rêve de devenir pilote. | Somia a ser pilot. / Somia ser pilot. / Somia amb ser pilot. / Somia a convertir-se en pilot. / Ella somia a ser pilot. / Ella somia ser pilot. / Ella somia amb ser pilot. / Ella somia a convertir-se en pilot.
+Nous travaillions dans le même bureau. | Treballàvem a la mateixa oficina. / Nosaltres treballàvem a la mateixa oficina. / Treballàvem al mateix despatx. / Nosaltres treballàvem al mateix despatx.
+Mon coiffeur parle sans arrêt. | El meu perruquer parla sense parar. / El meu perruquer parla sense aturar-se. / El meu perruquer parla contínuament.
+
+## Les animaux marins
+= nager à l'imparfait | nedava, nedaves, nedava, nedàvem, nedàveu, nedaven
+requin | tauró
+baleine | balena
+dauphin | dofí
+pieuvre | pop
+crabe | cranc
+méduse | medusa
+homard | llamàntol
+phoque | foca
+coquillage | petxina
+océan | oceà
+Les dauphins nageaient près du bateau. | Els dofins nedaven a prop del vaixell. / Els dofins nedaven a prop de la barca. / Els dofins nedaven prop del vaixell. / Els dofins nedaven prop de la barca.
+La baleine est le plus gros animal du monde. | La balena és l'animal més gros del món. / La balena és l'animal més gran del món.
+Une pieuvre a trois cœurs. | Un pop té tres cors.
+Les enfants ramassent des coquillages. | Els nens recullen petxines. / Els nens cullen petxines. / Els infants recullen petxines. / Els infants cullen petxines.
+As-tu déjà vu un requin ? | Has vist mai un tauró? / Ja has vist un tauró? / Mai has vist un tauró?
+Je nageais mieux quand j'étais jeune. | Nedava millor quan era jove. / Jo nedava millor quan era jove.
+
+## Au stade
+= jouer au présent | jugo, jugues, juga, juguem, jugueu, juguen
+tennis | tennis
+basketball | bàsquet
+ski | esquí
+patinage | patinatge
+natation | natació
+boxe | boxa
+médaille | medalla
+arbitre | àrbitre
+entraîneur | entrenador
+athlète | atleta
+Je joue au tennis deux fois par semaine. | Jugo a tennis dues vegades per setmana. / Jo jugo a tennis dues vegades per setmana. / Jugo a tennis dues vegades a la setmana. / Jo jugo a tennis dues vegades a la setmana. / Jugo a tennis dos cops per setmana. / Jo jugo a tennis dos cops per setmana. / Jugo a tennis dos cops a la setmana. / Jo jugo a tennis dos cops a la setmana.
+L'arbitre a fait une erreur. | L'àrbitre ha comès un error. / L'àrbitre va cometre un error. / L'àrbitre ha fet un error. / L'àrbitre va fer un error.
+Elle a gagné une médaille d'or. | Ha guanyat una medalla d'or. / Va guanyar una medalla d'or. / Ella ha guanyat una medalla d'or. / Ella va guanyar una medalla d'or.
+Notre équipe a changé d'entraîneur. | El nostre equip ha canviat d'entrenador. / El nostre equip va canviar d'entrenador.
+À quoi jouez-vous le dimanche ? | A què jugueu els diumenges? / A què jugueu el diumenge?
+Le ski est un sport cher. | L'esquí és un esport car.
+
+## Le barbecue
+= être en train de cuisiner | estic cuinant, estàs cuinant, està cuinant, estem cuinant, esteu cuinant, estan cuinant
+saucisse | salsitxa / botifarra
+hamburger | hamburguesa
+moutarde | mostassa
+sauce | salsa
+épice | espècia
+maïs | blat de moro / panís
+fumée | fum
+charbon | carbó
+allumette | llumí / misto
+grillé | a la brasa / a la graella
+Mon père est en train de cuisiner dehors. | El meu pare està cuinant a fora. / El meu pare està cuinant fora.
+Veux-tu de la moutarde sur ta saucisse ? | Vols mostassa a la salsitxa? / Vols mostassa a la teva salsitxa? / Vols mostassa amb la salsitxa?
+Il y a trop de fumée ici. | Aquí hi ha massa fum. / Hi ha massa fum aquí.
+Cette sauce est vraiment piquante. | Aquesta salsa és molt picant. / Aquesta salsa és realment picant. / Aquesta salsa pica molt.
+Nous préférons le poisson grillé. | Preferim el peix a la brasa. / Nosaltres preferim el peix a la brasa. / Preferim el peix a la graella. / Nosaltres preferim el peix a la graella. / Preferim el peix a la planxa. / Nosaltres preferim el peix a la planxa.
+Qui a mangé le dernier hamburger ? | Qui s'ha menjat l'última hamburguesa? / Qui s'ha menjat la darrera hamburguesa? / Qui ha menjat l'última hamburguesa? / Qui ha menjat la darrera hamburguesa? / Qui es va menjar l'última hamburguesa? / Qui es va menjar la darrera hamburguesa? / Qui va menjar l'última hamburguesa? / Qui va menjar la darrera hamburguesa?
+
+## L'arrivée du bébé
+= être en train de dormir | estic dormint, estàs dormint, està dormint, estem dormint, esteu dormint, estan dormint
+enceinte | embarassada
+biberon | biberó
+couche | bolquer
+poussette | cotxet
+berceau | bressol
+garderie | llar d'infants / guarderia / escola bressol
+sourire | somriure
+nourrir | alimentar / donar menjar / nodrir
+bercer | bressolar / gronxar
+petit-fils | nét / net
+Chut, le bébé est en train de dormir. | Xst, el nadó està dormint. / Xst, el nadó dorm. / Xst, el bebè està dormint. / Xst, el bebè dorm. / Silenci, el nadó està dormint. / Silenci, el nadó dorm. / Silenci, el bebè està dormint. / Silenci, el bebè dorm.
+Ma cousine est enceinte de six mois. | La meva cosina està embarassada de sis mesos.
+Il faut changer sa couche. | Cal canviar-li el bolquer. / S'ha de canviar-li el bolquer. / Hem de canviar-li el bolquer.
+Son premier sourire était pour moi. | El seu primer somriure va ser per a mi. / El seu primer somriure va ser per mi. / El seu primer somriure era per a mi. / El seu primer somriure era per mi. / El seu primer somriure ha estat per a mi. / El seu primer somriure ha estat per mi.
+La garderie ouvre à sept heures. | La llar d'infants obre a les set. / La guarderia obre a les set. / L'escola bressol obre a les set.
+Elle a les yeux de sa mère. | Té els ulls de la seva mare. / Ella té els ulls de la seva mare.
+
+## La vie en ligne
+= être en train d'écrire | estic escrivint, estàs escrivint, està escrivint, estem escrivint, esteu escrivint, estan escrivint
+réseau social | xarxa social
+application | aplicació
+compte | compte
+lien | enllaç
+vidéo | vídeo
+commentaire | comentari
+partager | compartir
+effacer | esborrar / suprimir
+sauvegarder | desar / guardar
+virus | virus
+Elle est en train d'écrire un commentaire. | Està escrivint un comentari. / Ella està escrivint un comentari.
+N'ouvre pas ce lien ! | No obris aquest enllaç!
+J'ai effacé la photo par erreur. | He esborrat la foto per error. / Jo he esborrat la foto per error. / He esborrat la foto per equivocació. / Jo he esborrat la foto per equivocació. / He esborrat la fotografia per error. / Jo he esborrat la fotografia per error. / He esborrat la fotografia per equivocació. / Jo he esborrat la fotografia per equivocació. / Vaig esborrar la foto per error. / Jo vaig esborrar la foto per error. / Vaig esborrar la foto per equivocació. / Jo vaig esborrar la foto per equivocació. / Vaig esborrar la fotografia per error. / Jo vaig esborrar la fotografia per error. / Vaig esborrar la fotografia per equivocació. / Jo vaig esborrar la fotografia per equivocació.
+As-tu sauvegardé ton travail ? | Has desat la teva feina? / Has desat el teu treball? / Has guardat la teva feina? / Has guardat el teu treball?
+Cette application est gratuite. | Aquesta aplicació és gratuïta. / Aquesta aplicació és gratis.
+Tout le monde a partagé cette vidéo. | Tothom ha compartit aquest vídeo. / Tothom va compartir aquest vídeo.
+
+## Quand la nature se fâche
+= courir au passé composé | vaig córrer / he corregut, vas córrer / has corregut, va córrer / ha corregut, vam córrer / hem corregut, vau córrer / heu corregut, van córrer / han corregut
+tremblement de terre | terratrèmol
+inondation | inundació
+incendie | incendi
+ouragan | huracà
+volcan | volcà
+sécheresse | sequera
+secours | socors / auxili
+abri | refugi
+détruire | destruir
+sauver | salvar / rescatar
+Nous avons couru vers la sortie. | Vam córrer cap a la sortida. / Nosaltres vam córrer cap a la sortida. / Hem corregut cap a la sortida. / Nosaltres hem corregut cap a la sortida.
+L'ouragan a détruit le toit. | L'huracà ha destruït la teulada. / L'huracà ha destruït el sostre. / L'huracà va destruir la teulada. / L'huracà va destruir el sostre.
+Les pompiers ont sauvé tout le monde. | Els bombers han salvat tothom. / Els bombers han salvat a tothom. / Els bombers van salvar tothom. / Els bombers van salvar a tothom.
+Ce volcan est encore actif. | Aquest volcà encara és actiu. / Aquest volcà és encara actiu. / Aquest volcà encara està actiu.
+Il n'a pas plu depuis trois mois. | No ha plogut des de fa tres mesos. / No plou des de fa tres mesos. / Fa tres mesos que no plou.
+As-tu senti le tremblement de terre ? | Has notat el terratrèmol? / Vas notar el terratrèmol? / Has sentit el terratrèmol? / Vas sentir el terratrèmol?
+
+## Donner un coup de main
+= aider au passé composé | vaig ajudar / he ajudat, vas ajudar / has ajudat, va ajudar / ha ajudat, vam ajudar / hem ajudat, vau ajudar / heu ajudat, van ajudar / han ajudat
+bénévole | voluntari
+association | associació
+don | donatiu / donació
+sans-abri | persona sense llar / sensesostre
+communauté | comunitat
+réfugié | refugiat
+soutenir | donar suport / fer costat / sostenir
+organiser | organitzar
+distribuer | repartir / distribuir
+vêtements usagés | roba usada / roba de segona mà
+J'ai aidé ma voisine à déménager. | He ajudat la meva veïna a mudar-se. / Jo he ajudat la meva veïna a mudar-se. / He ajudat la meva veïna a fer la mudança. / Jo he ajudat la meva veïna a fer la mudança. / He ajudat la meva veïna a traslladar-se. / Jo he ajudat la meva veïna a traslladar-se. / Vaig ajudar la meva veïna a mudar-se. / Jo vaig ajudar la meva veïna a mudar-se. / Vaig ajudar la meva veïna a fer la mudança. / Jo vaig ajudar la meva veïna a fer la mudança. / Vaig ajudar la meva veïna a traslladar-se. / Jo vaig ajudar la meva veïna a traslladar-se.
+Les bénévoles distribuent des repas chauds. | Els voluntaris reparteixen àpats calents. / Els voluntaris reparteixen menjar calent. / Els voluntaris distribueixen àpats calents. / Els voluntaris distribueixen menjar calent.
+Cette association a besoin de dons. | Aquesta associació necessita donatius. / Aquesta associació necessita donacions.
+Nous donnons nos vieux vêtements. | Donem la nostra roba vella. / Nosaltres donem la nostra roba vella.
+Merci, tu m'as beaucoup aidé. | Gràcies, m'has ajudat molt. / Gràcies, em vas ajudar molt.
+Qui organise la fête du quartier ? | Qui organitza la festa del barri? / Qui organitza la festa de barri?
+
+## Les grandes émotions
+= comprendre au présent | entenc / comprenc, entens / comprens, entén / comprèn, entenem / comprenem, enteneu / compreneu, entenen / comprenen
+joie | alegria / joia
+tristesse | tristesa / tristor
+colère | ràbia / ira / enuig
+fierté | orgull
+solitude | solitud / soledat
+nostalgie | nostàlgia / enyorança
+soulagé | alleujat / alleugerit
+gêné | avergonyit / incòmode
+stressé | estressat
+ému | emocionat / commogut
+Je comprends ta colère. | Entenc la teva ràbia. / Jo entenc la teva ràbia. / Entenc la teva ira. / Jo entenc la teva ira. / Entenc el teu enuig. / Jo entenc el teu enuig. / Comprenc la teva ràbia. / Jo comprenc la teva ràbia. / Comprenc la teva ira. / Jo comprenc la teva ira. / Comprenc el teu enuig. / Jo comprenc el teu enuig.
+Elle a pleuré de joie. | Va plorar d'alegria. / Va plorar de joia. / Ha plorat d'alegria. / Ha plorat de joia. / Ella va plorar d'alegria. / Ella va plorar de joia. / Ella ha plorat d'alegria. / Ella ha plorat de joia.
+Je suis soulagé, l'examen est fini. | Estic alleujat, l'examen s'ha acabat. / Jo estic alleujat, l'examen s'ha acabat. / Estic alleujat, l'examen ja s'ha acabat. / Jo estic alleujat, l'examen ja s'ha acabat. / Estic alleujada, l'examen s'ha acabat. / Jo estic alleujada, l'examen s'ha acabat. / Estic alleujada, l'examen ja s'ha acabat. / Jo estic alleujada, l'examen ja s'ha acabat. / Estic alleugerit, l'examen s'ha acabat. / Jo estic alleugerit, l'examen s'ha acabat. / Estic alleugerit, l'examen ja s'ha acabat. / Jo estic alleugerit, l'examen ja s'ha acabat. / Estic alleugerida, l'examen s'ha acabat. / Jo estic alleugerida, l'examen s'ha acabat. / Estic alleugerida, l'examen ja s'ha acabat. / Jo estic alleugerida, l'examen ja s'ha acabat.
+Ils ne comprennent pas ma blague. | No entenen la meva broma. / No entenen el meu acudit. / Ells no entenen la meva broma. / Ells no entenen el meu acudit. / No comprenen la meva broma. / No comprenen el meu acudit.
+Pourquoi es-tu si stressé ? | Per què estàs tan estressat? / Per què estàs tan estressada?
+Sa lettre m'a beaucoup ému. | La seva carta em va emocionar molt. / La seva carta em va commoure molt. / La seva carta m'ha emocionat molt. / La seva carta m'ha commogut molt.
+
+## L'art de discuter
+= répondre au présent | responc / contesto, respons / contestes, respon / contesta, responem / contestem, responeu / contesteu, responen / contesten
+conversation | conversa / conversació
+désaccord | desacord
+argument | argument
+point de vue | punt de vista
+malentendu | malentès
+respect | respecte
+convaincre | convèncer
+interrompre | interrompre
+critiquer | criticar
+s'excuser | disculpar-se / demanar disculpes
+Tu ne réponds jamais à mes questions. | No respons mai a les meves preguntes. / Tu no respons mai a les meves preguntes. / Mai no respons a les meves preguntes. / Tu mai no respons a les meves preguntes. / No contestes mai a les meves preguntes. / Tu no contestes mai a les meves preguntes.
+Ne m'interromps pas, s'il te plaît. | No m'interrompis, si us plau. / No m'interrompis, sisplau.
+C'était seulement un malentendu. | Només era un malentès. / Era només un malentès. / Només va ser un malentès.
+Je respecte ton point de vue. | Respecto el teu punt de vista. / Jo respecto el teu punt de vista.
+Il a réussi à me convaincre. | Ha aconseguit convèncer-me. / Va aconseguir convèncer-me. / Ell ha aconseguit convèncer-me. / Ell va aconseguir convèncer-me.
+Elle s'est excusée après la dispute. | Es va disculpar després de la discussió. / Es va disculpar després de la baralla. / S'ha disculpat després de la discussió. / S'ha disculpat després de la baralla. / Va demanar disculpes després de la discussió. / Va demanar disculpes després de la baralla. / Ha demanat disculpes després de la discussió. / Ha demanat disculpes després de la baralla.
+
+## Se faire beau
+= dire au conditionnel | diria, diries, diria, diríem, diríeu, dirien
+barbe | barba
+moustache | bigoti
+frange | serrell
+maquillage | maquillatge
+ongle | ungla
+boucle d'oreille | arracada
+collier | collaret / collar
+bracelet | polsera / braçalet
+élégant | elegant
+se raser | afaitar-se
+Je dirais que cette robe te va bien. | Diria que aquest vestit et queda bé. / Jo diria que aquest vestit et queda bé. / Diria que aquest vestit t'escau. / Jo diria que aquest vestit t'escau. / Diria que aquest vestit et va bé. / Jo diria que aquest vestit et va bé.
+Que dirais-tu d'une nouvelle coiffure ? | Què diries d'un nou pentinat? / Què diries d'un pentinat nou? / Què et semblaria un nou pentinat? / Què et semblaria un pentinat nou?
+Il se rase tous les deux jours. | S'afaita cada dos dies. / Ell s'afaita cada dos dies.
+Tu as une feuille dans la barbe. | Tens una fulla a la barba. / Tu tens una fulla a la barba.
+Ce collier appartenait à ma grand-mère. | Aquest collaret era de la meva àvia. / Aquest collaret era de la meva iaia. / Aquest collaret pertanyia a la meva àvia. / Aquest collaret pertanyia a la meva iaia. / Aquest collar era de la meva àvia. / Aquest collar era de la meva iaia. / Aquest collar pertanyia a la meva àvia. / Aquest collar pertanyia a la meva iaia.
+Vous êtes très élégante ce soir. | Està molt elegant aquest vespre. / Està molt elegant aquesta nit. / Vostè està molt elegant aquest vespre. / Vostè està molt elegant aquesta nit. / Esteu molt elegant aquest vespre. / Esteu molt elegant aquesta nit.
+
+## Les étoiles
+= aller au conditionnel | aniria, aniries, aniria, aniríem, aniríeu, anirien
+univers | univers
+galaxie | galàxia
+fusée | coet
+astronaute | astronauta
+télescope | telescopi
+satellite | satèl·lit
+extraterrestre | extraterrestre
+gravité | gravetat
+infini | infinit
+observer | observar
+Irais-tu sur la Lune ? | Aniries a la Lluna?
+La fusée part dans dix secondes. | El coet surt d'aquí a deu segons. / El coet surt en deu segons. / El coet s'enlaira d'aquí a deu segons. / El coet s'enlaira en deu segons.
+Nous observons les étoiles avec un télescope. | Observem les estrelles amb un telescopi. / Nosaltres observem les estrelles amb un telescopi. / Observem els estels amb un telescopi. / Nosaltres observem els estels amb un telescopi.
+Les extraterrestres existent-ils ? | Existeixen els extraterrestres? / Els extraterrestres existeixen? / Existeixen extraterrestres?
+Sans gravité, tout flotterait. | Sense gravetat, tot flotaria. / Sense gravetat, tot suraria.
+J'irais plus loin si je pouvais. | Aniria més lluny si pogués. / Jo aniria més lluny si pogués.
+
+## En mer
+= arriver au futur antérieur | hauré arribat, hauràs arribat, haurà arribat, haurem arribat, haureu arribat, hauran arribat
+capitaine | capità
+équipage | tripulació
+port | port
+ancre | àncora
+voile | vela
+phare | far
+tempête | tempesta / temporal
+marée | marea
+naviguer | navegar
+gilet de sauvetage | armilla salvavides
+Demain à midi, nous serons arrivés. | Demà al migdia haurem arribat. / Demà al migdia ja haurem arribat. / Demà a migdia haurem arribat. / Demà a migdia ja haurem arribat.
+La tempête a duré toute la nuit. | La tempesta va durar tota la nit. / La tempesta ha durat tota la nit. / El temporal va durar tota la nit. / El temporal ha durat tota la nit.
+Le capitaine connaît bien ce port. | El capità coneix bé aquest port.
+On voit le phare de très loin. | Es veu el far de molt lluny. / El far es veu de molt lluny. / Veiem el far de molt lluny.
+Mettez vos gilets de sauvetage ! | Poseu-vos les armilles salvavides! / Poseu-vos l'armilla salvavides! / Posin-se les armilles salvavides! / Posin-se l'armilla salvavides!
+La marée monte vite. | La marea puja ràpid. / La marea puja ràpidament. / La marea puja de pressa.
+
+## Le chantier
+= finir au futur antérieur | hauré acabat, hauràs acabat, haurà acabat, haurem acabat, haureu acabat, hauran acabat
+construire | construir
+démolir | enderrocar / demolir
+brique | maó / totxo
+ciment | ciment
+grue | grua
+casque | casc
+architecte | arquitecte
+ouvrier | obrer / treballador
+tunnel | túnel
+solide | sòlid / resistent
+Ils auront fini le pont en juin. | Hauran acabat el pont al juny. / Hauran acabat el pont el juny. / Hauran acabat el pont pel juny. / Ells hauran acabat el pont al juny. / Ells hauran acabat el pont el juny. / Ells hauran acabat el pont pel juny.
+Le casque est obligatoire ici. | El casc és obligatori aquí. / Aquí el casc és obligatori.
+L'architecte a dessiné une maison ronde. | L'arquitecte ha dibuixat una casa rodona. / L'arquitecte va dibuixar una casa rodona. / L'arquitecte ha dissenyat una casa rodona. / L'arquitecte va dissenyar una casa rodona.
+On construit une école près de chez nous. | Construeixen una escola a prop de casa. / Construeixen una escola prop de casa. / Construeixen una escola a prop de casa nostra. / Estan construint una escola a prop de casa. / Estan construint una escola prop de casa. / Estan construint una escola a prop de casa nostra. / S'està construint una escola a prop de casa. / S'està construint una escola prop de casa. / S'està construint una escola a prop de casa nostra. / Es construeix una escola a prop de casa. / Es construeix una escola prop de casa. / Es construeix una escola a prop de casa nostra.
+Ce mur n'est pas assez solide. | Aquesta paret no és prou sòlida. / Aquesta paret no és prou resistent. / Aquest mur no és prou sòlid. / Aquest mur no és prou resistent.
+Quand auras-tu fini les travaux ? | Quan hauràs acabat les obres? / Quan hauràs acabat la feina?
+
+## Les mots de liaison
+= faire à l'imparfait | feia, feies, feia, fèiem, fèieu, feien
+parce que | perquè / ja que
+donc | per tant / doncs / així que
+cependant | tanmateix / però / no obstant això
+malgré | malgrat / tot i
+pendant | durant
+d'abord | primer / en primer lloc
+ensuite | després / a continuació / llavors
+enfin | finalment / per fi
+sinon | si no / altrament
+surtout | sobretot / especialment
+Je reste ici parce qu'il pleut. | Em quedo aquí perquè plou. / Jo em quedo aquí perquè plou.
+Que faisiez-vous pendant l'orage ? | Què fèieu durant la tempesta?
+Nous sommes sortis malgré le froid. | Vam sortir malgrat el fred. / Nosaltres vam sortir malgrat el fred. / Vam sortir tot i el fred. / Nosaltres vam sortir tot i el fred. / Hem sortit malgrat el fred. / Nosaltres hem sortit malgrat el fred. / Hem sortit tot i el fred. / Nosaltres hem sortit tot i el fred.
+D'abord on mange, ensuite on discute. | Primer mengem, després parlem. / Primer mengem, després discutim. / Primer mengem, després en parlem.
+Dépêche-toi, sinon nous serons en retard. | Afanya't, si no farem tard. / Afanya't, si no arribarem tard. / Afanya't, altrament farem tard. / Afanya't, altrament arribarem tard. / Dona't pressa, si no farem tard. / Dona't pressa, si no arribarem tard. / Dona't pressa, altrament farem tard. / Dona't pressa, altrament arribarem tard.
+J'aime les langues, surtout celle-ci. | M'agraden les llengües, sobretot aquesta. / M'agraden les llengües, especialment aquesta. / M'agraden els idiomes, sobretot aquest. / M'agraden els idiomes, especialment aquest.
