@@ -1,0 +1,12 @@
+{
+  "name": "leopo",
+  "version": "1.21.1",
+  "description": "Application libre pour apprendre les langues, les échecs, les maths et la musique, sans pub ni suivi.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 outils/servir.py",
+    "test": "node --test"
+  }
+}
